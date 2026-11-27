@@ -4,10 +4,12 @@ page: 116
 date: 07-2026
 pse: 1
 themes: [hemorragie]
+commentaire: >
+  Rattachement au déroulé : 003 (regards du bilan) et LOGI00-001.
 cartes:
   - id: 05AC02-001
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     recto: |
       Hémorragie externe : qu'est-ce que c'est ?
@@ -17,16 +19,25 @@ cartes:
 
   - id: 05AC02-002
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     recto: |
       Hémorragie : quel critère concret me permet de la reconnaître ?
     verso: |
       Elle **imbibe de sang un mouchoir** de tissu ou de papier **en quelques secondes**.
 
+  - id: 05AC02-009
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Un saignement **imbibe un mouchoir** de tissu ou de papier **en quelques secondes** : de quoi s'agit-il ?
+    verso: |
+      D'une **hémorragie**.
+
   - id: 05AC02-003
     type: basique
-    niveau: simple
+    niveau: essentiel
     themes: [bilan]
     recto: |
       Hémorragie externe : à quels regards du bilan est-elle constatée ou découverte ?
@@ -36,7 +47,7 @@ cartes:
 
   - id: 05AC02-004
     type: basique
-    niveau: avance
+    niveau: essentiel
     maj: true
     themes: [bilan]
     recto: |
@@ -47,7 +58,7 @@ cartes:
 
   - id: 05AC02-005
     type: basique
-    niveau: avance
+    niveau: approfondi
     maj: true
     recto: |
       Hémorragie externe : dans quelles circonstances survient-elle ?
@@ -57,7 +68,7 @@ cartes:
 
   - id: 05AC02-006
     type: basique
-    niveau: avance
+    niveau: approfondi
     themes: [detresse]
     recto: |
       Hémorragie externe non arrêtée : comment évolue l'état de la victime ?
@@ -68,7 +79,7 @@ cartes:
 
   - id: 05AC02-007
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie externe : pourquoi est-ce une urgence vitale ?
     verso: |
@@ -76,10 +87,20 @@ cartes:
 
   - id: 05AC02-008
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie externe : quels sont les 3 principes de mon action de secours ?
     verso: |
       • **Arrêter immédiatement** l'hémorragie, pour limiter la perte de sang ;
       • **rechercher une détresse circulatoire** ;
       • **limiter les conséquences**.
+
+  - id: 05AC02-010
+    type: basique
+    niveau: essentiel
+    refs: [05AC03]
+    recto: |
+      Hémorragie **externe** ou **extériorisée** : quel est le principe de mon action dans chaque cas ?
+    verso: |
+      • **Externe** : **arrêter immédiatement** l'hémorragie.
+      • **Extériorisée** : **limiter les conséquences** du saignement.

@@ -10,14 +10,14 @@ cartes:
   - id: 05FT04-001
     refs: [05PR01, LOGI03]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: Question de test ?
     verso: |
       Réponse de test
       sur deux lignes, avec **gras**.
   - id: 05FT04-003
     type: trou
-    niveau: avance
+    niveau: approfondi
     page: 124
     texte: Texte de test avec un {{c1::trou}}.
     maj: true

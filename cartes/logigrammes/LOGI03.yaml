@@ -13,7 +13,7 @@ cartes:
   - id: LOGI03-001
     refs: [05PR01]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie (logigramme) : quelle est ma toute première action ?
     verso: |
@@ -22,7 +22,7 @@ cartes:
   - id: LOGI03-002
     refs: [05AC02, 05AC03]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie (logigramme) : je me suis protégé du sang. Que dois-je identifier ?
     verso: |
@@ -31,7 +31,7 @@ cartes:
   - id: LOGI03-003
     refs: [05PR01, 05FT02]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie externe, vêtements écartés : quelle question me poser, et où mène chaque réponse ?
     verso: |
@@ -42,7 +42,7 @@ cartes:
   - id: LOGI03-004
     refs: [05PR01, 05FT03]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie externe (logigramme) : ma compression manuelle est efficace et j'ai besoin de me libérer. Que fais-je ?
     verso: |
@@ -51,7 +51,7 @@ cartes:
   - id: LOGI03-005
     refs: [05PR01, 05FT04, 05FT05]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie externe (logigramme) : la compression manuelle ou le pansement compressif est inefficace. Quelle question me poser, et où mène chaque réponse ?
     verso: |
@@ -62,7 +62,7 @@ cartes:
   - id: LOGI03-006
     refs: [05PR01]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie externe (logigramme) : l'hémorragie est arrêtée (compression, pansement compressif, garrot ou gaze). Quelles sont les deux actions suivantes ?
     verso: |
@@ -71,7 +71,7 @@ cartes:
   - id: LOGI03-007
     refs: [05AC03, 05PR02]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie extériorisée (logigramme) : quel est mon objectif, et sur quoi j'adapte ma conduite ?
     verso: |
@@ -80,7 +80,7 @@ cartes:
   - id: LOGI03-008
     refs: [05PR01, 05PR02]
     type: basique
-    niveau: simple
+    niveau: essentiel
     themes: [detresse]
     recto: |
       Hémorragie (logigramme) : l'hémorragie est prise en charge (externe ou extériorisée). Que dois-je surveiller ?
@@ -91,7 +91,7 @@ cartes:
 
   - id: LOGI03-009
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie externe (logigramme) : pendant la surveillance, l'hémorragie reprend. Que fais-je ?
     verso: |

@@ -20,15 +20,21 @@ IDS = DONNEES / "ids-publies.txt"
 
 
 def lire_apkg(chemin, tmp_path):
+    """Renvoie ({guid: (tags, champs)}, médias, [guid dans l'ordre de présentation])."""
     with zipfile.ZipFile(chemin) as z:
         z.extract("collection.anki2", tmp_path)
         medias = json.loads(z.read("media"))
     con = sqlite3.connect(str(tmp_path / "collection.anki2"))
-    notes = {guid: (tags.split(), flds.split("\x1f"))
+    notes = {guid: (tags.split(), flds.split(""))
              for guid, tags, flds in con.execute("select guid, tags, flds from notes")}
+    ordre = [g for (g,) in con.execute(
+        "select n.guid from cards c join notes n on c.nid = n.id order by c.due, c.id")]
     con.close()
     (tmp_path / "collection.anki2").unlink()
-    return notes, set(medias.values())
+    return notes, set(medias.values()), ordre
+
+
+NOMS = ["PSE1-essentiel", "PSE2-essentiel", "PSE1-complet", "PSE2-complet"]
 
 
 @pytest.fixture(scope="module")
@@ -37,7 +43,7 @@ def paquets(tmp_path_factory):
     subprocess.run([sys.executable, str(RACINE / "build.py"), "--cartes", str(CARTES),
                     "--ids", str(IDS), "--sortie", str(sortie)], check=True)
     tmp = tmp_path_factory.mktemp("lecture")
-    return (lire_apkg(sortie / "PSE1.apkg", tmp), lire_apkg(sortie / "PSE1-PSE2.apkg", tmp))
+    return {nom: lire_apkg(sortie / f"{nom}.apkg", tmp) for nom in NOMS}
 
 
 def test_donnees_valides():
@@ -46,33 +52,50 @@ def test_donnees_valides():
     assert len(cartes) == 5
 
 
-def test_pse1_ne_contient_que_pse1(paquets):
-    (pse1, _), (tout, _) = paquets
-    assert len(pse1) == 3 and len(tout) == 5
-    for tags, _ in pse1.values():
-        assert "PSE::1" in tags
+def test_contenu_des_quatre_paquets(paquets):
+    tailles = {nom: len(paquets[nom][0]) for nom in NOMS}
+    assert tailles == {"PSE1-essentiel": 2, "PSE2-essentiel": 3,
+                       "PSE1-complet": 3, "PSE2-complet": 5}
+    for nom in ("PSE1-essentiel", "PSE1-complet"):
+        for tags, _ in paquets[nom][0].values():
+            assert "PSE::1" in tags
+    for nom in ("PSE1-essentiel", "PSE2-essentiel"):
+        for tags, _ in paquets[nom][0].values():
+            assert "niveau::essentiel" in tags and "PSE::complementaire" not in tags
 
 
-def test_meme_guid_dans_les_deux_paquets(paquets):
-    (pse1, _), (tout, _) = paquets
-    assert set(pse1) <= set(tout)
-    for guid in pse1:
-        assert pse1[guid] == tout[guid]
+@pytest.mark.parametrize("petit, grand", [
+    ("PSE1-essentiel", "PSE2-essentiel"), ("PSE1-essentiel", "PSE1-complet"),
+    ("PSE2-essentiel", "PSE2-complet"), ("PSE1-complet", "PSE2-complet"),
+])
+def test_sous_ensembles_meme_guid(paquets, petit, grand):
+    """On passe d'un paquet à un plus grand sans perdre sa progression."""
+    a, b = paquets[petit][0], paquets[grand][0]
+    assert set(a) <= set(b)
+    for guid in a:
+        assert a[guid] == b[guid]
 
 
 def test_guid_stable_entre_deux_builds(paquets, tmp_path):
     sortie = tmp_path / "dist2"
     subprocess.run([sys.executable, str(RACINE / "build.py"), "--cartes", str(CARTES),
                     "--ids", str(IDS), "--sortie", str(sortie)], check=True)
-    notes, _ = lire_apkg(sortie / "PSE1-PSE2.apkg", tmp_path)
-    assert set(notes) == set(paquets[1][0])
+    notes, _, _ = lire_apkg(sortie / "PSE2-complet.apkg", tmp_path)
+    assert set(notes) == set(paquets["PSE2-complet"][0])
+
+
+def test_ordre_de_presentation(paquets):
+    """05FT04, puis LOGI03 (placé après 05FT05 dans config.yaml), puis 08AC07."""
+    notes, _, ordre = paquets["PSE2-complet"]
+    fiches = [notes[g][1][2].split(" — ")[0] for g in ordre]
+    assert fiches == ["05FT04", "05FT04", "LOGI 03", "LOGI 03", "08AC07"]
 
 
 def test_tags_et_source(paquets):
-    _, (tout, medias) = paquets
+    tout, medias, _ = paquets["PSE2-complet"]
     par_source = {flds[2]: tags for tags, flds in tout.values()}
     garrot = next(t for s, t in par_source.items() if "05FT04" in s and "p. 123" in s)
-    assert {"PSE::1", "niveau::simple", "type::FT", "chapitre::05", "fiche::05FT04",
+    assert {"PSE::1", "niveau::essentiel", "type::FT", "chapitre::05", "fiche::05FT04",
             "theme::hemorragie", "theme::materiel"} <= set(garrot)
     assert "maj::2026" not in garrot          # date 07-2026 non surlignée
     source = next(s for s in par_source if "p. 123" in s)
@@ -102,7 +125,7 @@ def remplacer(fichier, avant, apres):
     ("page: 124", "page: 130", "hors de la fiche"),
     ("titre: Garrot", "titre: Garot", "ne correspond pas"),
     ("    maj: true", "    maj: true\n    verso_: x", "clé inconnue"),
-    ("niveau: avance", "niveau: expert", "niveau doit valoir"),
+    ("niveau: approfondi", "niveau: expert", "niveau doit valoir"),
     ("{{c1::trou}}", "trou", "{{c1::"),
     ("themes: [hemorragie, materiel]", "themes: [hemorragies]", "non déclaré"),
     ("id: 05FT04-003", "id: 05FT04-002", "retires"),

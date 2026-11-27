@@ -6,6 +6,12 @@ La préface des logigrammes l'indique : **les Références techniques nationales
 |---|---|---|---|---|
 | LOGI 03 (p. 6), encadré « Bouche » | 05PR02 (p. 119), tableau 13 | Si la victime ne supporte pas la position allongée ou en cas de détresse respiratoire : position **assise** | Position **demi-assise** | 05PR02-003 suit le référentiel (demi-assise) |
 
+## À vérifier
+
+| Logigramme | Fiche(s) | Logigramme | Référentiel | Statut |
+|---|---|---|---|---|
+| LOGI 00 (p. 3), « Compléter le bilan » | 04PR04 (p. 69) | « interrogatoire (mécanisme, **OPQRST**, MHTAF) » | Plaintes analysées selon 5 critères dont les initiales sont en majuscules : **P**rovoqué, **Q**ualité, **R**égion, **S**évérité, **T**emporalité. Pas de « O » relevé | à vérifier au chapitre 04 |
+
 ## Simplifications (pas des divergences)
 
 Ces éléments du logigramme résument le référentiel sans le contredire. Les cartes suivent le texte complet de la fiche.

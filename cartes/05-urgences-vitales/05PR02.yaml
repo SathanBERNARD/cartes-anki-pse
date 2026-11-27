@@ -4,11 +4,13 @@ page: 119
 date: 07-2026
 pse: 1
 themes: [hemorragie]
-commentaire: Tableau 13 contrôlé sur le rendu image de la page 119.
+commentaire: >
+  Tableau 13 contrôlé sur le rendu image de la page 119.
+  Rattachement au déroulé : LOGI03-007.
 cartes:
   - id: 05PR02-001
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie extériorisée : quelle est la conduite à tenir générale ?
     verso: |
@@ -17,9 +19,9 @@ cartes:
 
   - id: 05PR02-002
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
-      Hémorragie extériorisée **par la bouche** : comment installer la victime ?
+      Hémorragie extériorisée **par la bouche** : que fais-je ?
     verso: |
       L'**allonger sur le côté** :
       • de préférence en position **strictement horizontale** ;
@@ -27,7 +29,7 @@ cartes:
 
   - id: 05PR02-003
     type: basique
-    niveau: simple
+    niveau: essentiel
     themes: [trauma]
     recto: |
       Hémorragie extériorisée **par le conduit de l'oreille** : que fais-je ?
@@ -36,10 +38,10 @@ cartes:
 
   - id: 05PR02-004
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     recto: |
-      Saignement de nez consécutif à un **choc minime** (traumatisme local) : que fais-je faire à la victime ?
+      Saignement de nez consécutif à un **choc minime** (traumatisme local) : que fais-je ?
     verso: |
       • L'**asseoir, tête penchée en avant** (ne **jamais l'allonger**) ;
       • lui demander de **se moucher vigoureusement** ;
@@ -47,7 +49,7 @@ cartes:
 
   - id: 05PR02-005
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     recto: |
       Saignement de nez consécutif à un choc minime : dans quels 3 cas dois-je demander un avis médical ?
@@ -58,43 +60,38 @@ cartes:
 
   - id: 05PR02-006
     type: basique
-    niveau: simple
+    niveau: essentiel
     themes: [trauma]
     recto: |
       Saignement de nez consécutif à un **choc violent** (traumatisme de la tête et de la face) : que fais-je ?
     verso: |
       J'applique la conduite à tenir devant un **traumatisme de la face**.
 
+  - id: 05PR02-012
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [trauma]
+    recto: |
+      Saignement de nez : qu'est-ce qui change entre un **choc minime** et un **choc violent** ?
+    verso: |
+      • **Choc minime** (traumatisme local) : **asseoir tête penchée en avant**, **se moucher**, **comprimer les narines 10 minutes** ; avis médical dans certains cas.
+      • **Choc violent** (traumatisme de la tête et de la face) : conduite à tenir devant un **traumatisme de la face**.
+
   - id: 05PR02-007
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
-      Hémorragie **vaginale** : comment installer la victime, et que lui proposer ?
+      Hémorragie **vaginale** : que fais-je ?
     verso: |
-      • L'**allonger**. Si elle présente une **grossesse visible** : **préférentiellement sur le côté gauche** ;
-      • lui proposer de mettre des **serviettes ou des pansements absorbants entre les cuisses**.
-
-  - id: 05PR02-008
-    type: basique
-    niveau: simple
-    themes: [bilan]
-    recto: |
-      Hémorragie vaginale : comment compléter le bilan ?
-    verso: |
-      • En identifiant la **couleur de l'écoulement** (rouge, marron, liquide clair ou trouble) ;
-      • en recherchant une éventuelle **grossesse** et des **antécédents de grossesse pathologique** (diabète, hypertension artérielle, etc.).
-
-  - id: 05PR02-009
-    type: basique
-    niveau: avance
-    recto: |
-      Hémorragie vaginale, victime enceinte : pourquoi l'allonger sur le côté gauche ?
-    verso: |
-      Pour éviter l'apparition d'une **détresse** par **compression de certains vaisseaux sanguins de l'abdomen**.
+      • **Allonger** la victime ; si elle présente une **grossesse visible** : **préférentiellement sur le côté gauche** ;
+      • compléter le bilan : **couleur de l'écoulement** (rouge, marron, liquide clair ou trouble), éventuelle **grossesse** et **antécédents de grossesse pathologique** (diabète, hypertension artérielle, etc.) ;
+      • lui proposer des **serviettes ou des pansements absorbants entre les cuisses**.
+      <i>Pourquoi le côté gauche : pour éviter l'apparition d'une détresse par compression de certains vaisseaux sanguins de l'abdomen.</i>
 
   - id: 05PR02-010
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie extériorisée par une **autre voie** (urinaire, anale) : que fais-je ?
     verso: |
@@ -103,11 +100,12 @@ cartes:
 
   - id: 05PR02-011
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
+    tags: [forme::situation]
     recto: |
-      Saignement de nez — mise en situation : une victime saigne du nez après un petit coup reçu sur le nez. Elle veut s'allonger. Que fais-je ?
+      Saignement de nez — mise en situation : une victime saigne du nez après avoir reçu un coup sur le nez, un choc minime (traumatisme local). Elle veut s'allonger. Que fais-je ?
     verso: |
-      • **Ne pas l'allonger** : l'asseoir, tête penchée en avant ;
+      • **Ne pas l'allonger** : l'asseoir, **tête penchée en avant** ;
       • lui faire **se moucher vigoureusement**, puis **comprimer les deux narines 10 minutes** sans relâcher ;
-      • demander un **avis médical**, car le saignement survient après un coup.
+      • demander un **avis médical**, car le saignement survient **après un coup**.

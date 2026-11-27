@@ -4,27 +4,21 @@ page: 120
 date: 07-2026
 pse: 1
 themes: [hemorragie]
+commentaire: >
+  Rattachement au déroulé : LOGI03-003.
 cartes:
   - id: 05FT02-001
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Compression manuelle : dans quel cas la réaliser ?
     verso: |
       Devant **toute hémorragie externe accessible**, quelle que soit sa localisation, **si elle ne présente pas de corps étranger**.
-
-  - id: 05FT02-002
-    type: basique
-    niveau: avance
-    recto: |
-      Compression manuelle : pourquoi est-ce le geste de base ?
-    verso: |
-      La plupart des hémorragies externes **s'arrêtent en appuyant** sur la plaie.
-      C'est une technique **facile et rapide**, **très efficace**, qui **suffit dans la plupart des cas**.
+      <i>Pourquoi : la plupart des hémorragies externes s'arrêtent en appuyant sur la plaie ; c'est une technique facile, rapide, très efficace, qui suffit dans la plupart des cas.</i>
 
   - id: 05FT02-003
     type: basique
-    niveau: avance
+    niveau: approfondi
     themes: [materiel]
     recto: |
       Compression manuelle : quel matériel ?
@@ -34,7 +28,7 @@ cartes:
 
   - id: 05FT02-004
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     recto: |
       Compression manuelle : comment la réaliser ?
@@ -45,7 +39,7 @@ cartes:
 
   - id: 05FT02-005
     type: basique
-    niveau: avance
+    niveau: approfondi
     maj: true
     themes: [nombreuses-victimes]
     recto: |
@@ -55,7 +49,7 @@ cartes:
 
   - id: 05FT02-006
     type: basique
-    niveau: avance
+    niveau: approfondi
     themes: [hygiene]
     recto: |
       Compression manuelle : quel risque pour la victime et pour moi ?
@@ -64,7 +58,7 @@ cartes:
 
   - id: 05FT02-007
     type: basique
-    niveau: avance
+    niveau: approfondi
     recto: |
       Compression manuelle : chez quelles victimes faut-il parfois la prolonger avant le pansement compressif ?
     verso: |
@@ -72,7 +66,7 @@ cartes:
 
   - id: 05FT02-008
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Compression manuelle : comment savoir qu'elle est efficace ?
     verso: |

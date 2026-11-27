@@ -4,10 +4,13 @@ page: 118
 date: 06-2018
 pse: 1
 themes: [hemorragie]
+commentaire: >
+  Rattachement au déroulé : LOGI03-002 et LOGI03-007 (branche « Extériorisée »
+  du sous-processus 03).
 cartes:
   - id: 05AC03-001
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Du sang sort par un orifice naturel (oreille, nez, bouche…) : de quel type d'hémorragie s'agit-il ?
     verso: |
@@ -15,7 +18,7 @@ cartes:
 
   - id: 05AC03-002
     type: basique
-    niveau: simple
+    niveau: essentiel
     themes: [trauma]
     recto: |
       Saignement par le **nez** ou par le **conduit de l'oreille** : de quoi peut-il être le signe ?
@@ -24,7 +27,7 @@ cartes:
 
   - id: 05AC03-003
     type: basique
-    niveau: avance
+    niveau: approfondi
     recto: |
       Hémorragie extériorisée : quelles sont ses origines possibles ?
     verso: |
@@ -32,15 +35,24 @@ cartes:
 
   - id: 05AC03-004
     type: basique
-    niveau: avance
+    niveau: essentiel
     recto: |
       La victime **crache** ou **vomit** : à quelle hémorragie dois-je penser ?
     verso: |
       À une **hémorragie extériorisée par la bouche** : un saignement par la bouche est le plus souvent lié à des **crachats** ou des **vomissements**.
 
+  - id: 05AC03-008
+    type: basique
+    niveau: essentiel
+    recto: |
+      **Sang dans les urines** ou **dans les selles**, **règles anormalement abondantes** ou **saignement vaginal inattendu** : à quoi dois-je penser ?
+    verso: |
+      À une **hémorragie extériorisée**.
+      Quelle que soit son origine, ce saignement peut être le **premier signe d'une maladie ou d'un traumatisme** qu'il importe de traiter sans retard.
+
   - id: 05AC03-005
     type: basique
-    niveau: avance
+    niveau: approfondi
     recto: |
       Hémorragie extériorisée : quelles pertes de sang inhabituelles peut-on observer par les voies urinaires, anale et vaginale ?
     verso: |
@@ -50,7 +62,7 @@ cartes:
 
   - id: 05AC03-006
     type: basique
-    niveau: avance
+    niveau: approfondi
     recto: |
       Hémorragie extériorisée : pourquoi ne pas la négliger ?
     verso: |
@@ -59,7 +71,7 @@ cartes:
 
   - id: 05AC03-007
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Hémorragie extériorisée : quel est le principe de mon action de secours ?
     verso: |

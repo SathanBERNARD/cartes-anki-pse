@@ -11,7 +11,15 @@ Ce fichier me sert de référence de travail. Les deux premières sections repre
 - Deux niveaux de détail : **simple** (l'essentiel pour l'examen : signes, conduites à tenir, valeurs chiffrées, branches clés des logigrammes) et **avancé** (en plus : causes, justifications, variantes, points clés des gestes, risques, cas particuliers).
 - Les niveaux sont gérés par **tags** dans un même paquet, pas par des paquets séparés.
 
+> **Ajout du 27/11/2026 — public débutant sur Anki.** La plupart des apprenants n'auront **jamais utilisé Anki**. Conséquences :
+> - le README explique les bases (une révision pas à pas, les boutons, les compteurs, la synchronisation) et comment passer d'un paquet à un autre, sans jargon ;
+> - les paquets doivent fonctionner **avec les réglages par défaut d'Anki**. Un réglage conseillé (ordre de présentation, nombre de nouvelles cartes) reste facultatif et doit être expliqué pas à pas ;
+> - une manipulation risquée (supprimer le paquet avant de réimporter) est signalée explicitement ;
+> - le choix entre les quatre paquets se fait en une question : « nouvel apprenant ou déjà formé ? PSE1 ou PSE2 ? ».
+
 ### Livrables
+> **Remplacé le 27/11/2026** : quatre paquets, `PSE1-essentiel`, `PSE2-essentiel`, `PSE1-complet` et `PSE2-complet` (voir la section F et la ligne éditoriale, § 6). Les niveaux `simple` / `avance` deviennent `essentiel` / `approfondi`.
+
 Deux fichiers `.apkg` générés depuis la même source :
 - `PSE1.apkg` : uniquement les cartes PSE1 ;
 - `PSE1-PSE2.apkg` : toutes les cartes, y compris les cartes `PSE::complementaire` *(ajout validé le 27/11/2026, voir B1)*.
@@ -146,6 +154,24 @@ Les retours du porteur du projet, à l'origine de [ligne-editoriale.md](ligne-ed
 
 Le chapitre test n'a jamais été publié (`ids-publies.txt` est vide). Ses `id` peuvent donc être renumérotés librement lors de la réécriture.
 
+### F. Les paquets — ✅ validé le 27/11/2026 (revue, point 9)
+
+Le porteur du projet propose de **séparer deux publics** : les **nouveaux apprenants** et les **personnes déjà formées** qui veulent entretenir leurs connaissances sur le long terme.
+
+Proposition : générer, depuis la même source, des **sous-ensembles qui partagent les mêmes GUID**, sur le même principe que PSE1 ⊂ PSE1-PSE2 :
+
+| Fichier | Contenu | Public |
+|---|---|---|
+| `PSE1-essentiel.apkg` | PSE1, niveau essentiel | nouvel apprenant PSE1 |
+| `PSE2-essentiel.apkg` | PSE1 + PSE2, niveau essentiel | nouvel apprenant PSE2 |
+| `PSE1-complet.apkg` | PSE1, tous niveaux | secouriste PSE1 formé, entretien |
+| `PSE2-complet.apkg` | tout, y compris les fiches complémentaires | secouriste PSE2 formé, entretien, formateurs |
+
+- **Passer d'un paquet à un autre ne fait rien perdre**, quel que soit le sens.
+- Dans les paquets essentiels, les nouvelles cartes arrivent **dans l'ordre du déroulé** : LOGI 00 et les regards d'abord, puis l'ordre du référentiel, « ce qui tue en premier ».
+- Les **réglages Anki** ne voyagent pas de façon fiable dans un `.apkg`. Le README conseillera donc, pour chaque public, un nombre de nouvelles cartes par jour.
+- Il faudra fixer la **cible de taille du noyau** (400 à 600 cartes pour le PSE1), puis la vérifier chapitre après chapitre.
+
 ## TODO
 
 - **Anatomie** : un sous-paquet de révision des parties du corps (bras, avant-bras, racine du membre, creux axillaire, pli de l'aine…), construit à partir de ce que dit le référentiel. À faire après le chapitre 05.
@@ -160,3 +186,6 @@ Le chapitre test n'a jamais été publié (`ids-publies.txt` est vide). Ses `id`
 - 27/11/2026 — Chapitre test rédigé (05AC02, 05PR01, 05AC03, 05PR02, 05FT02 à 05FT05, LOGI 03) : 111 notes. Constats en section D, première divergence dans DIVERGENCES.md.
 - 27/11/2026 — Retours sur le chapitre test (section E) ; projet de ligne éditoriale dans `Docs/ligne-editoriale.md`.
 - 27/11/2026 — Ligne éditoriale validée ; anatomie ajoutée à la TODO ; réécriture du chapitre test.
+- 27/11/2026 — Revue critique de la ligne éditoriale (`revue-ligne-editoriale.md`) : décisions intégrées à `ligne-editoriale.md` ; point « paquets » en section F ; identifiant de la carte affiché dans le champ Source.
+- 27/11/2026 — Quatre paquets (essentiel / complet), niveaux renommés `essentiel` / `approfondi`, ordre de présentation des nouvelles cartes ; mnémotechniques du référentiel autorisés ; test du contexte des mises en situation adopté.
+- 27/11/2026 — Public débutant sur Anki pris en compte (section « Public et usage ») ; README : bandeau « travail en cours », bases d'Anki, passage d'un paquet à l'autre ; chapitre test réécrit selon la ligne éditoriale revue.

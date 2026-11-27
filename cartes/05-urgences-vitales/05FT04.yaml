@@ -4,10 +4,13 @@ page: 123
 date: 07-2026
 pse: 1
 themes: [hemorragie]
+commentaire: >
+  Rattachement au déroulé : LOGI03-005.
 cartes:
   - id: 05FT04-001
+    tags: [prio::vitale]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Garrot : dans quel cas le poser, et où ?
     verso: |
@@ -16,7 +19,7 @@ cartes:
 
   - id: 05FT04-002
     type: basique
-    niveau: avance
+    niveau: approfondi
     recto: |
       Garrot : quelles sont les « situations particulières » qui l'indiquent ?
     verso: |
@@ -24,7 +27,7 @@ cartes:
 
   - id: 05FT04-003
     type: basique
-    niveau: avance
+    niveau: approfondi
     maj: true
     recto: |
       Garrot : comment arrête-t-il l'hémorragie ?
@@ -33,7 +36,7 @@ cartes:
 
   - id: 05FT04-004
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     themes: [materiel]
     recto: |
@@ -44,7 +47,7 @@ cartes:
 
   - id: 05FT04-005
     type: basique
-    niveau: avance
+    niveau: approfondi
     themes: [materiel]
     recto: |
       Garrot **improvisé** : quel matériel ?
@@ -53,8 +56,9 @@ cartes:
       • une **barre** de **10 à 20 cm** environ, en bois solide, PVC dur ou métal rigide, pour permettre le serrage.
 
   - id: 05FT04-006
+    tags: [prio::vitale]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Garrot : où le positionner ?
     verso: |
@@ -64,7 +68,7 @@ cartes:
 
   - id: 05FT04-007
     type: basique
-    niveau: avance
+    niveau: approfondi
     recto: |
       Garrot improvisé **avec barre** : comment le réaliser et maintenir le serrage ?
     verso: |
@@ -75,7 +79,7 @@ cartes:
 
   - id: 05FT04-008
     type: basique
-    niveau: avance
+    niveau: approfondi
     page: 124
     recto: |
       Garrot improvisé **sans barre** : comment le réaliser ?
@@ -86,8 +90,9 @@ cartes:
       • faire un **double nœud** de maintien.
 
   - id: 05FT04-009
+    tags: [prio::vitale]
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     page: 124
     recto: |
@@ -96,8 +101,9 @@ cartes:
       **L'heure de pose**, **lisiblement** (sur le garrot, sur une fiche, etc.), pour la **communiquer aux personnes qui assurent le relais**.
 
   - id: 05FT04-010
+    tags: [prio::vitale]
     type: basique
-    niveau: simple
+    niveau: essentiel
     page: 124
     recto: |
       Garrot posé : peut-il être desserré ?
@@ -106,7 +112,7 @@ cartes:
 
   - id: 05FT04-011
     type: basique
-    niveau: avance
+    niveau: approfondi
     page: 124
     recto: |
       Garrot posé, victime totalement recouverte : que dois-je faire, et pourquoi ?
@@ -114,9 +120,10 @@ cartes:
       **Vérifier régulièrement l'efficacité** du garrot, pour lui éviter une **hypothermie** préjudiciable en cas de saignement.
 
   - id: 05FT04-012
+    tags: [prio::vitale]
     refs: [05FT05]
     type: basique
-    niveau: simple
+    niveau: essentiel
     page: 124
     recto: |
       Garrot posé : le saignement persiste. Que fais-je ?
@@ -127,7 +134,7 @@ cartes:
   - id: 05FT04-013
     refs: ["05FT03 p. 122"]
     type: basique
-    niveau: avance
+    niveau: essentiel
     maj: true
     page: 124
     recto: |

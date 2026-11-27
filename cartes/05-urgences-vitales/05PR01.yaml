@@ -7,19 +7,20 @@ themes: [hemorragie]
 commentaire: >
   Les puces d'une procédure n'induisent pas systématiquement une hiérarchie
   stricte (préface du sommaire) : pas de numérotation d'étapes.
-  001 : l'exception « corps étranger / os visible » vient du cas particulier de
-  la fiche (et de l'indication de 05FT02).
-  Mises en situation 009 et 010 : le caractère « garrotable » de la zone
-  s'appuie sur 05FT04 (membres uniquement, pas trop près de la racine) et
-  05FT05 (pli de l'aine).
+  001 : l'exception « corps étranger » vient de l'indication de 05FT02 et du
+  cas particulier de la fiche.
+  012 : « membre inférieur, loin du pli de l'aine » → zone garrotable, déduit en
+  une étape de 05FT04 (garrot aux membres ; impossible trop près de la racine).
+  Rattachement au déroulé : LOGI00-001 et les cartes de LOGI03.
 cartes:
   - id: 05PR01-001
-    refs: [05FT02]
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
+    refs: [05FT02]
+    tags: [prio::vitale]
     recto: |
-      Hémorragie externe : quelles sont mes premières actions ?
+      Hémorragie externe : que fais-je en premier ?
     verso: |
       • **Me protéger les mains** par des gants à usage unique ;
       • **constater** l'hémorragie, si nécessaire en **écartant les vêtements** ;
@@ -28,7 +29,7 @@ cartes:
 
   - id: 05PR01-002
     type: basique
-    niveau: avance
+    niveau: approfondi
     maj: true
     themes: [hygiene]
     recto: |
@@ -39,27 +40,19 @@ cartes:
 
   - id: 05PR01-003
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
+    themes: [detresse]
     recto: |
       Hémorragie externe : la compression est en place. Que fais-je ensuite ?
     verso: |
       • **Maintenir la compression** (par la victime ou par moi) ;
       • **allonger** confortablement la victime : brancard, canapé, ou à défaut le sol.
-
-  - id: 05PR01-004
-    type: basique
-    niveau: avance
-    maj: true
-    themes: [detresse]
-    recto: |
-      Hémorragie externe : pourquoi allonger la victime ?
-    verso: |
-      La position allongée **retarde ou empêche** l'installation d'une **détresse** liée à la perte importante de sang.
+      <i>Pourquoi : la position allongée retarde ou empêche l'installation d'une détresse liée à la perte importante de sang.</i>
 
   - id: 05PR01-005
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     recto: |
       Hémorragie externe : je contrôle l'hémorragie par compression manuelle et je dois me libérer. Que mets-je en place ?
@@ -68,8 +61,9 @@ cartes:
 
   - id: 05PR01-006
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
+    tags: [prio::vitale]
     recto: |
       Hémorragie externe : la compression (manuelle et pansement compressif) est inefficace ou impossible. Qu'est-ce que j'utilise ?
     verso: |
@@ -78,7 +72,7 @@ cartes:
 
   - id: 05PR01-007
     type: basique
-    niveau: avance
+    niveau: approfondi
     maj: true
     themes: [nombreuses-victimes]
     recto: |
@@ -89,18 +83,19 @@ cartes:
 
   - id: 05PR01-008
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     recto: |
       Hémorragie externe : en plus des gestes d'arrêt du saignement, que fais-je pour la victime ?
     verso: |
       • La **rassurer**, en lui parlant régulièrement et en lui expliquant ce qui se passe ;
-      • la **réchauffer**, car l'hypothermie aggrave son état ;
+      • la **réchauffer** ;
       • la **protéger contre le froid** et les **intempéries**.
+      <i>Pourquoi : l'hypothermie aggrave l'état de la victime.</i>
 
   - id: 05PR01-009
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     themes: [detresse, bilan]
     recto: |
@@ -111,20 +106,23 @@ cartes:
 
   - id: 05PR01-010
     type: basique
-    niveau: simple
+    niveau: essentiel
     themes: [trauma]
+    tags: [prio::vitale]
     recto: |
       Hémorragie externe avec un **corps étranger** visible ou un **morceau d'os** visible (fracture ouverte) : que fais-je ?
     verso: |
-      • Je **ne touche ni au morceau d'os ni au corps étranger** : leur présence peut limiter le saignement, et les mobiliser pourrait aggraver la lésion.
-      • Si le saignement reste **important et massif** : je pose un **garrot**.
+      • Je **ne touche ni au morceau d'os ni au corps étranger** ;
+      • si le saignement reste **important et massif** : je pose un **garrot**.
+      <i>Pourquoi : leur présence peut limiter le saignement, et leur mobilisation pourrait aggraver la lésion.</i>
 
   - id: 05PR01-011
-    refs: [05FT03]
     type: basique
-    niveau: simple
+    niveau: essentiel
+    refs: [05FT02, 05FT03]
+    tags: [forme::situation]
     recto: |
-      Hémorragie externe — mise en situation : une victime consciente saigne abondamment de l'avant-bras. J'ai mis mes gants et constaté l'hémorragie. Que fais-je ?
+      Hémorragie externe — mise en situation : une victime consciente saigne abondamment d'une plaie de l'avant-bras, sans corps étranger. J'ai mis mes gants et constaté l'hémorragie. Que fais-je ?
     verso: |
       • Lui demander de **comprimer immédiatement** l'endroit qui saigne, ou à défaut comprimer à sa place ;
       • **maintenir** la compression ;
@@ -132,18 +130,20 @@ cartes:
       • relayer par un **pansement compressif** pour me libérer.
 
   - id: 05PR01-012
-    refs: [05FT04]
     type: basique
-    niveau: simple
+    niveau: essentiel
+    refs: [05FT04, "05FT04 p. 124"]
+    tags: [forme::situation]
     recto: |
-      Hémorragie externe — mise en situation : une plaie à mi-cuisse saigne. La compression manuelle puis le pansement compressif sont inefficaces. Que fais-je ?
+      Hémorragie externe — mise en situation : une plaie d'un membre inférieur, loin du pli de l'aine, saigne. La compression manuelle puis le pansement compressif sont inefficaces. Que fais-je ?
     verso: |
-      La zone est « garrotable » (membre inférieur) : je pose un **garrot**.
+      La zone est « garrotable » : je pose un **garrot**, à quelques centimètres de la plaie (**idéalement 5 à 7 cm**), **entre la plaie et la racine du membre**, **jamais sur une articulation**.
 
   - id: 05PR01-013
-    refs: ["05FT04 p. 124", 05FT05]
     type: basique
-    niveau: simple
+    niveau: essentiel
+    refs: ["05FT04 p. 124", 05FT05]
+    tags: [forme::situation]
     recto: |
       Hémorragie externe — mise en situation : une plaie au pli de l'aine saigne abondamment et la compression est inefficace. Que fais-je ?
     verso: |

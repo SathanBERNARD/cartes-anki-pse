@@ -20,7 +20,7 @@ IDS_PUBLIES = RACINE / "ids-publies.txt"
 RE_CODE_FICHE = re.compile(r"^(\d{2})(AC|PR|FT)(\d{2})$")
 RE_CODE_LOGI = re.compile(r"^LOGI(\d{2})$")
 RE_TROU = re.compile(r"\{\{c\d+::")
-NIVEAUX = ("simple", "avance")
+NIVEAUX = ("essentiel", "approfondi")
 TYPES_CARTE = ("basique", "trou")
 PSE_VALEURS = (1, 2, "complementaire")
 
@@ -40,6 +40,7 @@ class Carte:
     tags: list
     paquet: str
     pse: object            # 1 | 2 | "complementaire"
+    niveau: str = ""       # "essentiel" | "approfondi"
     medias: set = field(default_factory=set)
     fichier: str = ""
     references: list = field(default_factory=list)  # textes « code — titre — doc, p. N »
@@ -114,11 +115,27 @@ def charger(dossier=CARTES, fichier_ids=IDS_PUBLIES):
     retires = set()
     fichiers = sorted(Path(dossier).rglob("*.yaml"))
 
-    def ordre(chemin):
-        code = chemin.stem
+    debut = [str(x) for x in config.get("ordre_debut") or []]
+
+    def cle_ordre(code):
+        """Ordre de présentation des nouvelles cartes : d'abord config.ordre_debut,
+        puis l'ordre du référentiel ; un logigramme se place après la fiche
+        indiquée par « apres » dans config.yaml, sinon à la fin."""
+        if code in debut:
+            return (0, debut.index(code), 0)
         if code in catalogue:
-            return (0, catalogue[code]["ordre"])
-        return (1, code)
+            return (1, catalogue[code]["ordre"], 0)
+        m = RE_CODE_LOGI.match(code)
+        if m:
+            apres = (config["logigrammes"].get(m[1]) or {}).get("apres")
+            if apres and apres != code:
+                k = cle_ordre(str(apres))
+                return (k[0], k[1], 1)
+            return (2, int(m[1]), 0)
+        return (3, 0, 0)
+
+    def ordre(chemin):
+        return cle_ordre(chemin.stem)
 
     for chemin in sorted(fichiers, key=ordre):
         rel = chemin.relative_to(dossier).as_posix()
@@ -277,6 +294,7 @@ def charger(dossier=CARTES, fichier_ids=IDS_PUBLIES):
                 elif texte not in references:
                     references.append(texte)
             source = "<br>".join(html.escape(r) for r in references)
+            source += f"<br>Carte {cid}"
             if modele == "basique":
                 champs = {"Recto": en_html(c["recto"]), "Verso": en_html(c["verso"])}
             else:
@@ -286,7 +304,7 @@ def charger(dossier=CARTES, fichier_ids=IDS_PUBLIES):
 
             cartes.append(Carte(id=cid, modele=modele, champs=champs,
                                 tags=list(dict.fromkeys(tags)), paquet=paquet,
-                                pse=pse, medias=medias, fichier=rel,
+                                pse=pse, niveau=c.get("niveau"), medias=medias, fichier=rel,
                                 references=references))
 
     # Un id publié ne doit jamais disparaître sans être déclaré retiré

@@ -4,26 +4,21 @@ page: 121
 date: 07-2026
 pse: 1
 themes: [hemorragie]
+commentaire: >
+  Rattachement au déroulé : LOGI03-004 et LOGI03-005.
 cartes:
   - id: 05FT03-001
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Pansement compressif : dans quel cas le poser ?
     verso: |
       Pour **relayer une compression manuelle efficace**, **lorsque la localisation le permet**.
-
-  - id: 05FT03-002
-    type: basique
-    niveau: avance
-    recto: |
-      Pansement compressif : à quoi sert-il ?
-    verso: |
-      À **libérer le secouriste** tout en **maintenant une pression suffisante** sur la plaie pour arrêter l'hémorragie.
+      <i>Pourquoi : il libère le secouriste tout en maintenant une pression suffisante sur la plaie pour arrêter l'hémorragie.</i>
 
   - id: 05FT03-003
     type: basique
-    niveau: avance
+    niveau: approfondi
     maj: true
     themes: [materiel]
     recto: |
@@ -33,19 +28,11 @@ cartes:
       **D'urgence** : de **fabrication industrielle** (coussin hémostatique, pansement de type israélien, pansement OLAES, etc.). Il peut contenir dans le même emballage :
       • un tampon de mousse, une compresse stérile et une bande élastique ;
       • ou une bande élastique équipée d'un tampon de gaze, une languette de maintien (applicateur de pression) et un élément de fermeture.
-
-  - id: 05FT03-004
-    type: basique
-    niveau: avance
-    themes: [materiel]
-    recto: |
-      Pansement compressif : pourquoi l'élasticité de la bande est-elle importante ?
-    verso: |
-      Pour obtenir une **pression suffisante** et **maintenir l'arrêt du saignement**.
+      <i>Pourquoi une bande élastique : son élasticité permet d'obtenir une pression suffisante pour maintenir l'arrêt du saignement.</i>
 
   - id: 05FT03-005
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     recto: |
       Pansement compressif : quelles règles s'appliquent dans tous les cas ?
@@ -56,7 +43,7 @@ cartes:
 
   - id: 05FT03-006
     type: basique
-    niveau: avance
+    niveau: approfondi
     maj: true
     recto: |
       Pansement compressif **d'urgence** : comment le poser en général (selon les instructions du fabricant) ?
@@ -70,7 +57,7 @@ cartes:
 
   - id: 05FT03-007
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     page: 122
     recto: |
@@ -82,7 +69,7 @@ cartes:
 
   - id: 05FT03-008
     type: basique
-    niveau: avance
+    niveau: approfondi
     page: 122
     themes: [nombreuses-victimes]
     recto: |
@@ -97,7 +84,7 @@ cartes:
 
   - id: 05FT03-009
     type: basique
-    niveau: simple
+    niveau: essentiel
     page: 122
     recto: |
       Pansement compressif : le saignement reprend à travers (suintement de sang). Que fais-je ?
@@ -106,7 +93,7 @@ cartes:
 
   - id: 05FT03-010
     type: basique
-    niveau: simple
+    niveau: essentiel
     page: 122
     recto: |
       Pansement compressif : quels signes chez la victime doivent me faire demander rapidement un avis médical ?
@@ -115,7 +102,7 @@ cartes:
 
   - id: 05FT03-011
     type: basique
-    niveau: avance
+    niveau: approfondi
     page: 122
     recto: |
       Pansement compressif : quelles localisations ne permettent pas de comprimer suffisamment ? Que faire alors ?

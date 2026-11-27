@@ -21,14 +21,14 @@ commentaire: notes internes, non exportées
 cartes:
   - id: 05FT04-001         # <code>-NNN, définitif
     type: basique          # basique | trou
-    niveau: simple         # simple | avance
+    niveau: essentiel      # essentiel | approfondi
     recto: Dans quel cas pose-t-on un garrot ?
     verso: |
       Réponse.
       Un retour à la ligne est conservé ; **gras** possible.
   - id: 05FT04-002
     type: trou
-    niveau: avance
+    niveau: approfondi
     page: 124              # facultatif : page précise dans la fiche
     texte: Le garrot se pose {{c1::…}}.
     extra: complément affiché au verso (facultatif)
@@ -40,7 +40,7 @@ cartes:
 |---|---|---|
 | `id` | oui | `<code>-NNN`. Ne jamais le modifier ni le réutiliser : il détermine le GUID Anki. |
 | `type` | oui | `basique` (recto/verso) ou `trou` (texte à trous Anki : `{{c1::…}}`, `{{c2::…}}`…, chaque trou devient une carte) |
-| `niveau` | oui | `simple` ou `avance` |
+| `niveau` | oui | `essentiel` ou `approfondi` |
 | `recto`, `verso` | si basique | question, réponse |
 | `texte`, `extra` | si trou | texte avec trous, complément facultatif |
 | `page` | non | page précise, comprise dans la fiche (par défaut : la page de la fiche) |
@@ -64,6 +64,7 @@ cartes:
 | `chapitre::05`, `fiche::05FT04` | fiches du référentiel |
 | `logi::03` | logigrammes |
 | `theme::…` | `themes` de la fiche et de la carte |
+| `prio::vitale`, `forme::situation` | ajoutés à la main par la clé `tags` de la carte (voir la ligne éditoriale § 3.9 et § 3.11) |
 | `maj::2026` | toutes les cartes d'une fiche dont la date est **surlignée** dans le sommaire (fiche nouvelle ou entièrement modifiée), toutes les cartes de logigramme (document nouveau), et les cartes avec `maj: true` |
 
 ## Contrôles de `validate.py`
@@ -75,6 +76,11 @@ cartes:
 - Aucun `id` listé dans `ids-publies.txt` ne disparaît sans figurer dans `retires`.
 - Page comprise dans la fiche, image présente dans `media/`, thèmes déclarés.
 - Tags `PSE::`, `niveau::`, `type::`, `fiche::`/`logi::` et champ Source présents sur chaque carte.
+
+## Ordre de présentation et paquets
+
+- **Ordre** : les nouvelles cartes sont numérotées d'abord selon `ordre_debut` (`config.yaml` : LOGI 00 et les regards du bilan), puis dans l'ordre du référentiel. Un logigramme se place juste après la fiche indiquée par `apres` dans `config.yaml`, sinon à la fin. À l'intérieur d'un fichier, on garde l'ordre des cartes.
+- **Paquets** (`PAQUETS` dans `build.py`) : `PSE1-essentiel`, `PSE2-essentiel`, `PSE1-complet`, `PSE2-complet`. Ce sont des sous-ensembles d'une même source : une carte a le même GUID partout.
 
 ## Publier une version
 

@@ -1,4 +1,4 @@
-"""Génère dist/PSE1.apkg et dist/PSE1-PSE2.apkg à partir de cartes/.
+"""Génère les quatre paquets de dist/ à partir de cartes/ (voir PAQUETS).
 
 Usage : python build.py [--cartes DOSSIER] [--sortie DOSSIER] [--enregistrer-ids]
 
@@ -26,6 +26,19 @@ PREFIXE_GUID = "cartes-anki-pse"
 # ---------------------------------------------------------------------------
 
 DEPOT = "https://github.com/SathanBERNARD/cartes-anki-pse"
+
+# Les paquets sont des sous-ensembles d'une même source : une carte a le même
+# GUID partout, on passe de l'un à l'autre sans perdre sa progression.
+PAQUETS = [
+    ("PSE1-essentiel.apkg", "PSE1 — essentiel (nouvel apprenant)",
+     lambda c: c.pse == 1 and c.niveau == "essentiel"),
+    ("PSE2-essentiel.apkg", "PSE1 et PSE2 — essentiel (nouvel apprenant)",
+     lambda c: c.pse in (1, 2) and c.niveau == "essentiel"),
+    ("PSE1-complet.apkg", "PSE1 — complet (entretien des connaissances)",
+     lambda c: c.pse == 1),
+    ("PSE2-complet.apkg", "PSE1, PSE2 et fiches complémentaires — complet (entretien des connaissances)",
+     lambda c: True),
+]
 
 CSS = """
 .card {
@@ -99,16 +112,19 @@ def construire(cartes, fichier, intitule, version, config):
         f"<b>{intitule}</b> — version {version}<br>"
         f"D'après les {config['referentiel']} et les {config['logigrammes_source']} "
         f"(DGSCGC). Le référentiel fait foi.<br>"
+        f"Une carte est réussie si vous citez <b>tous les mots en gras</b> de la réponse.<br>"
+        f"Ces cartes complètent la formation pratique, elles ne la remplacent pas.<br>"
         f'Sources et corrections : <a href="{DEPOT}">{DEPOT}</a>'))}
     medias = set()
-    for c in cartes:
+    for position, c in enumerate(cartes):
         if c.paquet not in paquets:
             paquets[c.paquet] = genanki.Deck(id_paquet(c.paquet), c.paquet)
         modele = MODELE_BASIQUE if c.modele == "basique" else MODELE_TROU
         champs = [c.champs[f["name"]] for f in modele.fields]
         paquets[c.paquet].add_note(genanki.Note(
             model=modele, fields=champs, tags=c.tags,
-            guid=genanki.guid_for(PREFIXE_GUID, c.id)))
+            guid=genanki.guid_for(PREFIXE_GUID, c.id),
+            due=position))  # ordre de présentation des nouvelles cartes
         medias |= c.medias
     paquet = genanki.Package(list(paquets.values()))
     paquet.media_files = [str(MEDIA / m) for m in sorted(medias)]
@@ -127,8 +143,9 @@ def notes_de_version(version):
         if dedans:
             section.append(ligne)
     corps = "\n".join(section).strip() or "Voir CHANGELOG.md."
-    return (f"{corps}\n\n**Installation** : téléchargez `PSE1.apkg` (PSE1) ou "
-            f"`PSE1-PSE2.apkg` (tout), puis ouvrez-le avec Anki. Voir le README.\n")
+    return (f"{corps}\n\n**Quel fichier ?** Nouvel apprenant : `PSE1-essentiel.apkg` ou "
+            f"`PSE2-essentiel.apkg`. Secouriste déjà formé : `PSE1-complet.apkg` ou "
+            f"`PSE2-complet.apkg`. Voir le README.\n")
 
 
 def main():
@@ -150,10 +167,9 @@ def main():
     version = (RACINE / "VERSION").read_text(encoding="utf-8").strip()
     sortie = Path(args.sortie)
     sortie.mkdir(parents=True, exist_ok=True)
-    construire([c for c in cartes if c.pse == 1], sortie / "PSE1.apkg",
-               "Cartes PSE1", version, config)
-    construire(cartes, sortie / "PSE1-PSE2.apkg",
-               "Cartes PSE1 et PSE2", version, config)
+    for nom, intitule, garder in PAQUETS:
+        construire([c for c in cartes if garder(c)], sortie / nom,
+                   f"Cartes {intitule}", version, config)
 
     (sortie / "notes-de-version.md").write_text(notes_de_version(version), encoding="utf-8")
 

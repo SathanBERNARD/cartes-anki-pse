@@ -7,6 +7,6 @@ pse: complementaire
 cartes:
   - id: 08AC07-001
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: Question complémentaire de test ?
     verso: Réponse de test.

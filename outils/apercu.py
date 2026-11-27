@@ -37,8 +37,8 @@ CONSIGNES = """<div class="consignes">
 Vérifier pour chaque carte : fidélité au référentiel (aucun ajout, valeurs exactes), utilité pour le
 secouriste, clarté de la question. Les <b>références</b> indiquent où vérifier dans les
 Références techniques nationales PSE (RTN) ou les logigrammes.<br>
-Niveau <b>simple</b> = automatismes à connaître pour l'examen et l'intervention ;
-<b>avancé</b> = compréhension, justifications, cas particuliers.
+Niveau <b>essentiel</b> = automatismes à connaître pour l'examen et l'intervention ;
+<b>approfondi</b> = compréhension, justifications, cas particuliers.
 Pour signaler une remarque, noter l'<b>identifiant</b> de la carte (ex. 05PR01-003).
 </div>"""
 
@@ -48,7 +48,7 @@ def trous(texte):
 
 
 def carte_html(c):
-    niveau = "simple" if "niveau::simple" in c.tags else "avancé"
+    niveau = c.niveau
     pse = str(c.pse).replace("complementaire", "complémentaire")
     maj = " · <b>modifié en 2026</b>" if "maj::2026" in c.tags else ""
     themes = ", ".join(t.split("::")[1] for t in c.tags if t.startswith("theme::"))

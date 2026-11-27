@@ -8,12 +8,12 @@ themes: [hemorragie]
 cartes:
   - id: LOGI03-001
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: Condition de test → ?
     verso: Action de test.
   - id: LOGI03-002
     type: basique
-    niveau: avance
+    niveau: essentiel
     pse: 2
     opt: true
     recto: Branche PSE2 optionnelle de test → ?

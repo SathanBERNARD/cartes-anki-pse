@@ -4,10 +4,12 @@ page: 125
 date: 07-2026
 pse: 1
 themes: [hemorragie]
+commentaire: >
+  Rattachement au déroulé : LOGI03-005.
 cartes:
   - id: 05FT05-001
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Gaze imbibée de substance hémostatique : pour quelles hémorragies ?
     verso: |
@@ -16,7 +18,7 @@ cartes:
 
   - id: 05FT05-002
     type: basique
-    niveau: avance
+    niveau: approfondi
     themes: [materiel]
     recto: |
       Gaze hémostatique : qu'est-ce que c'est, et comment arrête-t-elle le saignement ?
@@ -26,7 +28,7 @@ cartes:
 
   - id: 05FT05-003
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     recto: |
       Gaze hémostatique : comment la mettre en place ?
@@ -38,34 +40,37 @@ cartes:
 
   - id: 05FT05-004
     type: basique
-    niveau: avance
+    niveau: approfondi
     recto: |
       Gaze hémostatique posée : que dois-je noter ?
     verso: |
       Le **nombre** de gazes utilisées, l'**heure** de la pose et leurs **localisations**.
 
   - id: 05FT05-005
+    tags: [prio::vitale]
     type: basique
-    niveau: simple
+    niveau: essentiel
     recto: |
       Gaze hémostatique en place : puis-je la retirer de la plaie ?
     verso: |
       **JAMAIS.**
 
   - id: 05FT05-006
+    tags: [prio::vitale]
     type: basique
-    niveau: simple
+    niveau: essentiel
     maj: true
     themes: [trauma]
     recto: |
       Gaze hémostatique : dans quels cas ne pas la poser ?
     verso: |
       • **Jamais au contact des organes et des viscères** ;
-      • **contre-indiquée en présence de corps étrangers**, car sa mise en place peut aggraver la lésion et le saignement.
+      • **contre-indiquée en présence de corps étrangers**.
+      <i>Pourquoi : en présence de corps étrangers, sa mise en place peut aggraver la lésion et le saignement.</i>
 
   - id: 05FT05-007
     type: basique
-    niveau: avance
+    niveau: approfondi
     recto: |
       Gaze hémostatique : le saignement persiste. Que fais-je ?
     verso: |
@@ -73,7 +78,7 @@ cartes:
 
   - id: 05FT05-008
     type: basique
-    niveau: avance
+    niveau: approfondi
     themes: [nombreuses-victimes]
     recto: |
       Gaze hémostatique, nombreuses victimes : je ne peux pas comprimer moi-même. Que fais-je ?
@@ -82,7 +87,7 @@ cartes:
 
   - id: 05FT05-009
     type: basique
-    niveau: avance
+    niveau: approfondi
     recto: |
       Gaze hémostatique : comment savoir qu'elle est efficace ?
     verso: |

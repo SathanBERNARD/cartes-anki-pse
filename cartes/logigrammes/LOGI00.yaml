@@ -1,0 +1,23 @@
+code: LOGI00
+titre: Pour toute intervention
+page: 3
+date: 07-2026
+pse: 1
+themes: [bilan]
+commentaire: >
+  Socle du déroulé (présenté en premier). Fichier commencé avec le chapitre
+  test : seule la branche « Hémorragie » du 2e regard est rédigée. À compléter
+  avec le chapitre 04 (regards du bilan).
+cartes:
+  - id: LOGI00-001
+    type: basique
+    niveau: essentiel
+    refs: ["05AC02"]
+    themes: [hemorragie]
+    tags: [prio::vitale]
+    recto: |
+      Bilan, **2e regard** : après l'échange spontané, quelle question me poser, et où mène chaque réponse ?
+    verso: |
+      **Hémorragie ?**
+      • oui → sous-processus **03 « Arrêter l'hémorragie »** ;
+      • non ou traitée → **voies aériennes libres ?**

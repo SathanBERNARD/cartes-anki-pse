@@ -1,78 +1,124 @@
 # Ligne éditoriale
 
-Rédigée le 27/11/2026 après la relecture du chapitre test, puis validée par le porteur du projet le même jour. Elle remplace la partie « Rédaction des cartes » du cahier des charges.
+Rédigée le 27/11/2026 après la relecture du chapitre test. Elle a été revue le même jour à partir de la [revue critique](revue-ligne-editoriale.md), puis validée point par point par le porteur du projet. Elle remplace la partie « Rédaction des cartes » du cahier des charges.
+
+Légende : **[à tester]** = adopté à titre d'essai, à réévaluer sur un chapitre · **[proposé]** = en attente de validation.
 
 ## 1. À quoi servent les cartes
 
-Elles doivent faire ressortir **le bon réflexe au bon moment de l'intervention**. On ne demande pas au secouriste de réciter le référentiel. On lui fait mémoriser ce qu'il doit faire, vérifier ou dire à un moment précis, sans rien oublier.
+Elles doivent faire ressortir **le bon réflexe au bon moment de l'intervention**. On ne demande pas au secouriste de réciter le référentiel. On lui fait mémoriser ce qu'il doit **reconnaître**, **faire**, **vérifier** ou **dire** à un moment précis, sans rien oublier.
+
+Les cartes **complètent** la formation pratique et ne la remplacent pas (voir le README). On ne retient donc que ce qui sert à **décider** ou à bien **exécuter un point clé** d'un geste.
 
 ## 2. Deux priorités
 
 | Priorité | Contenu | Niveau |
 |---|---|---|
-| **1. Automatismes** | conduites à tenir, gestes, valeurs chiffrées, vérifications avant et après un geste, consignes à donner à la victime, contre-indications, ce qu'on cherche à chaque regard du bilan | `niveau::simple` |
-| **2. Compréhension** | définitions, causes, mécanismes, justifications, cas rares. Utile quand la situation est complexe et laisse le temps de réfléchir. | `niveau::avance` |
+| **1. Automatismes** | reconnaître une situation, conduites à tenir, gestes, valeurs chiffrées, vérifications avant et après un geste, consignes à donner, contre-indications et interdits, ce qu'on cherche à chaque regard du bilan | `niveau::essentiel` |
+| **2. Compréhension** | définitions, causes, mécanismes, justifications détaillées, cas rares. Utile quand la situation est complexe et laisse le temps de réfléchir. | `niveau::approfondi` |
 
-Les fiches **AC** (apports de connaissances) servent surtout à la priorité 2 : elles donnent le contexte. Elles vont en niveau avancé, sauf ce qui sert directement à agir, par exemple le critère « un mouchoir imbibé en quelques secondes » pour reconnaître une hémorragie.
+Les fiches **AC** servent surtout à la priorité 2. Elles vont en niveau approfondi, sauf ce qui sert directement à reconnaître ou à agir. Il n'y a pas de plafond au nombre de cartes par fiche AC, et leurs cartes peuvent être plus longues.
 
-Il n'y a **pas de plafond** au nombre de cartes par fiche AC. Leurs cartes peuvent être plus longues que les autres. Quand le verso contient une liste, les **mots-clés** que le secouriste doit ressortir pour valider la carte sont **en gras**.
+Les niveaux déterminent les paquets (§ 6).
 
 ## 3. Écrire les cartes
 
-### 3.0 Le mot du terrain en tête de carte (indice de récupération)
-**Objectif** : quand le secouriste se dit « j'ai une hémorragie », ce mot doit lui rappeler le contenu des cartes.
+### 3.1 L'indice de terrain en tête de carte
+**Objectif** : quand le secouriste se dit « j'ai une hémorragie », ou qu'il **voit** une flaque de sang sous un blouson, cet indice doit lui rappeler le contenu des cartes.
 
-**Principe** (psychologie cognitive) : une connaissance peut être stockée en mémoire (*disponible*) sans revenir au bon moment (*accessible*). On s'en souvient mieux quand l'indice présent au moment du rappel est le même que celui présent lors de l'apprentissage. C'est la *spécificité de l'encodage*, décrite par Tulving. Les cartes entraînent donc le rappel à partir de l'indice que le secouriste aura vraiment sur le terrain. Une question vague, qui oblige à un rappel libre, n'entraîne pas ce réflexe.
+**Principe** (psychologie cognitive) : une connaissance peut être stockée en mémoire (*disponible*) sans revenir au bon moment (*accessible*). On s'en souvient mieux quand l'indice présent au moment du rappel est le même que celui présent lors de l'apprentissage. C'est la *spécificité de l'encodage* (Tulving).
 
 **Règles** :
-- **Le recto commence par l'indice de terrain**, suivi de deux-points : le mot que le secouriste se dit ou le signe qu'il voit. Exemples : « **Hémorragie externe** : … », « **Garrot posé** : … », « **Saignement de nez** après un choc minime : … ».
-- **Toujours le même indice pour la même notion** : on écrit partout « hémorragie externe », pas tantôt « saignement abondant », tantôt « hémorragie ». Le terme est celui du référentiel.
-- **Les signes observés sont aussi des indices.** Si le référentiel relie un signe à une notion, la carte part du signe. Par exemple, le référentiel dit qu'un saignement par la bouche est le plus souvent lié à des crachats ou des vomissements. La carte devient : « **La victime crache ou vomit** : à quelle hémorragie dois-je penser ? »
-- **Éviter les rectos sans indice** comme « Qu'est-ce que… ? » ou « Pourquoi… ? » : on les réécrit sous la forme « **Indice** : … ».
+- **Le recto commence par l'indice**, suivi de deux-points. Exemples : « **Hémorragie externe** : … », « **Garrot posé** : … ».
+- **Même notion, même mot** : on reprend toujours le terme du référentiel.
+- **Pas de recto sans indice** du type « Qu'est-ce que… ? ».
 
-### 3.1 Une question qui part d'une situation
-Le recto décrit **le moment de l'intervention** où le secouriste a besoin de l'information, vu de son côté :
+### 3.2 Les cartes dans les deux sens
+Pour une même notion, on écrit des cartes qui s'abordent par des côtés différents :
+- **signe → hypothèse** : « **La victime crache ou vomit** : à quelle hémorragie dois-je penser ? ». Uniquement si le référentiel relie ce signe à cette notion, en général dans les rubriques « Signes » des fiches AC.
+- **hypothèse → action** : « **Hémorragie externe** : quelles sont mes premières actions ? »
 
-- ✅ « Plaie simple soignée : que dois-je conseiller à la victime ? », à condition que le référentiel parle bien de conseils à donner. On ne dit « avant de la laisser » que si le texte le précise.
-- ✅ « Hémorragie externe, je la recherche : qu'est-ce qui peut la masquer ? »
-- ✅ « Avant de poser une attelle, que dois-je vérifier ? » puis « Attelle posée : que dois-je vérifier ? »
-- ❌ « Quelle est la définition de… ? » : seulement pour les définitions utiles, en niveau avancé.
-- ❌ « Quelles sont les causes de… ? » sans contexte. On écrit plutôt : « Dans quelles circonstances dois-je penser à rechercher une hémorragie externe ? »
+### 3.3 Plusieurs portes d'entrée, mais pas de doublon strict
+- **Interdit** : le **doublon strict**, c'est-à-dire la même question avec la même réponse. Par exemple, une carte « critère » qui répète la définition.
+- **Encouragé** : **la même connaissance abordée par des entrées différentes**. Ce peut être un signe, un moment du bilan, une mise en situation, une carte de logigramme ou une carte de discrimination (§ 3.8). Chaque entrée multiplie les chances que la connaissance revienne sur le terrain.
 
-### 3.2 Les listes à ressortir en entier
-Ce qu'il faut citer **sans rien oublier**, comme les signes qui doivent faire reconsulter, les vérifications ou les consignes, devient **une carte de restitution** :
+### 3.4 Questions ouvertes et questions ciblées
+**Penser à faire quelque chose est aussi important que savoir comment le faire.** Par exemple, penser à changer la position de la victime compte autant que connaître la bonne position. On écrit donc deux types de questions :
+- **Questions ouvertes** (« … : que fais-je ? »), pour les mises en situation et les conduites à tenir. Elles vérifient qu'on **pense** à chaque action. Elles ne donnent pas d'indice sur le type de réponse attendu.
+- **Questions ciblées** (« … : quelle position ? », « … : que dois-je noter ? »), pour les détails. Elles vérifient qu'on **sait** faire l'action.
 
-- recto : la situation, avec le nombre d'éléments attendus (« 5 signes ») ;
-- verso : la liste exacte du référentiel, présentée en puces.
+**[à tester]** Indiquer le nombre d'éléments attendus (« 3 cas ») seulement dans les questions ciblées sur une liste, jamais dans les questions ouvertes.
 
-Au-delà de 5 ou 6 éléments, on découpe en sous-listes qui ont du sens, chacune avec son propre déclencheur.
+### 3.5 Les listes et le critère de réussite
+- **Critère de réussite** : une carte est réussie si **tous les mots en gras** du verso ont été cités. Ce critère sera expliqué dans le README et dans la description du paquet.
+- **[à tester]** **Jusqu'à 6 ou 7 éléments** par liste, quand la liste **s'utilise d'un seul bloc** sur le terrain : questions à poser à la victime, conseils à lui donner, signes à rechercher. Dans ce cas, la scinder serait contre-productif.
+- On scinde une liste seulement quand elle **mélange des moments ou des décisions différents**. Par exemple, la pose d'un garrot d'un côté, et ce que l'on note une fois le garrot posé de l'autre.
+- **Pas de texte à trous.**
+- On suit les cartes que les apprenants ratent sans cesse (les « sangsues », voir le README) pour savoir si les listes longues posent problème.
 
-**Pas de texte à trous.** Le modèle « PSE Trou » reste disponible dans les outils, mais on ne s'en sert plus.
+### 3.6 Le « pourquoi » au verso, s'il est dans le référentiel
+Au verso d'une carte, on peut ajouter une ligne **« Pourquoi : … »**, **sans gras** : elle n'est pas exigée pour réussir la carte.
+- Elle **reprend une justification écrite dans le référentiel** : la rubrique « Justification » d'une fiche FT, un « car… », une note de bas de page, ou les « Risques & conséquences » d'une fiche AC. Sa page est citée dans les références.
+- **Si le référentiel ne donne pas de justification, on n'écrit pas de « pourquoi ».** On ne la déduit jamais.
 
-### 3.3 Les exceptions sur la carte du geste
-Une contre-indication ou un cas où le geste ne s'applique pas figure **sur la carte du geste**. Exemple : « comprimer l'endroit qui saigne… **sauf s'il y a un corps étranger** ». On ne la relègue pas sur une carte à part, que l'apprenant pourrait réviser sans l'autre.
+Exemple : « Allonger la victime. *Pourquoi : la position allongée retarde ou empêche l'installation d'une détresse liée à la perte importante de sang* (05PR01, note 2). »
 
-### 3.4 Pas de doublon
-Une information n'apparaît que sur une seule carte. Si une définition contient déjà un critère, on ne fait pas une seconde carte pour ce critère. C'était le cas de 05AC02-003, déjà couverte par la définition. Quand un logigramme reprend une fiche mot pour mot, on garde la carte de la fiche.
+### 3.7 Situer chaque fiche dans le déroulé
+Chaque fiche a au moins une carte qui la **rattache au déroulé de l'intervention** : à quel regard du bilan, dans quel sous-processus de LOGI 00. Les **4 regards** et **LOGI 00** forment le socle : ce sont les premières cartes à apprendre.
+Quand ce rattachement n'a pas de sens pour une fiche (formation, informations générales…), on l'indique dans le `commentaire` du fichier, pour que la relecture le vérifie.
 
-### 3.5 Les mises en situation
-Dans les fiches PR, c'est le format principal : une situation courte et réaliste. La réponse donne les actions dans un ordre logique, mais sans numérotation imposée, car les puces du référentiel ne fixent pas toujours l'ordre. On les tire du référentiel, et on cite dans `refs` toutes les fiches que la situation combine.
+### 3.8 Distinguer des situations voisines
+On écrit des **cartes de discrimination** pour les confusions qui conduisent à appliquer une mauvaise conduite à tenir. Exemples : « **Saignement de nez** : qu'est-ce qui change entre un choc minime et un choc violent ? », hémorragie externe ou extériorisée, zone garrotable ou non. Ces cartes ne s'appuient que sur le référentiel et citent toutes les fiches concernées.
 
-### 3.6 Les logigrammes
-Une carte par **embranchement**, sous la forme « je suis à tel point, telle condition est vraie : que fais-je ? ». L'image du logigramme s'affiche au verso. On ne crée pas de carte pour une case qui recopie une fiche.
+### 3.9 Interdits et erreurs graves
+- **[à tester]** Le tag **`prio::vitale`** marque les cartes qui touchent directement au pronostic vital ou à une erreur grave. Ces cartes ne sont **pas révisées plus souvent** : le tag sert à faire un paquet filtré de révision rapide, à relire ces cartes en priorité, et à composer le noyau (§ 6).
+- Un « ne jamais », « uniquement » ou « jamais » du référentiel est rappelé **sur la carte du geste**. Il peut aussi avoir **sa propre carte**, quand c'est une porte d'entrée utile (§ 3.3).
 
-### 3.7 Toujours citer ses références
-Chaque carte affiche sa source : code, titre, document et page. Quand une carte s'appuie sur plusieurs fiches ou logigrammes (mise en situation, carte de logigramme qui renvoie à une fiche), **toutes** sont citées avec la clé `refs`. Exemple : `refs: [05FT04, "05FT05 p. 125"]`. La fiche du fichier est toujours citée en premier.
+### 3.10 Les exceptions sur la carte du geste
+Une contre-indication figure **sur la carte du geste**. Exemple : « la compression manuelle s'applique si la plaie **ne présente pas de corps étranger** ».
+
+### 3.11 Les mises en situation
+C'est le format principal des fiches PR. La réponse donne les actions sans numérotation imposée, car les puces du référentiel ne fixent pas toujours l'ordre. Toutes les fiches combinées sont citées dans `refs`.
+
+**Test de la règle « le contexte n'introduit aucune règle »**. Pour chaque élément du contexte, on se demande : *si je le change, la réponse change-t-elle ?*
+- **Non** : c'est du **décor** (lieu, âge sans incidence, prénom…). Il est permis, à condition d'être réaliste.
+- **Oui** : c'est une **condition**. Elle doit être **écrite dans le référentiel, avec ses mots**, et sa fiche doit être citée. Par exemple, on écrit « choc minime (traumatisme local) » et non « petit coup sur le nez ».
+- Une condition **déduite** de plusieurs fiches (par exemple « mi-cuisse » pour « zone garrotable ») n'est permise que si la déduction tient en une étape, et elle est signalée dans le `commentaire`. Ces cartes portent le tag `forme::situation` et sont relues en priorité par les formateurs.
+
+### 3.12 Les logigrammes
+Une carte par **embranchement** : « je suis à tel point, telle condition est vraie : que fais-je ? ». Au verso, on affiche le logigramme, ou le recadrage de la branche concernée. Recadrer est un simple extrait de l'image officielle, on ne crée rien.
+
+### 3.13 Toujours citer ses références
+Chaque carte affiche ses sources (code, titre, document, page) et son identifiant (« Carte 05PR01-003 »). Quand une carte s'appuie sur plusieurs fiches ou logigrammes, **toutes** sont citées avec la clé `refs`.
 
 ## 4. Fidélité : jamais rien hors référentiel
-Aucun ajout, **y compris dans la mise en situation du recto**. Le moment, le déclencheur ou la personne à qui l'on parle doivent tous figurer dans le texte. Si le référentiel ne précise pas quand une action a lieu, la question ne l'invente pas : on la reformule.
-Pas de moyen mnémotechnique. Les valeurs chiffrées sont recopiées exactement, et le référentiel fait foi face aux logigrammes.
-La voix du secouriste (« je… ») est permise si elle ne change pas le sens.
-Tout ce qui doit être ressorti pour valider une carte est **en gras** au verso, quel que soit le type de fiche.
+- **Aucun ajout**, y compris dans le recto et dans le « pourquoi ». Si le référentiel ne précise pas quand une action a lieu, la question ne l'invente pas.
+- **Pas de moyen mnémotechnique inventé.** Ceux que le **référentiel donne lui-même** sont permis. Le référentiel nomme explicitement **FAST** pour l'AVC (06AC03, p. 188). Il met aussi en majuscules les initiales des questions à poser lors de l'interrogatoire du bilan, sans les nommer : P-Q-R-S-T pour les plaintes, M-H-T-A-F pour les antécédents (04PR04, p. 69). LOGI 00 les nomme : « OPQRST, MHTAF », « FAST, EVS ». Attention : LOGI 00 écrit **OPQRST**, alors que le référentiel ne met en valeur que P-Q-R-S-T. C'est le référentiel qui fait foi : à vérifier au chapitre 04 (voir DIVERGENCES.md).
+- **Pas d'image créée** : seulement les logigrammes et les rares figures du référentiel.
+- Les valeurs chiffrées sont recopiées exactement, et le référentiel fait foi face aux logigrammes.
+- La voix du secouriste (« je… ») est permise si elle ne change pas le sens.
 
-## 5. Décisions du 27/11/2026
-- Pas de moyen mnémotechnique : ce serait hors référentiel.
-- Pas de plafond de cartes pour les fiches AC.
-- Anatomie : à faire plus tard (voir la TODO du cahier des charges).
-- Le recto commence par l'indice de terrain (§ 3.0), et les références sont toujours citées, au besoin plusieurs (§ 3.7).
-- Relecture par des formateurs, à partir de l'aperçu HTML/PDF (`outils/apercu.py`).
+## 5. Relecture
+- Les formateurs relisent à partir du document de relecture (`outils/apercu.py` → `dist/apercu.pdf`).
+- **Relues en priorité** : les cartes `prio::vitale` et `forme::situation`, ainsi que les cartes de discrimination.
+- On utilise les sangsues signalées par les apprenants pour repérer les cartes mal écrites.
+
+## 6. Paquets
+Quatre paquets sont générés depuis la même source, avec les mêmes GUID :
+
+| Paquet | Contenu | Public |
+|---|---|---|
+| `PSE1-essentiel` | PSE1, niveau essentiel | nouvel apprenant PSE1 |
+| `PSE2-essentiel` | PSE1 + PSE2, niveau essentiel | nouvel apprenant PSE2 |
+| `PSE1-complet` | PSE1, tous niveaux | secouriste PSE1 formé, entretien |
+| `PSE2-complet` | tout, y compris les fiches complémentaires | secouriste PSE2 formé, formateurs |
+
+Conséquences pour la rédaction :
+- **Le niveau essentiel doit se suffire à lui-même.** Un nouvel apprenant ne voit pas les cartes approfondies. Tout ce qui est indispensable pour reconnaître et agir doit donc être en essentiel, sans renvoyer à une carte approfondie.
+- **Cible** : 400 à 600 cartes essentielles pour le PSE1, vérifiée chapitre après chapitre.
+- **Ordre de présentation** : LOGI 00 et les regards d'abord, puis l'ordre du référentiel (voir `Docs/format-cartes.md`).
+
+## 7. Décisions du 27/11/2026 (revue critique)
+- Mnémotechniques : seulement ceux du référentiel (FAST, et les initiales P-Q-R-S-T et M-H-T-A-F de l'interrogatoire).
+- Test du contexte des mises en situation adopté (§ 3.11).
+- Quatre paquets essentiel / complet adoptés (§ 6).
