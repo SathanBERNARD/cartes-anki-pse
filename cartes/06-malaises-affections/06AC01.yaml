@@ -1,0 +1,76 @@
+code: 06AC01
+titre: Malaise et aggravation de maladie
+page: 175
+date: 06-2018
+pse: 1
+themes: [malaise]
+commentaire: "Aucun passage surligné. Rattachement : 4e regard, LOGI12."
+cartes:
+  - id: 06AC01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Malaise : qu'est-ce que c'est ?
+    verso: |
+      Une **sensation pénible** traduisant un **trouble du fonctionnement de l'organisme**, **sans que la victime puisse en identifier l'origine**. Fugace ou durable, brutal ou progressif, ou maladie qui s'aggrave.
+
+  - id: 06AC01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Malaise **bénin** ou malaise **grave** : comment les distinguer ?
+    verso: |
+      • **Bénin** : **pas de détresse vitale**, signes qui **disparaissent après quelques minutes de repos**, cause souvent identifiable (fatigue, stress, douleur, repas copieux ou jeûne) ;
+      • **grave** : signes **intenses et localisés**, qui **ne s'améliorent pas** ou **se répètent** malgré le repos ; peut à tout moment évoluer vers une **détresse vitale**.
+
+  - id: 06AC01-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Malaise, victime consciente : quels signes de gravité rechercher ?
+    verso: |
+      • **Sueurs** sans effort ni chaleur (sensation de froid) ;
+      • **pâleur intense** ;
+      • **difficulté à respirer** (ne peut plus parler, ou difficilement) ;
+      • **paralysie** d'un bras ou d'une jambe, même transitoire ;
+      • **difficulté à parler**, **déformation de la bouche** ;
+      • **peau très chaude ou très froide** après exposition (nourrisson, personne âgée).
+
+  - id: 06AC01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Malaise : quels sont les principes de mon action ?
+    verso: |
+      • **Apprécier la gravité** ;
+      • installer en **position confortable** ;
+      • **demander un avis médical**.
+
+  - id: 06AC01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Malaise : sans détresse vitale évidente, à quel moment du bilan en retrouve-t-on les signes ?
+    verso: |
+      Au **4e regard** : analyse de la plainte, interrogatoire (antécédents, traitement habituel ou en cas de malaise), examen.
+
+  - id: 06AC01-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Malaise : avec quoi ne faut-il pas le confondre ?
+    verso: |
+      Avec des signes dus à une **exposition à des facteurs thermiques extrêmes** (hypothermie, coup de chaleur) ou à un **produit toxique** (monoxyde de carbone, drogue, alcool).
+
+  - id: 06AC01-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Malaise, 4e regard : quels signes l'examen peut-il mettre en évidence ?
+    verso: |
+      • **Difficulté d'élocution**, **paralysie**, **désorientation** ;
+      • **tremblements**, **cyanose** des extrémités ;
+      • **FC > 120** ou **< 40/min** ;
+      • **FR > 20/min** ;
+      • **vomissements**, **diarrhées**.

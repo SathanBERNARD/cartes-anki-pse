@@ -1,0 +1,34 @@
+code: 06FT03
+titre: Manœuvres physiques
+page: 183
+date: 11-2021
+pse: 1
+themes: [malaise]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 06FT03-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Manœuvres physiques : quand les réaliser, et par qui ?
+    verso: |
+      **Dès que la victime reconnaît les signes annonciateurs** d'une perte de connaissance imminente **d'origine vagale ou orthostatique**. Elle les réalise **elle-même** ; je les lui explique si besoin.
+      <i>Pourquoi : la contre-pression vasculaire augmente la pression artérielle et évite la perte de connaissance et la chute.</i>
+
+  - id: 06FT03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Manœuvres physiques : quelles sont les 3 techniques, et laquelle est la plus efficace ?
+    verso: |
+      • **Accroupissement**, tête baissée entre les genoux ;
+      • **croisement des membres inférieurs** (jambes croisées et contractées, fesses serrées, abdominaux contractés) : la **plus efficace** ;
+      • **crochetage des doigts** et tension des bras (tirer comme pour séparer les mains).
+
+  - id: 06FT03-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Manœuvres physiques : remplacent-elles la position allongée ?
+    verso: |
+      **Non**. Mais si on ne peut pas allonger immédiatement la victime (bus, avion, train), elles **peuvent précéder** la mise en position allongée, et se **poursuivent après la mise au repos**.

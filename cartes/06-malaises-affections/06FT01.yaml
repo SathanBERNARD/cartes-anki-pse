@@ -1,0 +1,45 @@
+code: 06FT01
+titre: Positions d'attente et de transport
+page: 178
+date: 07-2026
+pse: 1
+themes: [malaise, relevage]
+commentaire: "Passage surligné : « Position jambes fléchies » (intitulé, maj). Rattachement : LOGI08."
+cartes:
+  - id: 06FT01-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Positions d'attente : quelle position pour quelle victime ?
+    verso: |
+      • **À plat dos, horizontale** : position courante ; **détresse circulatoire**, **RCP**, signes d'**AVC** ;
+      • **assise ou demi-assise** : **détresse ou gêne respiratoire** ;
+      • **sur le côté** : **vomissements**, **femme enceinte** en fin de grossesse ou en imminence d'accouchement ;
+      • **cuisses fléchies, jambes repliées** : **contusion** ou **plaie grave de l'abdomen**, **violentes douleurs abdominales** ;
+      • et la **PLS**.
+
+  - id: 06FT01-002
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Position jambes fléchies : comment l'obtenir et la maintenir ?
+    verso: |
+      Demander à la victime de **garder les jambes fléchies**, ou glisser des **coussins** ou une **couverture repliée sous les genoux** ; sur le brancard, **relever ses parties intermédiaires**.
+
+  - id: 06FT01-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Position assise ou demi-assise : comment l'obtenir rapidement ?
+    verso: |
+      Fauteuil ou chaise, **appui contre une paroi** (arbre, mur), **coussins dans le dos**, ou un **secouriste à genoux derrière** la victime ; sur le brancard, **relever la têtière**.
+
+  - id: 06FT01-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Position d'attente : quel risque comporte-t-elle ?
+    verso: |
+      Elle nécessite parfois de **mobiliser une victime traumatisée**.

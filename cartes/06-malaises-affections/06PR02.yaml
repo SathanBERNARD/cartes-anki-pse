@@ -1,0 +1,16 @@
+code: 06PR02
+titre: Douleur thoracique (non traumatique)
+page: 186
+date: 07-2026
+pse: 2
+themes: [malaise]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 »."
+cartes:
+  - id: 06PR02-001
+    type: basique
+    niveau: essentiel
+    refs: [04FT11]
+    recto: |
+      Douleur thoracique **sans signe évident de détresse** : que fais-je ?
+    verso: |
+      La **conduite à tenir devant un malaise**, et je réalise un **électrocardiogramme**.

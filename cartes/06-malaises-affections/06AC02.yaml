@@ -1,0 +1,69 @@
+code: 06AC02
+titre: Douleur thoracique (non traumatique)
+page: 184
+date: 06-2018
+pse: 2
+themes: [malaise, arret-cardiaque]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 06AC02-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Douleur thoracique non traumatique : quels sont les principes de mon action ?
+    verso: |
+      • **Préserver les fonctions vitales** ;
+      • installer dans la **position la mieux tolérée** ;
+      • **s'assurer qu'un défibrillateur est à proximité** ;
+      • **demander un avis médical** ;
+      • **aider à prendre un traitement** si nécessaire.
+
+  - id: 06AC02-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Douleur thoracique, 4e regard : que dois-je préciser sur la douleur ?
+    verso: |
+      • Son **type** : en étau, en coup de poignard, déchirure, poids, brûlure, augmentée par la respiration ;
+      • son **siège** et son **irradiation** (cou, mâchoire, épaules, bras, creux de l'estomac) ;
+      • sa **sévérité** (échelle de douleur) ;
+      • son **évolution** : brutale ou progressive, continue ou intermittente, **durée**.
+
+  - id: 06AC02-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Douleur thoracique : quels signes associés traduisent la gravité ?
+    verso: |
+      • **Malaise avec pâleur et sueurs** ;
+      • **nausées**, voire **vomissements** ;
+      • **signes de détresse vitale**.
+
+  - id: 06AC02-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Douleur thoracique : quelles causes graves peuvent atteindre une fonction vitale ?
+    verso: |
+      • **Occlusion d'une artère coronaire** : **infarctus**, trouble du rythme, **arrêt cardiaque** ;
+      • **fissuration de l'aorte** : **hémorragie interne** ;
+      • **embolie pulmonaire** massive : **arrêt cardiaque** ;
+      • atteinte d'un **poumon** : **détresse respiratoire**.
+
+  - id: 06AC02-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Douleur thoracique : quelles circonstances particulières peuvent orienter vers une cause ?
+    verso: |
+      **Descente d'avion**, **alitement prolongé**, **immobilisation avec plâtre**, **après un accouchement**.
+
+  - id: 06AC02-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Douleur thoracique, interrogatoire : quels facteurs de risque rechercher ?
+    verso: |
+      **Tabagisme** (avec contraceptifs oraux), **obésité**, **diabète**, **hypertension**, **hypercholestérolémie**, antécédents cardio-vasculaires ou pulmonaires, antécédents familiaux.

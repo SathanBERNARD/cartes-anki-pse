@@ -1,0 +1,74 @@
+code: 06AC03
+titre: Accident vasculaire cérébral
+page: 187
+date: 06-2018
+pse: 2
+themes: [malaise, detresse]
+commentaire: "Aucun passage surligné. FAST est nommé par le référentiel."
+cartes:
+  - id: 06AC03-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime consciente : **déformation de la bouche**, **un bras qui retombe** quand elle tend les bras, **difficulté à parler ou à comprendre** : à quoi dois-je penser ?
+    verso: |
+      À un **accident vasculaire cérébral (AVC)** : ce sont les 3 signes **FAST**, à rechercher systématiquement.
+
+  - id: 06AC03-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Les signes d'AVC ont disparu en quelques minutes : la conduite à tenir change-t-elle ?
+    verso: |
+      **Non** : même passagers, les signes doivent être recherchés, car **la gravité et la conduite à tenir restent les mêmes**. Il peut s'agir d'un **AIT**, signe d'alarme d'un AVC.
+
+  - id: 06AC03-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Suspicion d'AVC : quelle mesure est indispensable au 4e regard, et pourquoi ?
+    verso: |
+      La **glycémie capillaire** : une **hypoglycémie peut simuler un AVC**. Il faut la rechercher et la **corriger avant d'affirmer des signes d'AVC**.
+
+  - id: 06AC03-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Signes d'AVC : quelle information horaire faire préciser, et pourquoi est-ce important ?
+    verso: |
+      L'**heure d'apparition des signes** et l'**heure où la victime a été vue pour la dernière fois sans signes**.
+      <i>L'obstruction d'une artère cérébrale (85 % des cas) peut bénéficier de traitements très efficaces s'ils sont administrés précocement (2 à 3 heures après le début des signes).</i>
+
+  - id: 06AC03-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Suspicion d'AVC, interrogatoire : quels autres éléments rechercher ?
+    verso: |
+      • Signes identiques dans les **24 heures** précédentes ;
+      • **crise convulsive**, **fièvre** ;
+      • **autonomie** habituelle ;
+      • **facteurs de risque** : HTA, maladie cardio-vasculaire, diabète, cholestérol, obésité, tabac, **anticoagulant** ;
+      • **chirurgie récente**, **stimulateur cardiaque** ou contre-indication à l'IRM.
+
+  - id: 06AC03-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      AVC : quels signes peuvent accompagner les 3 signes FAST ?
+    verso: |
+      • **Baisse ou perte de la vision** d'un œil ou des deux ;
+      • **mal de tête** important, soudain, inhabituel ;
+      • **perte d'équilibre**, instabilité, chutes inexpliquées.
+
+  - id: 06AC03-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      AVC : quelles sont ses deux grandes causes ?
+    verso: |
+      • **Obstruction d'une artère cérébrale** (infarctus cérébral) : la plus fréquente, **85 %** ;
+      • **hémorragie cérébrale** (rupture d'un vaisseau, malformation).

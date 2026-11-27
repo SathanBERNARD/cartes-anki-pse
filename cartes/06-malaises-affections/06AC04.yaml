@@ -1,0 +1,51 @@
+code: 06AC04
+titre: Crise convulsive généralisée
+page: 190
+date: 06-2018
+pse: complementaire
+themes: [malaise]
+commentaire: "Fiche sans pastille PSE (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 06AC04-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      **Perte de connaissance brutale avec chute**, puis **raideur** et **secousses musculaires** rythmées, yeux révulsés, salivation : à quoi dois-je penser ?
+    verso: |
+      À une **crise convulsive généralisée**.
+
+  - id: 06AC04-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Crise convulsive : quels sont les risques, et les principes de mon action ?
+    verso: |
+      • Risques : **traumatismes** (chute, mouvements) et **obstruction des voies aériennes** si laissée sur le dos ou si elle vomit ;
+      • principes : **éviter qu'elle se blesse** et **éviter une détresse respiratoire**.
+
+  - id: 06AC04-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Plusieurs crises convulsives s'enchaînent, avec ou sans reprise de conscience : de quoi s'agit-il ?
+    verso: |
+      D'un **état de mal convulsif**, qui nécessite une **prise en charge médicale urgente**.
+
+  - id: 06AC04-004
+    type: basique
+    niveau: approfondi
+    themes: [pediatrie]
+    recto: |
+      Crise convulsive chez le nourrisson : quelle cause habituelle, et quels signes ?
+    verso: |
+      Le plus souvent la **fièvre** (maladie infectieuse ou exposition à la chaleur). Signes : **révulsion oculaire**, **hypotonie**, **tremblement des paupières**, **pâleur** ou **cyanose** si la respiration s'arrête.
+
+  - id: 06AC04-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Crise convulsive : comment se déroule-t-elle, et combien de temps durent les secousses ?
+    verso: |
+      Perte de connaissance et chute → raideur et **secousses** (en règle **moins de 5 minutes**, morsure de langue possible) → **inconscience plusieurs minutes**, respiration bruyante, perte d'urines possible → réveil hébété, **amnésie**.

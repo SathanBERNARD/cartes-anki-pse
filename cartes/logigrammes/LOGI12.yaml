@@ -1,0 +1,53 @@
+code: LOGI12
+titre: Prendre en charge un malaise
+page: 15
+date: 07-2026
+pse: 1
+themes: [malaise]
+commentaire: >
+  Une carte par embranchement du processus. Les cases « En complément de la
+  procédure » reprennent les fiches 06 (AVC et douleur thoracique : PSE2 ;
+  convulsions, asthme, hypoglycémie, allergie : OPT, fiches complémentaires) :
+  une carte d'orientation.
+cartes:
+  - id: LOGI12-001
+    type: basique
+    niveau: essentiel
+    refs: [06PR01]
+    recto: |
+      Prendre en charge un malaise (logigramme 12) : quelles étapes jusqu'au 4e regard ?
+    verso: |
+      **1er regard**, **2e et 3e regard**, **soustraire à la cause**, **positions d'attente**, puis **4e regard**.
+
+  - id: LOGI12-002
+    type: basique
+    niveau: essentiel
+    refs: [06PR01, 06FT02]
+    recto: |
+      Malaise (logigramme 12), après le 4e regard : quelles questions me poser ?
+    verso: |
+      • **Médicament ?** (à la demande de la victime ou du médecin) → **aide à la prise de médicament** ;
+      • **sucre ?** (à la demande de la victime ou du médecin) → **aide à la prise de sucre** ;
+      • puis **avis médical**, **protéger**, **poursuivre l'intervention**.
+
+  - id: LOGI12-003
+    type: basique
+    niveau: approfondi
+    pse: 2
+    refs: [06PR03, 06PR02]
+    recto: |
+      Malaise (logigramme 12) : en complément de la procédure, que faire pour un **AVC ou AIT**, et pour une **douleur thoracique** ?
+    verso: |
+      • **AVC ou AIT** : **allonger strictement** (dos ou côté), **glycémie capillaire**, **score de l'AVC** ;
+      • **douleur thoracique** : **ECG** à la demande du médecin.
+
+  - id: LOGI12-004
+    type: basique
+    niveau: approfondi
+    pse: complementaire
+    opt: true
+    refs: [06PR04, 06PR05, 06PR06, 06PR07]
+    recto: |
+      Malaise (logigramme 12), compléments **OPT** : pour quelles situations ?
+    verso: |
+      **Crise convulsive généralisée**, **crise d'asthme**, **malaise hypoglycémique**, **réaction allergique grave**.

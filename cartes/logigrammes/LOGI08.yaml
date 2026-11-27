@@ -1,0 +1,55 @@
+code: LOGI08
+titre: Mettre en position d'attente
+page: 11
+date: 07-2026
+pse: 1
+themes: [malaise, relevage]
+commentaire: >
+  Une carte par groupe de situations. La note liée à l'astérisque de « Femme
+  enceinte » n'apparaît pas sur la page. Plaie du thorax, abdomen, face et œil :
+  voir les fiches du chapitre 07.
+cartes:
+  - id: LOGI08-001
+    type: basique
+    niveau: essentiel
+    refs: [06FT01, 05PR08]
+    recto: |
+      Position d'attente (logigramme 08) : **difficultés respiratoires** ou **plaie au thorax**. Quelle position ?
+    verso: |
+      **Demi-assis ou assis**.
+
+  - id: LOGI08-002
+    type: basique
+    niveau: essentiel
+    refs: [06FT01]
+    recto: |
+      Position d'attente (logigramme 08) : **douleur abdominale**, **traumatisme** ou **plaie de l'abdomen**. Quelle position ?
+    verso: |
+      **Allongé, jambes fléchies**.
+
+  - id: LOGI08-003
+    type: basique
+    niveau: essentiel
+    refs: [06FT01]
+    recto: |
+      Position d'attente (logigramme 08) : **fracture de la face**, **vomissements** ou **femme enceinte**. Quelle position ?
+    verso: |
+      **Sur le côté, horizontalement**.
+
+  - id: LOGI08-004
+    type: basique
+    niveau: essentiel
+    refs: [06FT01, 06PR03]
+    recto: |
+      Position d'attente (logigramme 08) : atteinte de l'**œil**, **AVC**, ou **autres situations**. Quelle position ?
+    verso: |
+      **Allongé sur le dos** ; pour l'œil, **recouvrir les deux yeux fermés** d'abord.
+
+  - id: LOGI08-005
+    type: basique
+    niveau: essentiel
+    refs: [06PR01]
+    recto: |
+      Position d'attente (logigramme 08) : la victime **ne supporte pas** la position choisie. Que fais-je, et ensuite ?
+    verso: |
+      La mettre dans la **position où elle se sent le mieux**, puis la **protéger** (froid, chaud, intempéries) et **poursuivre l'intervention**.

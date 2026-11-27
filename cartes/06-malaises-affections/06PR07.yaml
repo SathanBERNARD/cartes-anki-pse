@@ -1,0 +1,36 @@
+code: 06PR07
+titre: Réaction allergique grave
+page: 199
+date: 07-2026
+pse: complementaire
+themes: [malaise]
+commentaire: "Fiche sans pastille (complémentaire), à date surlignée. Rattachement : LOGI04-003, LOGI04-004."
+cartes:
+  - id: 06PR07-001
+    type: basique
+    niveau: essentiel
+    refs: [06FT02]
+    tags: [prio::vitale]
+    recto: |
+      Réaction allergique grave **avec signes de détresse** : que fais-je en plus de la conduite devant un malaise ?
+    verso: |
+      • **Éliminer tout contact avec l'allergène** si possible (latex…) ;
+      • si elle possède un **auto-injecteur d'adrénaline** : l'**administrer** à sa demande ou à celle du médecin régulateur ;
+      • **avis médical immédiat** et **surveiller**.
+
+  - id: 06PR07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Réaction allergique grave : pas d'amélioration, ou récidive, **dans les 5 minutes** après la première injection. Que fais-je ?
+    verso: |
+      Une **deuxième injection** avec l'auto-injecteur peut être réalisée ; si possible, **nouvel avis du médecin régulateur**.
+
+  - id: 06PR07-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Réaction allergique **simple**, sans détresse : que fais-je ?
+    verso: |
+      La conduite devant un malaise et un **avis médical** : le médecin peut demander une **auto-injection d'adrénaline**, même sans détresse vitale.

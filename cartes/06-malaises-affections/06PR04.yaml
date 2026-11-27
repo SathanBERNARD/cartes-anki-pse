@@ -1,0 +1,55 @@
+code: 06PR04
+titre: Crise convulsive généralisée
+page: 192
+date: 07-2026
+pse: complementaire
+themes: [malaise]
+commentaire: "Fiche sans pastille (complémentaire), à date surlignée. Tableau en 3 colonnes (début, pendant, fin) lu en colonnes."
+cartes:
+  - id: 06PR04-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Crise convulsive **au début** et **pendant** la crise : que fais-je ?
+    verso: |
+      • **Allonger la victime au sol** et **écarter les personnes** ;
+      • **protéger sa tête** (vêtement plié dessous, sans couvrir les voies aériennes) ;
+      • **écarter les objets** traumatisants ;
+      • **ne rien placer entre ses dents** ni dans sa bouche ;
+      • **ne jamais contraindre ses mouvements**.
+      <i>Elle n'avalera pas sa langue.</i>
+
+  - id: 06PR04-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Crise convulsive, **à la fin des convulsions** : que fais-je ?
+    verso: |
+      • **Voies aériennes libres** et **vérifier la respiration** ;
+      • **gestes d'urgence** si nécessaire ;
+      • redevenue consciente : la **garder au calme** et la **rassurer** ;
+      • **glycémie capillaire**.
+
+  - id: 06PR04-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Crise convulsive, dans tous les cas : que dois-je noter et faire ?
+    verso: |
+      • **Noter l'heure de survenue et la durée** ;
+      • rechercher des **signes de traumatisme** ;
+      • **transmettre un bilan** ;
+      • **surveiller** jusqu'au retour d'un état de conscience normal.
+
+  - id: 06PR04-004
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    recto: |
+      Crise convulsive chez le **nourrisson** : que fais-je en plus ?
+    verso: |
+      • **Prendre sa température** ;
+      • **refroidissement actif** ;
+      • **transmettre un bilan systématiquement**.

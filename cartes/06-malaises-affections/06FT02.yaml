@@ -1,0 +1,82 @@
+code: 06FT02
+titre: Aide à la prise de médicaments
+page: 180
+date: 07-2026
+pse: 1
+themes: [malaise]
+commentaire: >
+  Passages surlignés : vérifications « dans tous les cas », instructions du
+  fabricant, limpidité de la solution (maj).
+cartes:
+  - id: 06FT02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Aide à la prise d'un médicament : dans quels cas ?
+    verso: |
+      Si la **victime le demande** car il lui a été **prescrit**, ou à la **demande du médecin régulateur** (parfois même sans détresse, pour la prévenir).
+
+  - id: 06FT02-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Aide à la prise d'un médicament : que dois-je vérifier dans tous les cas ?
+    verso: |
+      • **La prescription médicale** ;
+      • **la date de péremption** : absente ou dépassée → **ne pas administrer**.
+
+  - id: 06FT02-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Médicament par voie sublinguale, buccale ou orale : quelle condition préalable ?
+    verso: |
+      Que la victime **n'ait aucun trouble de la conscience** (et, par voie orale, **soit capable d'avaler**).
+      Sublinguale ou buccale : **fermer la bouche et ne pas avaler**.
+
+  - id: 06FT02-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [voies-aeriennes]
+    recto: |
+      Aide à la prise d'un **spray buccal** (asthme) : comment faire ?
+    verso: |
+      Selon le fabricant, généralement :
+      • **secouer** le pulvérisateur, le placer sur la **chambre d'inhalation** si nécessaire ;
+      • faire **vider l'air des poumons** ;
+      • lèvres autour de l'embout, **presser en inspirant lentement et profondément** ;
+      • **retenir la respiration 10 secondes**.
+
+  - id: 06FT02-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Dispositif auto-injectable (DAI, par exemple d'adrénaline) : où et comment injecter ?
+    verso: |
+      • Vérifier la **limpidité** de la solution (trouble, colorée, particules → ne pas utiliser) ;
+      • **face externe de la cuisse**, à mi-distance hanche-genou (à défaut le **deltoïde**), **à travers un vêtement peu épais** si urgent ;
+      • tenir **perpendiculaire**, déclencher jusqu'au **déclic**, **maintenir quelques secondes** ;
+      • **masser** légèrement, DAI dans les **DASRI**.
+
+  - id: 06FT02-006
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Spray nasal (naloxone…) : comment l'administrer ?
+    verso: |
+      Embout **complètement dans la narine**, **vers la paroi nasale**, à l'opposé de la cloison ; **appuyer fermement** sur le piston ; renouveler dans l'autre narine si indiqué ; **observer** la victime.
+
+  - id: 06FT02-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Médicament administré : que dois-je noter, et que faire en cas d'effet secondaire ?
+    verso: |
+      • **Noter** l'administration, **son heure** et les **réactions** sur la fiche d'intervention ;
+      • effet secondaire : **nouveau bilan pour avis médical**.

@@ -40,11 +40,11 @@ logigrammes:
   "05": { titre: "Réanimer une victime", page: 8, apres: 05FT16 }
   "06": { titre: "Maintenir les voies aériennes libres", page: 9, apres: 05FT18 }
   "07": { titre: "Limiter l'aggravation d'une détresse vitale", page: 10, apres: 05PR10 }
-  "08": { titre: "Mettre en position d'attente", page: 11 }
+  "08": { titre: "Mettre en position d'attente", page: 11, apres: 06FT01 }
   "09": { titre: "Prendre en charge une plaie", page: 12 }
   "10": { titre: "Prendre en charge une brûlure", page: 13 }
   "11": { titre: "Prendre en charge un traumatisme", page: 14 }
-  "12": { titre: "Prendre en charge un malaise", page: 15 }
+  "12": { titre: "Prendre en charge un malaise", page: 15, apres: 06PR07 }
   "13": { titre: "Prendre en charge une atteinte circonstancielle", page: 16 }
   "14": { titre: "Surveiller et transporter la victime sous surveillance", page: 17, apres: 04PR06 }
 

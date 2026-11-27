@@ -1,0 +1,42 @@
+code: 06AC07
+titre: Réaction allergique grave
+page: 198
+date: 11-2021
+pse: complementaire
+themes: [malaise, voies-aeriennes]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 06AC07-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Après contact avec un allergène : **souffle court**, **sifflement expiratoire**, ou **gonflement de la gorge, du visage, des lèvres, de la langue** avec **voix rauque** : à quoi dois-je penser ?
+    verso: |
+      À une **réaction allergique grave** (**anaphylaxie**), forme **respiratoire** ; le gonflement est un **œdème de Quincke**.
+
+  - id: 06AC07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Anaphylaxie : sous quelle autre forme peut-elle se présenter, et vers quoi évoluer ?
+    verso: |
+      Une **détresse circulatoire** : **pouls rapide**, **pouls radial faible**, **chute de la pression artérielle**. Elle peut évoluer **très rapidement vers l'arrêt cardiaque**.
+
+  - id: 06AC07-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Anaphylaxie, 4e regard : quels signes accompagnent souvent la détresse ?
+    verso: |
+      • **Plaques rouges généralisées** et **démangeaisons** ;
+      • **troubles digestifs** : douleurs abdominales, diarrhées, vomissements.
+
+  - id: 06AC07-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Anaphylaxie : quand peut-elle survenir, et quels allergènes en sont souvent la cause ?
+    verso: |
+      De **quelques minutes à quelques heures** après l'exposition, même chez une personne qui présente ces signes **pour la première fois**. Allergènes : **pollens**, **aliments**, **produits chimiques**, **médicaments**, **venins**.

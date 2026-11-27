@@ -1,0 +1,46 @@
+code: 06AC05
+titre: Crise d'asthme
+page: 193
+date: 07-2026
+pse: complementaire
+themes: [malaise, voies-aeriennes]
+commentaire: "Fiche sans pastille (complémentaire). Passages surlignés : facteurs déclenchants, signes (maj)."
+cartes:
+  - id: 06AC05-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Asthmatique connu, **très angoissé et agité**, **respire difficilement**, **refuse de s'allonger**, **ne peut pas parler**, **sifflement à l'expiration** : de quoi s'agit-il ?
+    verso: |
+      D'une **crise d'asthme grave** : ces signes traduisent une **détresse respiratoire**.
+
+  - id: 06AC05-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Crise d'asthme : quels sont les principes de mon action ?
+    verso: |
+      • **Faciliter la respiration** ;
+      • **aider la victime à prendre son traitement** ;
+      • **demander un avis médical**, **dans tous les cas**.
+
+  - id: 06AC05-003
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Crise d'asthme : quels sont les 3 grands types de facteurs déclenchants ?
+    verso: |
+      • **Environnementaux** : allergènes (poils, pollen), fumée, pollution, gaz irritants, variations climatiques ;
+      • **physiques et médicaux** : effort, infections respiratoires, certains médicaments (aspirine) ;
+      • **émotionnels** : stress, anxiété, angoisse.
+
+  - id: 06AC05-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Crise d'asthme : que se passe-t-il dans les bronches, et comment agit le traitement ?
+    verso: |
+      Une **inflammation** et une **contraction** des petites bronches **rétrécissent brutalement** leur calibre. Le traitement (spray) **dilate les petites bronches** et facilite la respiration.

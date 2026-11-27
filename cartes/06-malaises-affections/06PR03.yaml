@@ -1,0 +1,28 @@
+code: 06PR03
+titre: Accident vasculaire cérébral
+page: 189
+date: 07-2026
+pse: 2
+themes: [malaise]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 »."
+cartes:
+  - id: 06PR03-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime consciente avec des signes d'**AVC ou d'AIT** : que fais-je en plus de la conduite devant un malaise ?
+    verso: |
+      • L'installer **strictement horizontale, à plat**, ou en **PLS** si **nausées et vomissements** ;
+      • au 4e regard : **glycémie capillaire** et éléments spécifiques de l'AVC ;
+      • **transmettre pour avis médical** et respecter les consignes ;
+      • **surveiller** l'évolution des signes, la **conscience** et la **respiration**.
+      <i>Près des 2/3 des victimes d'AVC ont des troubles de la déglutition.</i>
+
+  - id: 06PR03-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      AVC, transport : quelle position, et vers quel centre ?
+    verso: |
+      **Maintenir la position initiale**. Idéalement vers une **unité neuro-vasculaire** (ou unité de soins intensifs neurologiques).

@@ -1,0 +1,51 @@
+code: 06AC06
+titre: Malaise hypoglycémique chez le diabétique
+page: 195
+date: 07-2026
+pse: complementaire
+themes: [malaise]
+commentaire: "Fiche sans pastille (complémentaire). Passage surligné : glucomètre (maj)."
+cartes:
+  - id: 06AC06-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Diabétique : **perte de connaissance**, **convulsions**, **trouble du comportement** (agitation, agressivité, ébriété sans alcool), **sueurs abondantes**, **pâleur** : à quoi dois-je penser ?
+    verso: |
+      À un **malaise hypoglycémique**.
+
+  - id: 06AC06-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Hypoglycémie : sous quelle valeur de glycémie, et pourquoi préciser l'unité ?
+    verso: |
+      **< 3,3 mmol/l**, **< 60 mg/dl** ou **< 0,6 g/l**. Selon l'unité, le **chiffre est totalement différent** : toujours **transmettre l'unité**.
+
+  - id: 06AC06-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Malaise hypoglycémique : quels sont les principes de mon action ?
+    verso: |
+      • A perdu connaissance : **préserver la respiration** et la **liberté des voies aériennes** ;
+      • consciente : **l'aider à faire remonter son taux de sucre** ;
+      • **avis médical**, **dans tous les cas**.
+
+  - id: 06AC06-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hypoglycémie, 4e regard : de quoi la victime peut-elle se plaindre ?
+    verso: |
+      **Faim**, **grande fatigue**, **mal de tête**, **cœur qui bat vite**, **tremblements**.
+
+  - id: 06AC06-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Diabétique : qu'est-ce qui favorise une hypoglycémie ?
+    verso: |
+      **Alimentation inadaptée**, **exercice inhabituel**, **excès de traitement**, **déshydratation**, **fièvre**.
+      <i>Une hypoglycémie peut aussi survenir chez un non-diabétique (malaise à l'effort, à jeun).</i>

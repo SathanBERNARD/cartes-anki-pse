@@ -1,0 +1,19 @@
+code: 06PR05
+titre: Crise d'asthme
+page: 194
+date: 07-2026
+pse: complementaire
+themes: [malaise, voies-aeriennes]
+commentaire: "Fiche sans pastille (complémentaire), à date surlignée."
+cartes:
+  - id: 06PR05-001
+    type: basique
+    niveau: essentiel
+    refs: [06FT02]
+    recto: |
+      Crise d'asthme, victime consciente : que fais-je en plus de la conduite devant un malaise ?
+    verso: |
+      • La **soustraire aux facteurs déclenchants** (atmosphère enfumée, polluée, poussière) ;
+      • **oxygène en inhalation** si nécessaire ;
+      • **surveiller attentivement sa respiration** ;
+      • **transport dans la position initiale**.

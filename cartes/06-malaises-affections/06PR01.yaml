@@ -1,0 +1,49 @@
+code: 06PR01
+titre: Malaise et aggravation de maladie
+page: 177
+date: 07-2026
+pse: 1
+themes: [malaise]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 ». Rattachement : LOGI12."
+cartes:
+  - id: 06PR01-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Malaise, victime **consciente** : que fais-je ?
+    verso: |
+      • La **soustraire aux facteurs déclenchants** (foule, bruit…) ;
+      • l'installer **sans délai en position d'attente** confortable ;
+      • **l'aider** à dégrafer ses vêtements, et à prendre **son traitement** ou du **sucre** à sa demande ou à celle des secours ;
+      • la **rassurer** ;
+      • **transmettre pour avis médical** ;
+      • **protéger** et **surveiller** l'évolution vers une détresse vitale.
+
+  - id: 06PR01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Malaise, victime consciente : quelle position d'attente ?
+    verso: |
+      • **Allongée** ;
+      • **assise** en cas de **difficultés à respirer** ;
+      • sinon, **la position où elle se sent le mieux**.
+
+  - id: 06PR01-003
+    type: basique
+    niveau: essentiel
+    themes: [hygiene]
+    recto: |
+      Malaise avec des signes de maladie infectieuse : que fais-je en plus ?
+    verso: |
+      J'applique les **mesures barrières**, de **distance physique** et d'**isolement** (par exemple, masque pour la victime, retiré s'il gêne sa respiration).
+
+  - id: 06PR01-004
+    type: basique
+    niveau: essentiel
+    refs: [06FT03]
+    recto: |
+      Malaise **vagal ou orthostatique** : la victime dit faire régulièrement des malaises « vagaux » et ressent **étourdissement**, **nausées**, **sueurs**, **chaleur**, **points noirs devant les yeux**. Que lui proposer ?
+    verso: |
+      En plus de la conduite à tenir devant un malaise : l'inviter à réaliser des **manœuvres physiques**.
