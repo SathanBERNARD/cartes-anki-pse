@@ -1,0 +1,32 @@
+code: 10FT04
+titre: Préparation d’un dispositif de portage
+page: 349
+date: 09-2019
+pse: 1
+themes: [relevage, materiel]
+commentaire: "Passages surlignés : notes sur le drap et la couverture de survie (maj)."
+cartes:
+  - id: 10FT04-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Préparation d'un brancard : dans quel ordre envelopper et sangler la victime ?
+    verso: |
+      **Drap** (ou couverture de survie) posé sur le brancard → victime → **couverture** par-dessus → **sangles par-dessus la couverture**.
+
+  - id: 10FT04-002
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Victime avec des **brûlures étendues** : quel drap utiliser ?
+    verso: |
+      Un **drap stérile**. Sinon, de préférence un drap **à usage unique**.
+
+  - id: 10FT04-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Chaise de transport avec un drap : quelle précaution ?
+    verso: |
+      Le drap **ne traîne pas au sol** et ne rend **jamais inaccessibles les sangles**.

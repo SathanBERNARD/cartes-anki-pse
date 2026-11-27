@@ -1,0 +1,23 @@
+code: 10FT11
+titre: Brancardage à quatre secouristes
+page: 364
+date: 09-2019
+pse: 2
+themes: [relevage]
+commentaire: "Aucun passage surligné. Franchissement d'obstacle et passage étroit non repris en détail."
+cartes:
+  - id: 10FT11-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Brancardage à quatre : qui commande, et où est-il placé ?
+    verso: |
+      Le secouriste **aux pieds** de la victime (à l'arrière, la victime allant **tête en avant**).
+
+  - id: 10FT11-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Brancardage dans une pente ou un escalier, **en descente** : dans quel sens porter la victime ?
+    verso: |
+      De préférence **les pieds en avant**, le brancard maintenu **horizontal** (secouristes du bas, poignées relevées).

@@ -1,0 +1,42 @@
+code: 10FT06
+titre: Relevage à l’aide d’un brancard cuillère
+page: 353
+date: 09-2019
+pse: 2
+themes: [relevage, materiel, trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 10FT06-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Brancard cuillère : dans quels cas l'utiliser ?
+    verso: |
+      • **En première intention** pour relever une victime **suspecte du rachis**, sur le dos, vers le **MID** ;
+      • **pont impossible** (zone surbaissée) ;
+      • victime **souillée**, sans traumatisme ;
+      • **transfert** d'un dispositif à un autre.
+
+  - id: 10FT06-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Fermeture du brancard cuillère : par quel côté commencer, et comment vérifier ?
+    verso: |
+      **La tête d'abord**, puis les pieds ; vérifier le verrouillage **en tirant latéralement** sur les deux parties.
+
+  - id: 10FT06-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Brancard cuillère : où placer les mains de la victime avant la fermeture ?
+    verso: |
+      **Paumes sur les cuisses**, pour ne pas les **pincer**.
+
+  - id: 10FT06-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Brancard cuillère : combien de secouristes, et qui commande ?
+    verso: |
+      **Trois** : celui **à la tête** (maintien latéro-latéral) commande ; les deux autres glissent chacun une cuillère, **à tour de rôle**.

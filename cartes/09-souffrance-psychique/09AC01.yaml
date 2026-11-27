@@ -1,0 +1,73 @@
+code: 09AC01
+titre: Les personnes en situation de crise
+page: 324
+date: 11-2021
+pse: 2
+themes: [psychologie]
+commentaire: "Aucun passage surligné. Tableau des signes (présentation, comportement, discours, état émotionnel) résumé."
+cartes:
+  - id: 09AC01-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime en état de crise qui semble présenter un trouble psychiatrique : quelle autre origine ne pas oublier ?
+    verso: |
+      Un **problème physique** : l'état de crise prend souvent l'allure de troubles psychiatriques. Par exemple : hypoglycémie, hypoxie, hypo- ou hyperthermie, AVC, traumatisme crânien, hémorragie grave, intoxication.
+
+  - id: 09AC01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Crise : quelle définition ?
+    verso: |
+      Une **manifestation brusque et intense**, de **durée limitée**, révélatrice d'une **rupture d'équilibre** et source d'une **souffrance aiguë** difficile à contenir.
+
+  - id: 09AC01-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      État de crise : quels deux grands types de réactions peut présenter la victime ?
+    verso: |
+      • **Silencieuses** (hypoactives) : **sidération**, **mutisme**, absence d'émotion, **actions automatiques** ;
+      • **bruyantes** (hyperactives) : **fuite panique**, **agitation désordonnée**, hyperémotivité.
+
+  - id: 09AC01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime immobile dans le danger, **regard vide**, qui ne bouge ni ne pense plus : comment nommer cette réaction ?
+    verso: |
+      Une **sidération** (réaction silencieuse), qui peut durer **d'une minute à plusieurs heures**.
+
+  - id: 09AC01-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Réaction silencieuse (sidération, actions automatiques) : est-elle bénigne ?
+    verso: |
+      **Non** : signe d'une **détresse psychologique aiguë**, voire d'une **blessure psychologique grave**. Elle nécessite une **orientation vers une prise en charge psychologique spécialisée**.
+
+  - id: 09AC01-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      **Fuite panique** : quel danger pour l'entourage ?
+    verso: |
+      Elle est **très contagieuse** et peut dégénérer en **panique collective** ; elle peut pousser la personne **droit dans le danger**.
+
+  - id: 09AC01-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime qui semble réagir normalement après un événement grave : est-elle indemne ?
+    verso: |
+      **Pas forcément** : une réaction semblant adaptée **ne garantit pas l'absence de blessure psychique**. Des manifestations peuvent aussi apparaître **après** l'événement.
+
+  - id: 09AC01-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime en état de crise : à quels risques le secouriste est-il exposé ?
+    verso: |
+      Une **attitude opposante**, de l'**agressivité**, de la **violence** ; un **passage à l'acte** sur soi ou autrui ; parfois devoir **se retirer** par mesure conservatoire.

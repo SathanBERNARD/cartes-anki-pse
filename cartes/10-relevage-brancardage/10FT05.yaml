@@ -1,0 +1,24 @@
+code: 10FT05
+titre: Transfert d’une victime à l’aide d’une alèse portoir
+page: 351
+date: 09-2019
+pse: 2
+themes: [relevage, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 10FT05-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Alèse portoir : pour quelles victimes ne pas l'utiliser ?
+    verso: |
+      Une victime avec une **atteinte traumatique grave** (**traumatisme du rachis**, traumatisme **non immobilisé** des membres).
+
+  - id: 10FT05-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Alèse portoir : comment la mettre en place sous une victime au sol ?
+    verso: |
+      Par **roulement au sol** à **trois secouristes** au minimum (celui de la tête commande) : tourner d'un bloc, glisser l'alèse, reposer, puis répéter **de l'autre côté** pour la déplier.

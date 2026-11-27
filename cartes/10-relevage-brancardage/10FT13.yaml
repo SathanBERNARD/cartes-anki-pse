@@ -1,0 +1,31 @@
+code: 10FT13
+titre: Installation d’une victime dans un vecteur de transport
+page: 370
+date: 09-2019
+pse: 2
+themes: [relevage]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 10FT13-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Chargement d'un brancard dans le véhicule : que vérifier avant et après ?
+    verso: |
+      **Avant** : l'**arrimage** de la victime. **Après** : le **verrouillage** du brancard ou du chariot. **Jamais à un seul secouriste.**
+
+  - id: 10FT13-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Véhicule avec plusieurs brancards : où placer le blessé le plus grave ?
+    verso: |
+      Là où il est **le plus facilement accessible** par l'équipe d'accompagnement.
+
+  - id: 10FT13-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Dans le véhicule, qui est responsable de l'arrimage de la victime et de la fermeture des portes ?
+    verso: |
+      Le **conducteur** du véhicule.

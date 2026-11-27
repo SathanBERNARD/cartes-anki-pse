@@ -1,0 +1,229 @@
+code: 09PR01
+titre: Prise en charge d’une personne en situation de crise
+page: 328
+date: 11-2021
+pse: 2
+themes: [psychologie, securite]
+commentaire: "Aucun passage surligné. Les phrases d'exemple (« Madame, regardez-moi… ») ne sont pas reprises mot pour mot."
+cartes:
+  - id: 09PR01-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Personne en crise, **contact et dialogue impossibles** : que fais-je ?
+    verso: |
+      Demander une **médicalisation** (sédation éventuelle) ; faire intervenir les **forces de l'ordre** si la sécurité des personnes est compromise.
+
+  - id: 09PR01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Personne en crise avec qui le contact est possible : comment la sécuriser ?
+    verso: |
+      • Un **lieu propice**, **à l'écart de la source de stress** (séparer l'entourage s'il aggrave la crise) ;
+      • **éviter de la surexposer** (blessures, stress) ;
+      • **surveillance constante**.
+
+  - id: 09PR01-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Réaction **silencieuse** (sidération) : comment aider la victime ?
+    verso: |
+      • Rechercher le **contact visuel** ;
+      • **rassurer** par une présence calme ;
+      • la ramener dans **l'ici et maintenant** (questions concrètes sur ce qu'elle voit, entend) ;
+      • l'interroger sur ses **besoins** ;
+      • ne **jamais la laisser seule**.
+
+  - id: 09PR01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime sidérée : faut-il lui faire raconter l'événement et parler de ses émotions ?
+    verso: |
+      **Non** : cela peut **maintenir ou réactiver la dissociation**. Préférer des **questions simples et concrètes**.
+
+  - id: 09PR01-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Réaction **bruyante** (agitation) : comment tenter d'apaiser la victime ?
+    verso: |
+      • **Voix calme**, **débit lent**, pas de gestes brusques ;
+      • lui montrer que j'ai **perçu sa tension** ;
+      • **proposer mon aide** sur ses besoins immédiats ;
+      • **reformuler** ;
+      • **ne pas contredire** des hallucinations.
+
+  - id: 09PR01-006
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Personne agressive : quels signes annoncent un **passage à l'acte violent** ?
+    verso: |
+      • **Regard fixe**, menaçant ou fuyant ;
+      • **raidissement**, **mâchoires serrées** ;
+      • **respiration rapide**, sueurs, tremblements ;
+      • **voix saccadée**, agitation ;
+      • **postures menaçantes**, **s'approche** ;
+      • **objets lancés**.
+
+  - id: 09PR01-007
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime agressive : comment utiliser l'espace et placer l'équipe ?
+    verso: |
+      • Garder une **échappatoire** (accès à la sortie) ;
+      • équipe **en triangle** : **un seul parle**, les deux autres en soutien ;
+      • **distance de sécurité**, ne **jamais tourner le dos** ;
+      • **écarter les objets dangereux**.
+
+  - id: 09PR01-008
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Situation de crise avec danger, abord relationnel impossible : que fais-je ? Puis-je maîtriser la victime par la force ?
+    verso: |
+      **Me retirer et alerter.** La force n'est pas du ressort du secouriste, sauf pour **préserver ma propre intégrité** ou limiter un **danger grave et imminent**.
+
+  - id: 09PR01-009
+    type: basique
+    niveau: essentiel
+    recto: |
+      Personne agressive redevenue calme : puis-je annuler le renfort ?
+    verso: |
+      **Non** : appeler du **renfort même si elle est devenue calme**, car elle peut **redevenir agressive**.
+
+  - id: 09PR01-010
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Personne qui exprime des **idées suicidaires** : comment les considérer ?
+    verso: |
+      Comme un **suicide en cours de réalisation** : **proposer systématiquement le transport** pour une évaluation spécialisée, même après un geste « bénin ».
+
+  - id: 09PR01-011
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Crise suicidaire : quels critères d'**urgence élevée** ?
+    verso: |
+      • **Scénario planifié** (comment, où, quand), passage à l'acte prévu **dans les jours à venir** ;
+      • sentiment d'avoir **tout essayé**, **refus d'aide** ;
+      • souffrance **omniprésente** ou **complètement tue** ;
+      • **accès immédiat à un moyen** (médicaments, arme, corde).
+
+  - id: 09PR01-012
+    type: basique
+    niveau: essentiel
+    recto: |
+      Crise suicidaire : faut-il poser des questions directes (« pensez-vous à une façon de vous suicider ? ») ?
+    verso: |
+      **Oui** : elles précisent le **mode d'action** envisagé, et la personne peut y voir une **compréhension de sa souffrance**.
+
+  - id: 09PR01-013
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Crise suicidaire : jusqu'à quand surveiller la victime ?
+    verso: |
+      **Pendant toute l'intervention**, **transport compris** : la **crainte de l'hospitalisation** peut accentuer l'impulsion.
+
+  - id: 09PR01-014
+    type: basique
+    niveau: essentiel
+    recto: |
+      Crise suicidaire : quelles attitudes bannir ?
+    verso: |
+      **Jugement**, **propos moralisateurs**, **provocation**, **ordres catégoriques**, **minimiser** les problèmes ou **dévaloriser** le geste (« une bêtise »).
+
+  - id: 09PR01-015
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime de violences : quelle conduite à tenir ?
+    verso: |
+      • **Isoler** la victime, **peu d'intervenants** ;
+      • **écoute**, ton calme, **gestes annoncés** ;
+      • dire que les violences sont **interdites**, qu'elle **n'est pas responsable** ;
+      • l'**écouter sans l'interroger** ;
+      • tenter de convaincre du **transport à l'hôpital**.
+
+  - id: 09PR01-016
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime de violences : dans quels cas faire appel aux forces de l'ordre ?
+    verso: |
+      **Danger persistant** pour la victime ou pour l'**équipage**, ou **demande de la victime**.
+
+  - id: 09PR01-017
+    type: basique
+    niveau: approfondi
+    recto: |
+      Agression sexuelle : comment conserver les sous-vêtements ?
+    verso: |
+      Dans **plusieurs sacs neufs séparés**, comme éléments de preuve.
+
+  - id: 09PR01-018
+    type: basique
+    niveau: approfondi
+    recto: |
+      Mort inattendue : qui annonce le décès ?
+    verso: |
+      Le **médecin**, la **police** ou un **officier de police judiciaire** (le maire par exemple). Le secouriste **à titre très exceptionnel**, alors **à deux**, dans un **lieu calme**.
+
+  - id: 09PR01-019
+    type: basique
+    niveau: approfondi
+    recto: |
+      Décès sur la voie publique : que fais-je du corps ?
+    verso: |
+      Le **soustraire à la vue du public** ; ne le **déplacer que sur décision du médecin** (ou de l'autorité judiciaire), sauf danger.
+
+  - id: 09PR01-020
+    type: basique
+    niveau: approfondi
+    recto: |
+      Annonce d'un décès à un enfant : quel mot employer ?
+    verso: |
+      Des mots **simples et directs** : le mot **« mort »**.
+
+  - id: 09PR01-021
+    type: basique
+    niveau: approfondi
+    themes: [nombreuses-victimes]
+    recto: |
+      Mouvement de panique dans une foule : que fais-je ?
+    verso: |
+      • Être **identifiable** ;
+      • **calme**, action coordonnée ;
+      • **autorité** : consignes **brèves et claires** ;
+      • **isoler** les personnes qui pourraient relancer la panique ;
+      • **périmètre de sécurité**, extraire les victimes.
+
+  - id: 09PR01-022
+    type: basique
+    niveau: approfondi
+    themes: [nombreuses-victimes]
+    recto: |
+      Attroupement autour des victimes : que faire des témoins les plus agités ?
+    verso: |
+      Leur **confier des tâches** (guider les renforts, chercher des documents…), ce qui **diminue leur angoisse**.
+
+  - id: 09PR01-023
+    type: basique
+    niveau: approfondi
+    recto: |
+      CUMP : qu'est-ce que c'est, et qui la déclenche ?
+    verso: |
+      **Cellule d'urgence médico-psychologique** : prise en charge psychologique précoce lors d'**urgences collectives**, déclenchée par le **SAMU**.

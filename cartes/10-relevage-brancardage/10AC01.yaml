@@ -1,0 +1,60 @@
+code: 10AC01
+titre: Relevage et brancardage
+page: 341
+date: 09-2019
+pse: 2
+themes: [relevage, materiel]
+commentaire: "Aucun passage surligné. Description des brancards spécialisés (Piguilem, barquette, Bellisle) non reprise."
+cartes:
+  - id: 10AC01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Relevage et brancardage : quels principes de manutention ?
+    verso: |
+      • **Stabilité** des positions (pieds écartés, décalés ; dos plat ; s'accroupir plutôt que se pencher) ;
+      • **fermeté des prises** (à pleines mains, charge sur les avant-bras) ;
+      • **bonne répartition** des charges (3 à 6 secouristes, charge près du corps) ;
+      • **synchronisation**, sous les ordres d'un chef.
+
+  - id: 10AC01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Brancardage : quelles règles pendant le déplacement ?
+    verso: |
+      • Brancard **horizontal** ;
+      • mouvements **coordonnés**, **en marchant**, sans secousse ni balancement ;
+      • en règle générale, **tête de la victime vers l'avant**.
+
+  - id: 10AC01-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Brancardage : où se place le chef, et comment commande-t-il ?
+    verso: |
+      **À l'arrière**, pour voir l'équipe et surveiller la victime. Il commande **en deux temps** : un ordre préparatoire puis l'ordre d'exécution (« Attention pour lever… Levez ! »), **à haute voix**.
+
+  - id: 10AC01-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Chaise de transport : pour quelles victimes ?
+    verso: |
+      Une victime qui **peut se tenir assise** et **sans détresse**, pour les **étages**, les escaliers ou ascenseurs **étroits**.
+
+  - id: 10AC01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime dont le poids dépasse le maximum indiqué pour le brancard : que faire ?
+    verso: |
+      Faire appel à des services dotés de **dispositifs bariatriques**.
+
+  - id: 10AC01-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Alèse portoir : est-ce un plan dur ?
+    verso: |
+      **Non** : c'est un **dispositif de transfert** (brancard → lit), qui n'est **pas rigide**. Seule, elle ne sert qu'à porter jusqu'au brancard une victime **sans lésion traumatique**.

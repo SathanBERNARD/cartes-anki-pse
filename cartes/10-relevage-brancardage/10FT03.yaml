@@ -1,0 +1,15 @@
+code: 10FT03
+titre: Déplacement d’une victime non valide
+page: 347
+date: 09-2019
+pse: 2
+themes: [relevage]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 10FT03-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Déplacer une victime non valide sur quelques mètres sans matériel : quelles techniques, et pour quelles victimes ?
+    verso: |
+      **Saisie des extrémités**, **chaise à mains**, **chaise** d'ameublement, à deux secouristes au minimum ; **jamais** si traumatisme de la **colonne** ou des **membres** est suspecté.

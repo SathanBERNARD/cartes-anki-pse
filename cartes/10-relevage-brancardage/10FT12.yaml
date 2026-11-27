@@ -1,0 +1,15 @@
+code: 10FT12
+titre: Brancardage à trois secouristes
+page: 367
+date: 09-2019
+pse: 2
+themes: [relevage]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 10FT12-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Brancardage à trois ou à quatre : comment choisir ?
+    verso: |
+      **À trois** si la **corpulence** le permet ; **à quatre** pour un **trajet long ou difficile** ou une victime **de forte corpulence**.

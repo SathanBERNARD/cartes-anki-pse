@@ -1,0 +1,31 @@
+code: 10FT02
+titre: Déplacement d’une victime à l’aide d’une chaise de transport
+page: 346
+date: 09-2019
+pse: 2
+themes: [relevage, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 10FT02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Chaise de transport : à quelles conditions l'utiliser ?
+    verso: |
+      Victime **sans détresse ni atteinte grave**, qui **supporte la position assise**.
+
+  - id: 10FT02-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime installée sur la chaise de transport : quelle consigne lui donner ?
+    verso: |
+      Garder les **mains croisées sur la poitrine** et **ne pas essayer de s'agripper**.
+
+  - id: 10FT02-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Chaise de transport dans un escalier : quel rôle pour le 3e secouriste ?
+    verso: |
+      **Précéder** la chaise : ouvrir les portes, dégager le passage, **tenir par la ceinture** le secouriste aux pieds pendant la descente.

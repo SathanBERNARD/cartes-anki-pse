@@ -1,0 +1,40 @@
+code: 10FT07
+titre: Relevage à quatre secouristes
+page: 355
+date: 09-2019
+pse: 2
+themes: [relevage, trauma]
+commentaire: "Aucun passage surligné. Pont néerlandais et pont amélioré : détail de la manœuvre non repris."
+cartes:
+  - id: 10FT07-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Relevage à quatre secouristes : quand le choisir ?
+    verso: |
+      Si la **corpulence** de la victime le nécessite, ou si un **brancard cuillère ne peut pas être utilisé** pour une victime suspecte du rachis.
+
+  - id: 10FT07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Fin d'un relevage en pont d'une victime suspecte du rachis : quand le secouriste de tête peut-il lâcher la tête ?
+    verso: |
+      **Seulement une fois la restriction des mouvements du rachis cervical assurée** (tête immobilisée dans le MID, blocs de tête).
+
+  - id: 10FT07-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Relevage en pont : victime relevée avec un collier cervical posé pour l'extraction. Que faire du collier ?
+    verso: |
+      Le **laisser en place** jusqu'à la fin du relevage et de l'immobilisation.
+
+  - id: 10FT07-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Relevage en pont : dans quel ordre les secouristes se dégagent-ils ?
+    verso: |
+      Ceux du **bassin et des épaules**, puis celui **des pieds** ; celui **de la tête en dernier**.

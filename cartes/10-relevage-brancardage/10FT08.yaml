@@ -1,0 +1,15 @@
+code: 10FT08
+titre: Relevage à trois secouristes
+page: 358
+date: 07-2026
+pse: 2
+themes: [relevage]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 10FT08-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Relevage à trois secouristes porteurs : à quelle condition ?
+    verso: |
+      Si la **corpulence** de la victime le permet. Une **4e personne** peut glisser le brancard sous la victime.

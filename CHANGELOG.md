@@ -17,6 +17,8 @@ Pour chaque version, signaler en particulier :
 - Chapitre 06 Malaises et affections spécifiques : 17 fiches, LOGI 08 et 12.
 - Chapitre 07 Traumatismes : 36 fiches, LOGI 09 à 11.
 - Chapitre 08 Atteintes circonstancielles et environnementales : 35 fiches (dont 14 complémentaires), LOGI 13.
+- Chapitre 09 Souffrance psychique et comportements inhabituels : 2 fiches.
+- Chapitre 10 Relevage et brancardage : 14 fiches (indications, contre-indications et règles ; détail gestuel non repris).
 
 ### Modifié
 - **Chapitre test réécrit de zéro** à partir du référentiel et de la ligne éditoriale revue (89 cartes, identifiants renumérotés, jamais publiés) :

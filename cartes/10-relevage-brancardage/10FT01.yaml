@@ -1,0 +1,24 @@
+code: 10FT01
+titre: Aide à la marche
+page: 345
+date: 09-2019
+pse: 2
+themes: [relevage]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 10FT01-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Aide à la marche : quand ne jamais l'utiliser ?
+    verso: |
+      Si la victime est suspecte d'un traumatisme de la **colonne vertébrale** ou des **membres inférieurs**.
+
+  - id: 10FT01-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Aide à la marche : à un ou à deux secouristes ?
+    verso: |
+      **À un** si la victime porte son poids et tient debout sur ses deux jambes ; **à deux** (un de chaque côté) si elle a du mal à tenir debout seule.

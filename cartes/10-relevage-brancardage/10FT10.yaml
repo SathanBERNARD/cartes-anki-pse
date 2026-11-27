@@ -1,0 +1,26 @@
+code: 10FT10
+titre: Arrimage de la victime
+page: 363
+date: 09-2019
+pse: 2
+themes: [relevage]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 10FT10-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Arrimage avec trois sangles : où les placer ?
+    verso: |
+      • **Haut du thorax** (au-dessus d'un bras, en dessous de l'autre) ;
+      • **bassin** ;
+      • **cuisses**, juste au-dessus des genoux.
+
+  - id: 10FT10-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Arrimage : sur quelles zones une sangle ne doit-elle jamais appuyer ?
+    verso: |
+      Une **blessure**, le **cou**, le **bas du thorax**, le **haut de l'abdomen**.

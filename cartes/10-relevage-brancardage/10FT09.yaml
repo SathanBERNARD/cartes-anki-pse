@@ -1,0 +1,32 @@
+code: 10FT09
+titre: Relevage d’une victime en position particulière
+page: 361
+date: 07-2026
+pse: 2
+themes: [relevage]
+commentaire: "Passage surligné : relevage en PLS (maj)."
+cartes:
+  - id: 10FT09-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Relever une victime en **PLS** : combien de secouristes ?
+    verso: |
+      **Quatre**, en pont. Si la victime **n'est pas traumatisée**, on peut adapter à **trois**, toujours en pont.
+
+  - id: 10FT09-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Relevage d'une victime en PLS : comment conserver la position ensuite ?
+    verso: |
+      Si possible avec un **MID**. Le secouriste aux pieds **ramène la jambe fléchie sur l'autre** et saisit les chevilles ensemble.
+
+  - id: 10FT09-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Relevage d'une victime **à plat dos, cuisses fléchies** : comment saisir les membres inférieurs ?
+    verso: |
+      **Au niveau des genoux**, par le secouriste aux pieds ; deux ou trois secouristes soulèvent le haut du corps en pont.
