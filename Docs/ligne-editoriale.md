@@ -51,7 +51,7 @@ Pour une même notion, on écrit des cartes qui s'abordent par des côtés diff�
 
 ### 3.5 Les listes et le critère de réussite
 - **Critère de réussite** : une carte est réussie si **tous les mots en gras** du verso ont été cités. Ce critère sera expliqué dans le README et dans la description du paquet.
-- **[à tester]** **Jusqu'à 6 ou 7 éléments** par liste, quand la liste **s'utilise d'un seul bloc** sur le terrain : questions à poser à la victime, conseils à lui donner, signes à rechercher. Dans ce cas, la scinder serait contre-productif.
+- **[à tester]** **Jusqu'à 6 ou 7 notions** par liste. On compte des **notions**, pas des mots ni des passages en gras : une notion peut tenir en plusieurs mots en gras (par exemple « **plaie** ou **orifice naturel** »). Ce plafond s'applique quand la liste **s'utilise d'un seul bloc** sur le terrain : questions à poser à la victime, conseils à lui donner, signes à rechercher. Dans ce cas, la scinder serait contre-productif.
 - On scinde une liste seulement quand elle **mélange des moments ou des décisions différents**. Par exemple, la pose d'un garrot d'un côté, et ce que l'on note une fois le garrot posé de l'autre.
 - **Pas de texte à trous.**
 - On suit les cartes que les apprenants ratent sans cesse (les « sangsues », voir le README) pour savoir si les listes longues posent problème.

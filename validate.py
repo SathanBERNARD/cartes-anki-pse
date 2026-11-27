@@ -12,7 +12,7 @@ import sys
 from commun import CARTES, IDS_PUBLIES, charger
 
 FAMILLES_OBLIGATOIRES = ("PSE::", "niveau::", "type::")
-MAX_GRAS = 7  # ligne éditoriale § 3.5 : jusqu'à 6 ou 7 éléments à restituer
+MAX_GRAS = 7  # ligne éditoriale § 3.5 : jusqu'à 6 ou 7 notions (pas des mots) ; le nombre de passages en gras n'en est qu'un indice
 
 
 def controler_tags(cartes):
@@ -36,8 +36,8 @@ def avertissements(cartes):
         reponse = re.sub(r"<i>.*?</i>", "", reponse)  # « Pourquoi » non exigé
         n = reponse.count("<b>")
         if n > MAX_GRAS:
-            messages.append(f"{c.fichier} : {c.id} : {n} passages en gras "
-                            f"(au-delà de {MAX_GRAS}, scinder ou alléger)")
+            messages.append(f"{c.fichier} : {c.id} : {n} passages en gras, "
+                            f"vérifier que la réponse ne dépasse pas {MAX_GRAS} notions")
     return messages
 
 
