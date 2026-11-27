@@ -118,7 +118,12 @@ Conséquences pour la rédaction :
 - **Cible** : 400 à 600 cartes essentielles pour le PSE1, vérifiée chapitre après chapitre.
 - **Ordre de présentation** : LOGI 00 et les regards d'abord, puis l'ordre du référentiel (voir `Docs/format-cartes.md`).
 
-## 7. Décisions du 27/11/2026 (revue critique)
+## 7. Méthode de rédaction
+- Une fiche se rédige **à partir du texte du référentiel**, avec le rendu image des pages pour les listes, les tableaux et les surlignages, et avec un agrandissement des logigrammes pour les embranchements.
+- **Quand la ligne éditoriale change, on réécrit les cartes de zéro**, sans repartir des cartes existantes, pour ne pas reconduire leurs défauts. Les identifiants déjà publiés sont conservés ou déclarés dans `retires`.
+- Avant de proposer un chapitre : relire chaque carte contre la source (valeurs, ordre, niveau PSE, ajout éventuel), puis lancer `validate.py` (avertissements compris), `build.py` et `outils/apercu.py`.
+
+## 8. Décisions du 27/11/2026 (revue critique)
 - Mnémotechniques : seulement ceux du référentiel (FAST, et les initiales P-Q-R-S-T et M-H-T-A-F de l'interrogatoire).
 - Test du contexte des mises en situation adopté (§ 3.11).
 - Quatre paquets essentiel / complet adoptés (§ 6).

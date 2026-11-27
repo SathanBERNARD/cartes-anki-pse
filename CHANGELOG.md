@@ -9,14 +9,16 @@ Pour chaque version, signaler en particulier :
 ## [Non publié]
 
 ### Modifié
-- Chapitre test réécrit selon la ligne éditoriale revue :
-  - cartes « signe → hypothèse » (05AC02-009, 05AC03-008) ;
-  - cartes de discrimination (05AC02-010 externe / extériorisée, 05PR02-012 nez choc minime / violent) ;
-  - lignes « Pourquoi » tirées du référentiel ;
+- **Chapitre test réécrit de zéro** à partir du référentiel et de la ligne éditoriale revue (89 cartes, identifiants renumérotés, jamais publiés) :
+  - cartes « signe → hypothèse » et « hypothèse → action » ;
+  - cartes de discrimination (hémorragie externe / extériorisée, saignement de nez après un choc minime / violent, zone garrotable ou non) ;
+  - lignes « Pourquoi » reprises uniquement du référentiel ;
+  - questions ouvertes (« que fais-je ? ») pour les conduites à tenir, questions ciblées pour les détails ;
   - tags `prio::vitale` et `forme::situation` ;
-  - questions ouvertes (« que fais-je ? ») pour les conduites à tenir ;
+  - LOGI 03 relu sur un agrandissement : un pansement compressif inefficace renvoie à la compression manuelle (et non directement à « zone garrottable ? ») ;
   - première carte de LOGI 00 (2e regard → hémorragie).
-- Cartes fusionnées dans une ligne « Pourquoi » (jamais publiées) : 05PR01-004, 05PR02-008 et 05PR02-009, 05FT02-002, 05FT03-002 et 05FT03-004.
+- `validate.py` avertit quand une réponse compte plus de 7 passages en gras.
+- Aperçu de relecture : recto (question) et verso (réponse) dans deux cadres distincts.
 - README : bandeau « travail en cours », bases d'Anki pour les débutants, passage d'un paquet à l'autre.
 - **Quatre paquets** au lieu de deux : `PSE1-essentiel`, `PSE2-essentiel`, `PSE1-complet`, `PSE2-complet`, avec les mêmes GUID.
 - Niveaux renommés : `niveau::essentiel` et `niveau::approfondi` (au lieu de `simple` et `avance`).

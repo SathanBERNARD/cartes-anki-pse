@@ -5,16 +5,17 @@ date: 06-2018
 pse: 1
 themes: [hemorragie]
 commentaire: >
-  Rattachement au déroulé : LOGI03-002 et LOGI03-007 (branche « Extériorisée »
-  du sous-processus 03).
+  Réécrit de zéro le 27/11/2026 selon la ligne éditoriale.
+  Aucun passage surligné (fiche datée 06-2018).
+  Rattachement au déroulé : LOGI03-002 et LOGI03-009 (branche « Extériorisée »).
 cartes:
   - id: 05AC03-001
     type: basique
     niveau: essentiel
     recto: |
-      Du sang sort par un orifice naturel (oreille, nez, bouche…) : de quel type d'hémorragie s'agit-il ?
+      Du sang sort par un **orifice naturel** (oreille, nez, bouche, voies urinaires, anus, vagin) : de quoi s'agit-il ?
     verso: |
-      D'une **hémorragie extériorisée** : un épanchement de sang **à l'intérieur de l'organisme** qui s'extériorise par un **orifice naturel** : oreille, nez, bouche, voies urinaires, anus, vagin.
+      D'une **hémorragie extériorisée** : un épanchement de sang **à l'intérieur de l'organisme** qui s'extériorise par un orifice naturel.
 
   - id: 05AC03-002
     type: basique
@@ -27,52 +28,62 @@ cartes:
 
   - id: 05AC03-003
     type: basique
-    niveau: approfondi
+    niveau: essentiel
     recto: |
-      Hémorragie extériorisée : quelles sont ses origines possibles ?
+      La victime **crache** ou **vomit** : à quelle hémorragie dois-je penser ?
     verso: |
-      **Traumatique** (traumatisme du crâne, du thorax…) ou **médicale**.
+      À une **hémorragie extériorisée par la bouche** : un saignement par la bouche est le plus souvent lié à des crachats ou des vomissements.
 
   - id: 05AC03-004
     type: basique
     niveau: essentiel
     recto: |
-      La victime **crache** ou **vomit** : à quelle hémorragie dois-je penser ?
-    verso: |
-      À une **hémorragie extériorisée par la bouche** : un saignement par la bouche est le plus souvent lié à des **crachats** ou des **vomissements**.
-
-  - id: 05AC03-008
-    type: basique
-    niveau: essentiel
-    recto: |
-      **Sang dans les urines** ou **dans les selles**, **règles anormalement abondantes** ou **saignement vaginal inattendu** : à quoi dois-je penser ?
+      **Sang dans les urines** ou **dans les selles**, saignement anal isolé, **règles anormalement abondantes** ou **saignement vaginal inattendu** : à quoi dois-je penser ?
     verso: |
       À une **hémorragie extériorisée**.
-      Quelle que soit son origine, ce saignement peut être le **premier signe d'une maladie ou d'un traumatisme** qu'il importe de traiter sans retard.
+      <i>Ce saignement peut être le premier signe d'une maladie ou d'un traumatisme qu'il importe de traiter sans retard.</i>
 
   - id: 05AC03-005
-    type: basique
-    niveau: approfondi
-    recto: |
-      Hémorragie extériorisée : quelles pertes de sang inhabituelles peut-on observer par les voies urinaires, anale et vaginale ?
-    verso: |
-      • **Urinaires** : émission de **sang** ou d'**urine teintée de sang** ;
-      • **anale** : **sang dans les selles** ou **saignement isolé** ;
-      • **vaginale** : **règles anormalement abondantes** ou **saignement inattendu**.
-
-  - id: 05AC03-006
-    type: basique
-    niveau: approfondi
-    recto: |
-      Hémorragie extériorisée : pourquoi ne pas la négliger ?
-    verso: |
-      • Elle menace **immédiatement ou à très court terme la vie** de la victime, et certaines **ne peuvent pas être arrêtées** par les gestes de secours habituels.
-      • Quelle que soit son origine, elle peut être le **premier signe d'une maladie ou d'un traumatisme** à traiter sans retard.
-
-  - id: 05AC03-007
     type: basique
     niveau: essentiel
     recto: |
       Hémorragie extériorisée : quel est le principe de mon action de secours ?
     verso: |
       **Limiter les conséquences** du saignement.
+
+  - id: 05AC03-006
+    type: basique
+    niveau: essentiel
+    refs: [05AC02]
+    recto: |
+      Hémorragie **externe** ou **extériorisée** : quel est le principe de mon action dans chaque cas ?
+    verso: |
+      • **Externe** : **arrêter immédiatement** l'hémorragie ;
+      • **extériorisée** : **limiter les conséquences** du saignement.
+
+  - id: 05AC03-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hémorragie extériorisée : quel danger, et peut-on toujours l'arrêter ?
+    verso: |
+      • Elle menace **immédiatement ou à très court terme la vie** de la victime ;
+      • **certaines ne peuvent pas être arrêtées** par les gestes de secours habituels.
+
+  - id: 05AC03-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hémorragie extériorisée par les voies urinaires, anale ou vaginale : sous quelle forme se manifeste-t-elle ?
+    verso: |
+      • urinaires : émission de **sang** ou d'**urine teintée de sang** ;
+      • anale : **sang dans les selles** ou **saignement isolé** ;
+      • vaginale : **règles anormalement abondantes** ou **saignement inattendu**.
+
+  - id: 05AC03-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hémorragie extériorisée : quelles sont ses origines possibles ?
+    verso: |
+      **Traumatique** (traumatisme du crâne, du thorax…) ou **médicale**.

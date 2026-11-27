@@ -6,11 +6,13 @@ Code de retour 1 en cas d'erreur.
 """
 import argparse
 import collections
+import re
 import sys
 
 from commun import CARTES, IDS_PUBLIES, charger
 
 FAMILLES_OBLIGATOIRES = ("PSE::", "niveau::", "type::")
+MAX_GRAS = 7  # ligne éditoriale § 3.5 : jusqu'à 6 ou 7 éléments à restituer
 
 
 def controler_tags(cartes):
@@ -26,6 +28,19 @@ def controler_tags(cartes):
     return erreurs
 
 
+def avertissements(cartes):
+    """Points à vérifier, sans bloquer la validation."""
+    messages = []
+    for c in cartes:
+        reponse = c.champs.get("Verso") or c.champs.get("Extra") or ""
+        reponse = re.sub(r"<i>.*?</i>", "", reponse)  # « Pourquoi » non exigé
+        n = reponse.count("<b>")
+        if n > MAX_GRAS:
+            messages.append(f"{c.fichier} : {c.id} : {n} passages en gras "
+                            f"(au-delà de {MAX_GRAS}, scinder ou alléger)")
+    return messages
+
+
 def main():
     parser = argparse.ArgumentParser(description="Valide les fichiers de cartes.")
     parser.add_argument("--cartes", default=CARTES)
@@ -37,6 +52,8 @@ def main():
 
     for e in erreurs:
         print(f"ERREUR {e}")
+    for a in avertissements(cartes):
+        print(f"AVERTISSEMENT {a}")
     stats = collections.Counter(str(c.pse) for c in cartes)
     print(f"{len(cartes)} notes ({', '.join(f'PSE {k} : {v}' for k, v in sorted(stats.items()))})")
     if erreurs:

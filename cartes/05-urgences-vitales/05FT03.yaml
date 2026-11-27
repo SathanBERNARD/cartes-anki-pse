@@ -5,57 +5,32 @@ date: 07-2026
 pse: 1
 themes: [hemorragie]
 commentaire: >
+  Réécrit de zéro le 27/11/2026 selon la ligne éditoriale.
+  Passages surlignés : matériel et réalisation du pansement d'urgence, notes 1 à 3,
+  réalisation du pansement improvisé (maj).
   Rattachement au déroulé : LOGI03-004 et LOGI03-005.
 cartes:
   - id: 05FT03-001
     type: basique
     niveau: essentiel
     recto: |
-      Pansement compressif : dans quel cas le poser ?
+      Pansement compressif : quand le poser ?
     verso: |
       Pour **relayer une compression manuelle efficace**, **lorsque la localisation le permet**.
       <i>Pourquoi : il libère le secouriste tout en maintenant une pression suffisante sur la plaie pour arrêter l'hémorragie.</i>
 
-  - id: 05FT03-003
-    type: basique
-    niveau: approfondi
-    maj: true
-    themes: [materiel]
-    recto: |
-      Pansement compressif : quel matériel pour un pansement **improvisé**, et qu'est-ce qu'un pansement **d'urgence** ?
-    verso: |
-      **Improvisé** : un **paquet de plusieurs compresses** ou un **pansement « américain »**, et une **bande élastique** adhésive ou autoagrippante.
-      **D'urgence** : de **fabrication industrielle** (coussin hémostatique, pansement de type israélien, pansement OLAES, etc.). Il peut contenir dans le même emballage :
-      • un tampon de mousse, une compresse stérile et une bande élastique ;
-      • ou une bande élastique équipée d'un tampon de gaze, une languette de maintien (applicateur de pression) et un élément de fermeture.
-      <i>Pourquoi une bande élastique : son élasticité permet d'obtenir une pression suffisante pour maintenir l'arrêt du saignement.</i>
-
-  - id: 05FT03-005
+  - id: 05FT03-002
     type: basique
     niveau: essentiel
     maj: true
     recto: |
       Pansement compressif : quelles règles s'appliquent dans tous les cas ?
     verso: |
-      • **Placer le pansement sur la plaie** ; si une compression manuelle est en place, la **remplacer le plus rapidement possible** ;
-      • réaliser un **bandage serré** qui **recouvre complètement** le pansement ;
-      • la pression doit être **suffisante** et **éviter la reprise du saignement**.
+      • si une compression manuelle est en place : la **remplacer le plus rapidement possible** ;
+      • **placer le pansement sur la plaie** ;
+      • réaliser un **bandage serré** qui **recouvre complètement** le pansement : la pression doit être **suffisante** pour **éviter la reprise du saignement**.
 
-  - id: 05FT03-006
-    type: basique
-    niveau: approfondi
-    maj: true
-    recto: |
-      Pansement compressif **d'urgence** : comment le poser en général (selon les instructions du fabricant) ?
-    verso: |
-      • **Retirer** le pansement de son **emballage sous vide** après ouverture ;
-      • plaie formant une **cavité** (plaie profonde) : la **remplir de compresses** ;
-      • **appliquer** le pansement sur la blessure, puis faire **un tour complet** pour bien le plaquer ;
-      • s'il a un **applicateur de pression** : y passer le bandage, puis le **tendre en le ramenant en sens inverse**, en tirant la languette vers le bas ;
-      • **enrouler le reste** du bandage en **serrant** ;
-      • **fixer l'élément de fermeture** à une couche du bandage avec les crochets.
-
-  - id: 05FT03-007
+  - id: 05FT03-003
     type: basique
     niveau: essentiel
     maj: true
@@ -67,45 +42,80 @@ cartes:
       • **fixer** ce tissu à l'aide d'un **lien large** (ou d'une bande élastique) assez long ;
       • **serrer suffisamment** et maintenir ainsi l'arrêt du saignement.
 
-  - id: 05FT03-008
+  - id: 05FT03-004
+    type: basique
+    niveau: essentiel
+    page: 122
+    recto: |
+      Pansement compressif : le saignement reprend à travers le pansement (suintement de sang). Que fais-je ?
+    verso: |
+      Je **reprends la compression manuelle par-dessus**.
+      <i>Le pansement compressif peut être moins efficace qu'une compression manuelle.</i>
+
+  - id: 05FT03-005
+    type: basique
+    niveau: essentiel
+    page: 122
+    recto: |
+      Pansement compressif sur un membre : quels signes doivent me faire demander **rapidement** un avis médical ?
+    verso: |
+      • **Douleur importante** à l'extrémité du membre ;
+      • extrémité devenue **froide**, **engourdie** ou **violacée** (couleur du lit de l'ongle).
+
+  - id: 05FT03-006
+    type: basique
+    niveau: essentiel
+    page: 122
+    recto: |
+      Pansement compressif : quelles localisations ne permettent pas de comprimer suffisamment, et que faire alors ?
+    verso: |
+      • **Cou**, **thorax**, **abdomen** ;
+      • si le pansement est impossible : **maintenir la compression manuelle**.
+
+  - id: 05FT03-007
     type: basique
     niveau: approfondi
     page: 122
     themes: [nombreuses-victimes]
     recto: |
-      Pansement compressif en zone « non garrotable » : sur quel contre-appui osseux opposé peut-on parfois le réaliser ?
+      Pansement compressif en zone « non garrotable » : sur quel relief osseux opposé peut-on parfois prendre appui ?
     verso: |
-      • **Cou** → **aisselle opposée** ;
-      • **aisselle** → **base du cou côté opposé** ;
-      • **fesse** → **bassin** ;
-      • **pli inguinal** → **bassin** ;
-      • **cuir chevelu** → **menton**.
-      Particulièrement utile en cas de **nombreuses victimes**, quand le secouriste ne peut pas rester fixé sur une seule victime.
+      • cou → **aisselle opposée** ;
+      • aisselle → **base du cou, côté opposé** ;
+      • fesse → **bassin** ;
+      • pli inguinal → **bassin** ;
+      • cuir chevelu → **menton**.
+      <i>Ces techniques sont particulièrement utiles en cas de nombreuses victimes, quand le secouriste ne peut pas rester fixé sur une seule victime.</i>
+
+  - id: 05FT03-008
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Pansement compressif **d'urgence** : comment le poser en général (selon les instructions du fabricant) ?
+    verso: |
+      • retirer le pansement de son emballage sous vide après ouverture ;
+      • plaie formant une cavité (plaie profonde) : la **remplir de compresses** ;
+      • appliquer le pansement sur la blessure, puis faire **un tour complet** pour bien le plaquer ;
+      • s'il a un applicateur de pression : y passer le bandage élastique, puis le **tendre en le ramenant en sens inverse** ;
+      • **enrouler le reste en serrant**, puis **fixer l'élément de fermeture** à une couche du bandage avec les crochets.
 
   - id: 05FT03-009
     type: basique
-    niveau: essentiel
-    page: 122
+    niveau: approfondi
+    maj: true
+    themes: [materiel]
     recto: |
-      Pansement compressif : le saignement reprend à travers (suintement de sang). Que fais-je ?
+      Pansement compressif : quel matériel pour un pansement **improvisé**, et qu'est-ce qu'un pansement **d'urgence** ?
     verso: |
-      Je **reprends la compression manuelle par-dessus**.
+      • **Improvisé** : un **paquet de plusieurs compresses** ou un **pansement « américain »**, et une **bande élastique** adhésive ou autoagrippante ;
+      • **d'urgence** : de **fabrication industrielle** (coussin hémostatique, pansement de type israélien, pansement OLAES, etc.).
+      <i>Pourquoi une bande élastique : son élasticité est importante pour obtenir une pression suffisante et maintenir l'arrêt du saignement.</i>
 
   - id: 05FT03-010
     type: basique
-    niveau: essentiel
-    page: 122
-    recto: |
-      Pansement compressif : quels signes chez la victime doivent me faire demander rapidement un avis médical ?
-    verso: |
-      **Douleur importante à l'extrémité du membre**, ou extrémité devenue **froide**, **engourdie** ou **violacée** (couleur du lit de l'ongle).
-
-  - id: 05FT03-011
-    type: basique
     niveau: approfondi
-    page: 122
     recto: |
-      Pansement compressif : quelles localisations ne permettent pas de comprimer suffisamment ? Que faire alors ?
+      Pansement compressif : comment savoir qu'il est efficace ?
     verso: |
-      **Cou**, **thorax**, **abdomen**.
-      Si le pansement est impossible à réaliser : **maintenir la compression manuelle**.
+      Le **saignement est arrêté**.

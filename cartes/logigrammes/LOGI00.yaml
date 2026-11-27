@@ -5,14 +5,14 @@ date: 07-2026
 pse: 1
 themes: [bilan]
 commentaire: >
-  Socle du déroulé (présenté en premier). Fichier commencé avec le chapitre
-  test : seule la branche « Hémorragie » du 2e regard est rédigée. À compléter
-  avec le chapitre 04 (regards du bilan).
+  Socle du déroulé, présenté en premier. Commencé avec le chapitre test : seule la
+  branche « Hémorragie » du 2e regard est rédigée. À compléter avec le chapitre 04
+  (regards du bilan).
 cartes:
   - id: LOGI00-001
     type: basique
     niveau: essentiel
-    refs: ["05AC02"]
+    refs: [05AC02]
     themes: [hemorragie]
     tags: [prio::vitale]
     recto: |

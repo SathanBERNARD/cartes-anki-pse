@@ -5,18 +5,49 @@ date: 07-2026
 pse: 1
 themes: [hemorragie]
 commentaire: >
+  Réécrit de zéro le 27/11/2026 selon la ligne éditoriale.
+  Passages surlignés : notes de bas de page 1 et 2 (maj).
   Rattachement au déroulé : LOGI03-003.
 cartes:
   - id: 05FT02-001
     type: basique
     niveau: essentiel
     recto: |
-      Compression manuelle : dans quel cas la réaliser ?
+      Compression manuelle : quand la réaliser ?
     verso: |
-      Devant **toute hémorragie externe accessible**, quelle que soit sa localisation, **si elle ne présente pas de corps étranger**.
-      <i>Pourquoi : la plupart des hémorragies externes s'arrêtent en appuyant sur la plaie ; c'est une technique facile, rapide, très efficace, qui suffit dans la plupart des cas.</i>
+      Devant **toute hémorragie externe accessible**, **quelle que soit sa localisation**, **si elle ne présente pas de corps étranger**.
+      <i>Pourquoi : la plupart des hémorragies externes s'arrêtent en appuyant sur la plaie. C'est une technique facile et rapide, très efficace, qui suffit dans la plupart des cas.</i>
+
+  - id: 05FT02-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Compression manuelle : comment la réaliser ?
+    verso: |
+      • **Appuyer fortement** sur l'endroit qui saigne, avec la ou les mains protégées par des gants, voire si nécessaire le genou ;
+      • **interposer le plus tôt possible** entre la main et la plaie **plusieurs compresses, un pansement ou un tissu**, si possible propre, pour augmenter la compression ;
+      • **maintenir** la compression **jusqu'au relais par un pansement compressif**.
 
   - id: 05FT02-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Compression manuelle : comment savoir qu'elle est efficace ?
+    verso: |
+      Le **saignement est arrêté**.
+
+  - id: 05FT02-004
+    type: basique
+    niveau: approfondi
+    maj: true
+    themes: [nombreuses-victimes]
+    recto: |
+      Compression manuelle, je ne peux pas la maintenir moi-même (par exemple, nombreuses victimes) : que fais-je ?
+    verso: |
+      Je peux demander à **la victime** ou à **un témoin** d'appuyer, s'il en est capable, **en m'assurant de sa protection**.
+
+  - id: 05FT02-005
     type: basique
     niveau: approfondi
     themes: [materiel]
@@ -25,27 +56,6 @@ cartes:
     verso: |
       • **Gants à usage unique** ;
       • **paquet de compresses**, **pansement « américain »** ou **tissu propre** (mouchoir, torchon, vêtement).
-
-  - id: 05FT02-004
-    type: basique
-    niveau: essentiel
-    maj: true
-    recto: |
-      Compression manuelle : comment la réaliser ?
-    verso: |
-      • **Appuyer fortement** sur l'endroit qui saigne, avec ce qui est efficace et se maintient aisément : la ou les **mains gantées**, voire si nécessaire **le genou** ;
-      • **interposer le plus tôt possible** entre la main et la plaie plusieurs **compresses**, un **pansement** ou un **tissu**, si possible propre, pour augmenter la compression ;
-      • **maintenir** la compression **jusqu'au relais par un pansement compressif**.
-
-  - id: 05FT02-005
-    type: basique
-    niveau: approfondi
-    maj: true
-    themes: [nombreuses-victimes]
-    recto: |
-      Compression manuelle : je ne peux pas maintenir moi-même la compression (par exemple, nombreuses victimes). Que fais-je ?
-    verso: |
-      Je peux demander à **la victime** ou à **un témoin** d'appuyer, s'il en est capable, **en m'assurant de sa protection**.
 
   - id: 05FT02-006
     type: basique
@@ -60,14 +70,6 @@ cartes:
     type: basique
     niveau: approfondi
     recto: |
-      Compression manuelle : chez quelles victimes faut-il parfois la prolonger avant le pansement compressif ?
+      Compression manuelle : chez quelles victimes faut-il parfois la prolonger avant de poser le pansement compressif ?
     verso: |
       Chez les personnes prenant des **médicaments servant à fluidifier le sang**.
-
-  - id: 05FT02-008
-    type: basique
-    niveau: essentiel
-    recto: |
-      Compression manuelle : comment savoir qu'elle est efficace ?
-    verso: |
-      Le **saignement est arrêté**.

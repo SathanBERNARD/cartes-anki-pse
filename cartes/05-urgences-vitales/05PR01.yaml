@@ -5,11 +5,13 @@ date: 07-2026
 pse: 1
 themes: [hemorragie]
 commentaire: >
+  Réécrit de zéro le 27/11/2026 selon la ligne éditoriale.
   Les puces d'une procédure n'induisent pas systématiquement une hiérarchie
-  stricte (préface du sommaire) : pas de numérotation d'étapes.
-  001 : l'exception « corps étranger » vient de l'indication de 05FT02 et du
-  cas particulier de la fiche.
-  012 : « membre inférieur, loin du pli de l'aine » → zone garrotable, déduit en
+  stricte (préface du sommaire) : les cartes regroupent les actions par moment,
+  sans numéroter les étapes.
+  001 : l'indication de la compression manuelle (« si elle ne présente pas de
+  corps étranger ») vient de 05FT02 ; « ne pas y toucher » du cas particulier.
+  011 : « membre inférieur, loin du pli de l'aine » → zone garrotable, déduit en
   une étape de 05FT04 (garrot aux membres ; impossible trop près de la racine).
   Rattachement au déroulé : LOGI00-001 et les cartes de LOGI03.
 cartes:
@@ -20,68 +22,57 @@ cartes:
     refs: [05FT02]
     tags: [prio::vitale]
     recto: |
-      Hémorragie externe : que fais-je en premier ?
+      Hémorragie externe : que fais-je immédiatement ?
     verso: |
       • **Me protéger les mains** par des gants à usage unique ;
-      • **constater** l'hémorragie, si nécessaire en **écartant les vêtements** ;
+      • **constater** l'hémorragie, si nécessaire en écartant les vêtements ;
       • **arrêter immédiatement** l'hémorragie : demander à la victime de **comprimer** immédiatement l'endroit qui saigne, ou à défaut le faire à sa place.
       ⚠ La compression manuelle s'applique si la plaie **ne présente pas de corps étranger**. Corps étranger ou morceau d'os visible : **ne pas y toucher**.
 
   - id: 05PR01-002
     type: basique
-    niveau: approfondi
+    niveau: essentiel
     maj: true
-    themes: [hygiene]
+    themes: [detresse]
     recto: |
-      Hémorragie externe : je n'ai pas de gants. Comment me protéger sans retarder l'action de secours ?
+      Hémorragie externe, la compression est obtenue : que fais-je ensuite ?
     verso: |
-      En glissant ma main dans un **sac plastique**.
-      Et je ne porte **aucun élément souillé** par le sang à la **bouche**, au **nez** ou aux **yeux**.
+      • **Maintenir la compression**, par la victime ou par moi ;
+      • **allonger** confortablement la victime : brancard, canapé, ou à défaut le sol ;
+      • si l'hémorragie est contrôlée manuellement et pour me libérer : un **pansement compressif**.
+      <i>Pourquoi allonger : la position allongée retarde ou empêche l'installation d'une détresse liée à la perte importante de sang.</i>
 
   - id: 05PR01-003
     type: basique
     niveau: essentiel
     maj: true
-    themes: [detresse]
+    tags: [prio::vitale]
     recto: |
-      Hémorragie externe : la compression est en place. Que fais-je ensuite ?
+      Hémorragie externe, la compression (manuelle et pansement compressif) est inefficace ou impossible : que fais-je ?
     verso: |
-      • **Maintenir la compression** (par la victime ou par moi) ;
-      • **allonger** confortablement la victime : brancard, canapé, ou à défaut le sol.
-      <i>Pourquoi : la position allongée retarde ou empêche l'installation d'une détresse liée à la perte importante de sang.</i>
+      • Zone « **garrotable** » : un **garrot** ;
+      • zone « **non garrotable** » : une **gaze imbibée d'une substance hémostatique**.
+
+  - id: 05PR01-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Hémorragie externe : quand la compression est-elle dite « inefficace » ?
+    verso: |
+      Quand le **saignement persiste** malgré tout.
 
   - id: 05PR01-005
     type: basique
-    niveau: essentiel
-    maj: true
-    recto: |
-      Hémorragie externe : je contrôle l'hémorragie par compression manuelle et je dois me libérer. Que mets-je en place ?
-    verso: |
-      Un **pansement compressif**.
-
-  - id: 05PR01-006
-    type: basique
-    niveau: essentiel
-    maj: true
-    tags: [prio::vitale]
-    recto: |
-      Hémorragie externe : la compression (manuelle et pansement compressif) est inefficace ou impossible. Qu'est-ce que j'utilise ?
-    verso: |
-      • Zone « garrotable » → un **garrot** ;
-      • zone « non garrotable » → une **gaze imbibée d'une substance hémostatique**.
-
-  - id: 05PR01-007
-    type: basique
     niveau: approfondi
     maj: true
-    themes: [nombreuses-victimes]
+    themes: [nombreuses-victimes, trauma]
     recto: |
-      Hémorragie externe : que signifie une compression « inefficace », et dans quelles situations est-elle « impossible » ?
+      Hémorragie externe : dans quelles situations la compression est-elle « impossible » ?
     verso: |
-      **Inefficace** : le saignement **persiste** malgré tout.
-      **Impossible** : **nombreuses victimes**, catastrophes, situations de violence collective ou de guerre, **nombreuses lésions**, **plaie inaccessible**, **corps étranger**, **morceaux d'os visibles** en cas de fracture ouverte.
+      **Nombreuses victimes**, **catastrophes**, situations de **violence collective ou de guerre**, **nombreuses lésions**, **plaie inaccessible**, **corps étranger**, **morceaux d'os visibles** en cas de fracture ouverte.
 
-  - id: 05PR01-008
+  - id: 05PR01-006
     type: basique
     niveau: essentiel
     maj: true
@@ -91,45 +82,57 @@ cartes:
       • La **rassurer**, en lui parlant régulièrement et en lui expliquant ce qui se passe ;
       • la **réchauffer** ;
       • la **protéger contre le froid** et les **intempéries**.
-      <i>Pourquoi : l'hypothermie aggrave l'état de la victime.</i>
+      <i>Pourquoi réchauffer : l'hypothermie aggrave l'état de la victime.</i>
 
-  - id: 05PR01-009
+  - id: 05PR01-007
     type: basique
     niveau: essentiel
     maj: true
     themes: [detresse, bilan]
     recto: |
-      Hémorragie externe : je poursuis le bilan. Que dois-je surveiller attentivement ?
+      Hémorragie externe : en poursuivant le bilan, que dois-je surveiller attentivement ?
     verso: |
       • L'**efficacité des gestes** réalisés ;
       • l'apparition de **signes de détresse circulatoire**.
 
-  - id: 05PR01-010
+  - id: 05PR01-008
     type: basique
     niveau: essentiel
     themes: [trauma]
     tags: [prio::vitale]
     recto: |
-      Hémorragie externe avec un **corps étranger** visible ou un **morceau d'os** visible (fracture ouverte) : que fais-je ?
+      Hémorragie externe, avec un **corps étranger** visible ou un **morceau d'os** visible (fracture ouverte) : que fais-je ?
     verso: |
-      • Je **ne touche ni au morceau d'os ni au corps étranger** ;
+      • Je **ne touche ni au morceau d'os, ni au corps étranger** ;
       • si le saignement reste **important et massif** : je pose un **garrot**.
-      <i>Pourquoi : leur présence peut limiter le saignement, et leur mobilisation pourrait aggraver la lésion.</i>
+      <i>Pourquoi ne pas y toucher : leur présence peut limiter le saignement, et leur mobilisation pourrait aggraver la lésion.</i>
 
-  - id: 05PR01-011
+  - id: 05PR01-009
+    type: basique
+    niveau: approfondi
+    maj: true
+    themes: [hygiene]
+    recto: |
+      Hémorragie externe, je n'ai pas de gants : comment me protéger sans retarder l'action de secours ?
+    verso: |
+      • En glissant ma main dans un **sac plastique** ;
+      • et je ne porte **aucun élément souillé** par le sang à la **bouche**, au **nez** ou aux **yeux**.
+
+  - id: 05PR01-010
     type: basique
     niveau: essentiel
     refs: [05FT02, 05FT03]
     tags: [forme::situation]
     recto: |
-      Hémorragie externe — mise en situation : une victime consciente saigne abondamment d'une plaie de l'avant-bras, sans corps étranger. J'ai mis mes gants et constaté l'hémorragie. Que fais-je ?
+      Hémorragie externe — mise en situation : une victime consciente saigne d'une plaie de l'avant-bras, sans corps étranger. J'ai mis mes gants et constaté l'hémorragie. Que fais-je ?
     verso: |
-      • Lui demander de **comprimer immédiatement** l'endroit qui saigne, ou à défaut comprimer à sa place ;
-      • **maintenir** la compression ;
-      • l'**allonger** confortablement ;
-      • relayer par un **pansement compressif** pour me libérer.
+      • Lui demander de **comprimer immédiatement** l'endroit qui saigne (ou à défaut comprimer à sa place) ;
+      • **maintenir** la compression et l'**allonger** confortablement ;
+      • relayer par un **pansement compressif** pour me libérer ;
+      • **rassurer, réchauffer, protéger** du froid ;
+      • **surveiller** l'efficacité des gestes et l'apparition de signes de détresse circulatoire.
 
-  - id: 05PR01-012
+  - id: 05PR01-011
     type: basique
     niveau: essentiel
     refs: [05FT04, "05FT04 p. 124"]
@@ -139,12 +142,12 @@ cartes:
     verso: |
       La zone est « garrotable » : je pose un **garrot**, à quelques centimètres de la plaie (**idéalement 5 à 7 cm**), **entre la plaie et la racine du membre**, **jamais sur une articulation**.
 
-  - id: 05PR01-013
+  - id: 05PR01-012
     type: basique
     niveau: essentiel
     refs: ["05FT04 p. 124", 05FT05]
     tags: [forme::situation]
     recto: |
-      Hémorragie externe — mise en situation : une plaie au pli de l'aine saigne abondamment et la compression est inefficace. Que fais-je ?
+      Hémorragie externe — mise en situation : une plaie au pli de l'aine saigne et la compression manuelle est inefficace. Que fais-je ?
     verso: |
       Le pli de l'aine est une zone « **non garrotable** » : j'utilise une **gaze imbibée d'une substance hémostatique**.

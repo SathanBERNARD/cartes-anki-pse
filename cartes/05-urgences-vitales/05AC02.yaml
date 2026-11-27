@@ -5,6 +5,8 @@ date: 07-2026
 pse: 1
 themes: [hemorragie]
 commentaire: >
+  Réécrit de zéro le 27/11/2026 selon la ligne éditoriale.
+  Passages surlignés : Définition et Causes (maj).
   Rattachement au déroulé : 003 (regards du bilan) et LOGI00-001.
 cartes:
   - id: 05AC02-001
@@ -12,38 +14,31 @@ cartes:
     niveau: essentiel
     maj: true
     recto: |
-      Hémorragie externe : qu'est-ce que c'est ?
+      Un saignement **ne s'arrête pas spontanément** et **imbibe un mouchoir en quelques secondes** : de quoi s'agit-il ?
     verso: |
-      Une perte de sang qui provient d'une **plaie** ou d'un **orifice naturel** et qui **ne s'arrête pas spontanément**.
-      Un saignement dû à une écorchure, une éraflure ou une abrasion cutanée, qui s'arrête spontanément, n'est **pas** une hémorragie.
+      D'une **hémorragie**.
 
   - id: 05AC02-002
     type: basique
     niveau: essentiel
     maj: true
     recto: |
-      Hémorragie : quel critère concret me permet de la reconnaître ?
+      Hémorragie : comment la reconnaître, et la distinguer d'un simple saignement ?
     verso: |
-      Elle **imbibe de sang un mouchoir** de tissu ou de papier **en quelques secondes**.
-
-  - id: 05AC02-009
-    type: basique
-    niveau: essentiel
-    maj: true
-    recto: |
-      Un saignement **imbibe un mouchoir** de tissu ou de papier **en quelques secondes** : de quoi s'agit-il ?
-    verso: |
-      D'une **hémorragie**.
+      • Une perte de sang qui provient d'une plaie ou d'un orifice naturel et qui **ne s'arrête pas spontanément** ;
+      • elle **imbibe de sang un mouchoir** de tissu ou de papier **en quelques secondes**.
+      Un saignement dû à une écorchure, une éraflure ou une abrasion cutanée, qui **s'arrête spontanément**, n'est **pas une hémorragie**.
 
   - id: 05AC02-003
     type: basique
     niveau: essentiel
     themes: [bilan]
     recto: |
-      Hémorragie externe : à quels regards du bilan est-elle constatée ou découverte ?
+      Hémorragie externe : à quels regards du bilan la constate-t-on ou la découvre-t-on ?
     verso: |
-      • **2e regard** : le plus souvent, elle est évidente et constatée au début du bilan.
+      • **2e regard** : le plus souvent, elle est évidente et constatée au début du bilan ;
       • **4e regard** : parfois, elle est découverte lors de la recherche de lésions traumatiques.
+      <i>Pourquoi parfois au 4e regard : elle peut être temporairement masquée par la position de la victime ou un vêtement particulier (manteau, blouson).</i>
 
   - id: 05AC02-004
     type: basique
@@ -58,35 +53,6 @@ cartes:
 
   - id: 05AC02-005
     type: basique
-    niveau: approfondi
-    maj: true
-    recto: |
-      Hémorragie externe : dans quelles circonstances survient-elle ?
-    verso: |
-      Généralement après un **traumatisme** : coup, chute, plaie par un objet tranchant (couteau), projectile (balle).
-      Ou en raison d'une **maladie**, comme la **rupture de varice** chez la personne âgée.
-
-  - id: 05AC02-006
-    type: basique
-    niveau: approfondi
-    themes: [detresse]
-    recto: |
-      Hémorragie externe non arrêtée : comment évolue l'état de la victime ?
-    verso: |
-      La quantité de sang de l'organisme diminue.
-      • **1er temps** : la **fréquence cardiaque augmente** pour compenser et maintenir débit et pression.
-      • **2e temps**, si le saignement n'est pas arrêté : la **pression sanguine s'effondre**, le débit diminue, une **détresse circulatoire** apparaît. Elle peut provoquer un « désamorçage de la pompe » et un **arrêt du cœur**.
-
-  - id: 05AC02-007
-    type: basique
-    niveau: essentiel
-    recto: |
-      Hémorragie externe : pourquoi est-ce une urgence vitale ?
-    verso: |
-      Elle menace **immédiatement ou à très court terme la vie** de la victime.
-
-  - id: 05AC02-008
-    type: basique
     niveau: essentiel
     recto: |
       Hémorragie externe : quels sont les 3 principes de mon action de secours ?
@@ -95,12 +61,31 @@ cartes:
       • **rechercher une détresse circulatoire** ;
       • **limiter les conséquences**.
 
-  - id: 05AC02-010
+  - id: 05AC02-006
     type: basique
     niveau: essentiel
-    refs: [05AC03]
     recto: |
-      Hémorragie **externe** ou **extériorisée** : quel est le principe de mon action dans chaque cas ?
+      Hémorragie externe : quel est le danger pour la victime ?
     verso: |
-      • **Externe** : **arrêter immédiatement** l'hémorragie.
-      • **Extériorisée** : **limiter les conséquences** du saignement.
+      Elle menace **immédiatement ou à très court terme la vie** de la victime.
+
+  - id: 05AC02-007
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Hémorragie externe : dans quelles circonstances survient-elle ?
+    verso: |
+      Généralement après un **traumatisme** : coup, chute, plaie par un objet tranchant (couteau), projectile (balle).
+      Ou en raison d'une **maladie**, comme la **rupture de varice** chez la personne âgée.
+
+  - id: 05AC02-008
+    type: basique
+    niveau: approfondi
+    themes: [detresse]
+    recto: |
+      Hémorragie externe non arrêtée : comment évolue l'état de la victime ?
+    verso: |
+      La quantité de sang de l'organisme diminue.
+      • **Dans un premier temps** : la **fréquence cardiaque augmente** pour compenser la perte et maintenir un débit et une pression suffisants.
+      • **Dans un deuxième temps**, si le saignement n'est pas arrêté : la **pression sanguine s'effondre**, le **débit diminue** et une **détresse circulatoire** apparaît. Elle peut provoquer un « désamorçage de la pompe » et un **arrêt du cœur**.

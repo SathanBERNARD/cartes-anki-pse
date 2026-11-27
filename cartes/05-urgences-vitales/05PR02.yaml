@@ -5,14 +5,16 @@ date: 07-2026
 pse: 1
 themes: [hemorragie]
 commentaire: >
+  Réécrit de zéro le 27/11/2026 selon la ligne éditoriale.
   Tableau 13 contrôlé sur le rendu image de la page 119.
-  Rattachement au déroulé : LOGI03-007.
+  Passages surlignés : ligne « Par le nez : consécutif à un choc minime » (maj).
+  Rattachement au déroulé : LOGI03-009.
 cartes:
   - id: 05PR02-001
     type: basique
     niveau: essentiel
     recto: |
-      Hémorragie extériorisée : quelle est la conduite à tenir générale ?
+      Hémorragie extériorisée : que fais-je, quelle que soit la localisation ?
     verso: |
       • **Adapter** la procédure à la **localisation** de l'hémorragie ;
       • **poursuivre le bilan** et **surveiller attentivement la circulation**.
@@ -23,7 +25,7 @@ cartes:
     recto: |
       Hémorragie extériorisée **par la bouche** : que fais-je ?
     verso: |
-      L'**allonger sur le côté** :
+      **Allonger la victime sur le côté** :
       • de préférence en position **strictement horizontale** ;
       • en position **demi-assise** si elle ne supporte pas d'être allongée ou présente des signes de détresse respiratoire.
 
@@ -67,7 +69,7 @@ cartes:
     verso: |
       J'applique la conduite à tenir devant un **traumatisme de la face**.
 
-  - id: 05PR02-012
+  - id: 05PR02-007
     type: basique
     niveau: essentiel
     maj: true
@@ -75,30 +77,31 @@ cartes:
     recto: |
       Saignement de nez : qu'est-ce qui change entre un **choc minime** et un **choc violent** ?
     verso: |
-      • **Choc minime** (traumatisme local) : **asseoir tête penchée en avant**, **se moucher**, **comprimer les narines 10 minutes** ; avis médical dans certains cas.
-      • **Choc violent** (traumatisme de la tête et de la face) : conduite à tenir devant un **traumatisme de la face**.
+      • **Choc minime** (traumatisme local) : **asseoir, tête penchée en avant**, faire **se moucher**, faire **comprimer les narines 10 minutes** ; avis médical dans certains cas ;
+      • **choc violent** (traumatisme de la tête et de la face) : conduite à tenir devant un **traumatisme de la face**.
 
-  - id: 05PR02-007
+  - id: 05PR02-008
     type: basique
     niveau: essentiel
+    themes: [bilan]
     recto: |
       Hémorragie **vaginale** : que fais-je ?
     verso: |
-      • **Allonger** la victime ; si elle présente une **grossesse visible** : **préférentiellement sur le côté gauche** ;
-      • compléter le bilan : **couleur de l'écoulement** (rouge, marron, liquide clair ou trouble), éventuelle **grossesse** et **antécédents de grossesse pathologique** (diabète, hypertension artérielle, etc.) ;
-      • lui proposer des **serviettes ou des pansements absorbants entre les cuisses**.
-      <i>Pourquoi le côté gauche : pour éviter l'apparition d'une détresse par compression de certains vaisseaux sanguins de l'abdomen.</i>
+      • **Allonger** la victime ; si elle présente une **grossesse visible**, **préférentiellement sur le côté gauche** ;
+      • compléter le bilan : **couleur de l'écoulement** (rouge, marron, liquide clair ou trouble), éventuelle **grossesse**, **antécédents de grossesse pathologique** (diabète, hypertension artérielle, etc.) ;
+      • lui proposer de mettre des **serviettes ou des pansements absorbants entre les cuisses**.
+      <i>Pourquoi le côté gauche : le retournement sur le côté gauche de la femme enceinte permet d'éviter l'apparition d'une détresse par compression de certains vaisseaux sanguins de l'abdomen.</i>
 
-  - id: 05PR02-010
+  - id: 05PR02-009
     type: basique
     niveau: essentiel
     recto: |
       Hémorragie extériorisée par une **autre voie** (urinaire, anale) : que fais-je ?
     verso: |
       • **Allonger** la victime ;
-      • en cas de saignement **anal** : lui proposer de mettre des **serviettes ou des pansements absorbants entre les fesses**.
+      • saignement **anal** : lui proposer de mettre des **serviettes ou des pansements absorbants entre les fesses**.
 
-  - id: 05PR02-011
+  - id: 05PR02-010
     type: basique
     niveau: essentiel
     maj: true

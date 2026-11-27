@@ -22,8 +22,12 @@ h2 { font-size: 14pt; margin-top: 1.6em; padding-bottom: .2em; border-bottom: 2p
 .carte { border: 1px solid #bbb; margin: .9em 0; padding: .5em .8em; page-break-inside: avoid; }
 .entete { font-size: 9pt; color: #555; }
 .entete b { color: #1b1b1b; }
-.q { font-weight: bold; margin: .4em 0 .2em 0; }
-.r { margin: .2em 0 .4em 1em; }
+.face { margin: .35em 0; padding: .35em .6em; border-left: 5px solid; }
+.recto { background-color: #e8f1fb; border-color: #2f6db5; }
+.verso { background-color: #eaf6ec; border-color: #2e8b57; }
+.etiquette { font-size: 8pt; font-weight: bold; letter-spacing: .05em; color: #555; margin-bottom: .15em; }
+.recto .etiquette { color: #2f6db5; }
+.verso .etiquette { color: #2e8b57; }
 .refs { font-size: 9pt; color: #333; background: #fbf3e4; padding: .2em .4em; }
 .relecture { font-size: 9pt; color: #333; margin-top: .4em; border-top: 1px dashed #bbb; padding-top: .3em; }
 .ligne { border-bottom: 1px dotted #999; height: 1.3em; }
@@ -32,8 +36,10 @@ img.logi { width: 100%; border: 1px solid #ccc; }
 """
 
 CONSIGNES = """<div class="consignes">
-<b>Pour la relecture.</b> Chaque carte comporte une question (en gras) et la réponse attendue
-(les mots en <b>gras</b> sont ceux que l'apprenant doit ressortir pour valider la carte).
+<b>Pour la relecture.</b> Chaque carte a deux faces : le <b>RECTO</b> (cadre bleu) est la question
+que voit l'apprenant ; le <b>VERSO</b> (cadre vert) est la réponse attendue, affichée ensuite.
+Au verso, les mots en <b>gras</b> sont ceux que l'apprenant doit ressortir pour valider la carte ;
+la ligne en <i>italique</i> (« Pourquoi… ») aide à comprendre mais n'est pas exigée.
 Vérifier pour chaque carte : fidélité au référentiel (aucun ajout, valeurs exactes), utilité pour le
 secouriste, clarté de la question. Les <b>références</b> indiquent où vérifier dans les
 Références techniques nationales PSE (RTN) ou les logigrammes.<br>
@@ -57,9 +63,15 @@ def carte_html(c):
     else:
         q, r = trous(c.champs["Texte"]), c.champs["Extra"]
     refs = "<br>".join(html.escape(x) for x in c.references)
+    marques = ""
+    if "prio::vitale" in c.tags:
+        marques += " · <b>prio vitale</b>"
+    if "forme::situation" in c.tags:
+        marques += " · mise en situation"
     return (f'<div class="carte"><div class="entete"><b>{c.id}</b> · niveau {niveau} · PSE {pse}{maj}'
-            f' · thèmes : {themes}</div>'
-            f'<div class="q">{q}</div><div class="r">{r}</div>'
+            f'{marques} · thèmes : {themes}</div>'
+            f'<div class="face recto"><div class="etiquette">RECTO — question</div>{q}</div>'
+            f'<div class="face verso"><div class="etiquette">VERSO — réponse attendue</div>{r}</div>'
             f'<div class="refs">Références : {refs}</div>'
             f'<div class="relecture">☐ Conforme &nbsp;&nbsp; ☐ À corriger &nbsp;&nbsp; Remarque :'
             f'<div class="ligne"></div></div></div>')

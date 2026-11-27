@@ -5,28 +5,22 @@ date: 07-2026
 pse: 1
 themes: [hemorragie]
 commentaire: >
-  Rattachement au déroulé : LOGI03-005.
+  Réécrit de zéro le 27/11/2026 selon la ligne éditoriale.
+  Passages surlignés : retrait de l'emballage sous vide, « jamais au contact des
+  organes et des viscères », note 1 (maj).
+  Rattachement au déroulé : LOGI03-007.
 cartes:
   - id: 05FT05-001
     type: basique
     niveau: essentiel
     recto: |
-      Gaze imbibée de substance hémostatique : pour quelles hémorragies ?
+      Gaze imbibée de substance hémostatique : quand l'utiliser ?
     verso: |
-      Hémorragies externes à la **racine d'un membre** (**creux axillaire**, **pli de l'aine**), aux **fesses**, au **cou** et à la **tête**,
-      qui ne permettent **pas de garrot**, lorsque la **compression manuelle continue est inefficace ou impossible**.
+      Hémorragie externe à la **racine d'un membre** (creux axillaire, pli de l'aine), aux **fesses**, au **cou** ou à la **tête** :
+      • qui ne permet **pas la mise en place d'un garrot** ;
+      • lorsque la **compression manuelle continue est inefficace ou impossible**.
 
   - id: 05FT05-002
-    type: basique
-    niveau: approfondi
-    themes: [materiel]
-    recto: |
-      Gaze hémostatique : qu'est-ce que c'est, et comment arrête-t-elle le saignement ?
-    verso: |
-      Une **bande de tissu** imbibée d'une substance qui déclenche, **au contact du sang**, une **coagulation localisée**. Elle est pliée en rouleau ou en accordéon, dans un sachet stérile.
-      Par sa présence et en déclenchant l'**hémostase**, elle **obstrue la plaie** et arrête le saignement.
-
-  - id: 05FT05-003
     type: basique
     niveau: essentiel
     maj: true
@@ -35,48 +29,52 @@ cartes:
     verso: |
       • **Retirer** la gaze de son **emballage sous vide** après ouverture ;
       • la faire **pénétrer à l'intérieur de la plaie**, **au contact direct de la source du saignement** ;
-      • **exercer une pression au minimum 3 min** et jusqu'à l'arrêt du saignement ;
-      • une fois le saignement arrêté : poser un **pansement compressif** pour maintenir la gaze et la pression.
+      • **exercer une pression** pendant **au minimum 3 min** et jusqu'à l'arrêt du saignement ;
+      • une fois le saignement arrêté : poser un **pansement compressif** pour maintenir la gaze en place et maintenir la pression.
+      <i>Pourquoi : par sa présence et en déclenchant un processus d'hémostase, elle obstrue la plaie et arrête le saignement.</i>
 
-  - id: 05FT05-004
-    type: basique
-    niveau: approfondi
-    recto: |
-      Gaze hémostatique posée : que dois-je noter ?
-    verso: |
-      Le **nombre** de gazes utilisées, l'**heure** de la pose et leurs **localisations**.
-
-  - id: 05FT05-005
-    tags: [prio::vitale]
+  - id: 05FT05-003
     type: basique
     niveau: essentiel
+    tags: [prio::vitale]
     recto: |
       Gaze hémostatique en place : puis-je la retirer de la plaie ?
     verso: |
       **JAMAIS.**
 
-  - id: 05FT05-006
-    tags: [prio::vitale]
+  - id: 05FT05-004
     type: basique
     niveau: essentiel
     maj: true
     themes: [trauma]
+    tags: [prio::vitale]
     recto: |
       Gaze hémostatique : dans quels cas ne pas la poser ?
     verso: |
       • **Jamais au contact des organes et des viscères** ;
-      • **contre-indiquée en présence de corps étrangers**.
-      <i>Pourquoi : en présence de corps étrangers, sa mise en place peut aggraver la lésion et le saignement.</i>
+      • **en présence de corps étrangers** : contre-indiquée.
+      <i>Pourquoi, en présence de corps étrangers : sa mise en place peut aggraver la lésion et le saignement.</i>
 
-  - id: 05FT05-007
+  - id: 05FT05-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Gaze hémostatique posée : que dois-je noter ?
+    verso: |
+      • Le **nombre** de gazes utilisées ;
+      • l'**heure** de la pose ;
+      • leurs **localisations**.
+
+  - id: 05FT05-006
     type: basique
     niveau: approfondi
     recto: |
-      Gaze hémostatique : le saignement persiste. Que fais-je ?
+      Gaze hémostatique, le saignement persiste : que fais-je ?
     verso: |
       Je **rajoute par-dessus une autre gaze** et je **comprime à nouveau** pendant **3 minutes au minimum**.
+      <i>Le saignement peut persister si le paquet de gaze n'est pas suffisant pour arrêter le saignement et boucher la plaie.</i>
 
-  - id: 05FT05-008
+  - id: 05FT05-007
     type: basique
     niveau: approfondi
     themes: [nombreuses-victimes]
@@ -85,10 +83,19 @@ cartes:
     verso: |
       Je demande, si possible, à **un témoin** de réaliser la compression.
 
+  - id: 05FT05-008
+    type: basique
+    niveau: approfondi
+    themes: [materiel]
+    recto: |
+      Gaze imbibée de substance hémostatique : qu'est-ce que c'est ?
+    verso: |
+      Une **bande de tissu** imbibée d'une substance chimique qui déclenche, **au contact du sang**, une **réaction de coagulation localisée**. Elle est pliée en rouleau ou en accordéon, dans un sachet stérile.
+
   - id: 05FT05-009
     type: basique
     niveau: approfondi
     recto: |
       Gaze hémostatique : comment savoir qu'elle est efficace ?
     verso: |
-      Le saignement **s'arrête et ne reprend pas**.
+      Le saignement **s'arrête** et **ne reprend pas**.
