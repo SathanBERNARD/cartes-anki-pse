@@ -1,0 +1,46 @@
+code: 05AC06
+titre: Perte de connaissance
+page: 158
+date: 12-2023
+pse: 1
+themes: [voies-aeriennes]
+commentaire: "Passages surlignés : « et de l'épiglotte », notes 1 et 2 (maj). Rattachement : LOGI00-005, LOGI06."
+cartes:
+  - id: 05AC06-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      La victime **ne répond et ne réagit à aucune sollicitation** verbale ou physique, **mais respire** : de quoi s'agit-il ?
+    verso: |
+      D'une **perte de connaissance**.
+
+  - id: 05AC06-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Perte de connaissance, victime laissée sur le dos : pourquoi est-elle exposée à des difficultés respiratoires ?
+    verso: |
+      Par **encombrement** ou **obstruction** des voies aériennes :
+      • **liquides** dans la gorge (salive, sang, liquide gastrique), par diminution des réflexes de déglutition ;
+      • **chute de la langue et de l'épiglotte en arrière**, par forte diminution du tonus musculaire.
+
+  - id: 05AC06-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Perte de connaissance : quels sont les principes de mon action, et vers quoi peut-elle évoluer ?
+    verso: |
+      • **Préserver la respiration** en maintenant la **liberté des voies aériennes** ;
+      • **limiter l'aggravation** d'une éventuelle **lésion du rachis**.
+      Elle peut évoluer vers l'**arrêt respiratoire** puis l'**arrêt cardiaque**.
+
+  - id: 05AC06-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Perte de connaissance : comment la définir, et quelles en sont les origines ?
+    verso: |
+      La perte, permanente ou temporaire, de l'**aptitude à communiquer et à réagir** avec les autres et l'environnement. Origine **traumatique**, **médicale** ou **toxique**.

@@ -1,0 +1,77 @@
+code: 05AC09
+titre: Détresse neurologique
+page: 171
+date: 12-2022
+pse: 1
+themes: [detresse]
+commentaire: "Aucun passage surligné. Rattachement : LOGI00-006, LOGI07."
+cartes:
+  - id: 05AC09-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      La victime est **somnolente**, **répond avec retard**, est **désorientée**, ou se plaint de **ne plus pouvoir bouger un membre** ou de **ne plus voir** : à quoi dois-je penser ?
+    verso: |
+      À une **détresse neurologique**.
+
+  - id: 05AC09-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Détresse neurologique : quels signes puis-je constater, en plus des plaintes ?
+    verso: |
+      • **Convulsions généralisées** ;
+      • **asymétrie évidente du visage** ;
+      • **pupilles de diamètres différents** et qui **ne réagissent pas à la lumière**.
+
+  - id: 05AC09-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime qui a perdu connaissance et **n'est plus réactive à la voix** : que conclure ?
+    verso: |
+      Elle est en **détresse neurologique**.
+
+  - id: 05AC09-004
+    type: basique
+    niveau: essentiel
+    themes: [malaise]
+    recto: |
+      Détresse neurologique : quelle mesure peut révéler une cause à corriger rapidement ?
+    verso: |
+      La **glycémie** : l'**hypoglycémie** est une cause de détresse neurologique, à **corriger rapidement**.
+
+  - id: 05AC09-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Détresse neurologique **en cours de constitution** : quels signes doivent la faire évoquer ?
+    verso: |
+      • **Aggravation progressive** du niveau de conscience ;
+      • **perte de connaissance passagère** (dite par l'entourage, ou suspectée devant une **amnésie**) ;
+      • **trouble isolé de la parole**.
+      Signes d'AVC qui apparaissent et disparaissent : un **score de l'AVC** peut dévoiler la détresse.
+
+  - id: 05AC09-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Détresse neurologique : quels sont les principes de mon action ?
+    verso: |
+      • **Position d'attente** adaptée, pour **préserver la circulation cérébrale** ;
+      • **aide médicale** rapide ;
+      • **surveiller** et adapter les gestes.
+
+  - id: 05AC09-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Détresse neurologique : quelles causes ?
+    verso: |
+      • **Traumatisme** (choc sur la tête) ;
+      • **maladie** atteignant le cerveau (**AVC**), la moelle épinière ou les nerfs ;
+      • certaines **intoxications** ;
+      • **hypoglycémie**.

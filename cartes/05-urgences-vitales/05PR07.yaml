@@ -1,0 +1,41 @@
+code: 05PR07
+titre: Perte de connaissance en sauveteur isolé
+page: 160
+date: 07-2026
+pse: 1
+themes: [voies-aeriennes]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 »."
+cartes:
+  - id: 05PR07-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Perte de connaissance, je suis **seul et sans matériel**, **événement non traumatique** : que fais-je ?
+    verso: |
+      • **PLS** ;
+      • **faire alerter ou alerter** les secours, respecter leurs consignes ;
+      • **surveiller en permanence la respiration** jusqu'à leur arrivée : **regarder**, **écouter**, **sentir avec la main** les mouvements du ventre et de la poitrine.
+
+  - id: 05PR07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    themes: [trauma]
+    recto: |
+      Perte de connaissance, seul et sans matériel, **traumatisme ou origine inconnue** : que fais-je ?
+    verso: |
+      • **La laisser sur le dos** ;
+      • **faire alerter ou alerter**, respecter les consignes (ils peuvent demander une PLS) ;
+      • **surveiller en permanence la respiration** ;
+      • si elle **vomit**, la **mettre sur le côté** en maintenant si possible l'axe tête-cou-tronc.
+      <i>Maintenir la libération des voies aériennes permet de stabiliser le rachis cervical.</i>
+
+  - id: 05PR07-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Perte de connaissance, la respiration **s'arrête ou devient anormale** : que fais-je ?
+    verso: |
+      Conduite à tenir face à un **arrêt cardiaque**, et **prévenir les secours** de l'évolution.

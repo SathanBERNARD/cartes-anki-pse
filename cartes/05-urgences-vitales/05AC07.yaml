@@ -1,0 +1,101 @@
+code: 05AC07
+titre: Détresse respiratoire
+page: 165
+date: 07-2026
+pse: 1
+themes: [detresse, voies-aeriennes]
+commentaire: >
+  Passages surlignés : « l'obstruction des voies aériennes », balancement
+  thoraco-abdominal et sa note (maj). Rattachement : LOGI00-006, LOGI07.
+cartes:
+  - id: 05AC07-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      La victime **cherche à rester assise**, dit « **j'étouffe** », **fait des efforts pour respirer**, respire **vite**, a du **tirage** et les **lèvres bleues** : à quoi dois-je penser ?
+    verso: |
+      À une **détresse respiratoire**.
+
+  - id: 05AC07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Détresse respiratoire : quels signes puis-je constater en appréciant la respiration ?
+    verso: |
+      • **Conscience altérée** : confuse, somnolente, anxieuse, agitée ;
+      • **refuse de s'allonger**, plainte de **difficulté à respirer** ;
+      • **sifflement**, **gargouillements**, **râles** ;
+      • **respiration rapide**, **tirage**, **balancement thoraco-abdominal** ;
+      • **sueurs**, **cyanose** (doigts, oreilles, lèvres) ;
+      • chez l'enfant : **battement des ailes du nez**, **creusement** au-dessus du sternum.
+
+  - id: 05AC07-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Détresse respiratoire : quelles valeurs mesurées la confirment ?
+    verso: |
+      • **Fréquence respiratoire** souvent **> 30/min** ;
+      • **SpO2 < 94 %** (**< 89 %** chez l'insuffisant respiratoire chronique).
+
+  - id: 05AC07-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Surveillance : la **fréquence respiratoire s'accélère** et la **SpO2 baisse**, mais restent dans les normes. Que conclure ?
+    verso: |
+      Évoquer l'**installation d'une détresse respiratoire**, même si les mesures restent normales.
+
+  - id: 05AC07-005
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime qui a **perdu connaissance et respire** : quel risque respiratoire ?
+    verso: |
+      Elle est **à haut risque de détresse respiratoire** : ses voies aériennes sont menacées.
+
+  - id: 05AC07-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Détresse respiratoire : quels sont les principes de mon action ?
+    verso: |
+      • **Arrêter immédiatement toute cause évidente** (obstruction complète) ;
+      • **améliorer l'oxygénation** : **position d'attente** adaptée et **oxygène** ;
+      • **avis médical** rapide ;
+      • **surveiller** et adapter les gestes.
+
+  - id: 05AC07-007
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Qu'est-ce qu'un balancement thoraco-abdominal ?
+    verso: |
+      Un **mouvement opposé du thorax et de l'abdomen** : quand l'un se soulève à l'inspiration, l'autre s'abaisse.
+
+  - id: 05AC07-008
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Détresse respiratoire : quelles causes ?
+    verso: |
+      • **Obstruction des voies aériennes** (corps étranger, allergie, traumatisme, infection) ;
+      • **maladies pulmonaires**, dont l'**asthme** ;
+      • **traumatisme du thorax** ;
+      • **inhalation** de produits caustiques ou de fumées.
+
+  - id: 05AC07-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Détresse respiratoire : que traduisent un sifflement, des gargouillements et des râles ?
+    verso: |
+      • **Sifflement** : gêne au passage de l'air dans des voies aériennes **rétrécies** ;
+      • **gargouillements** : **encombrement** par des sécrétions ou des vomissures ;
+      • **râles** : présence de **liquide dans les poumons**.

@@ -1,0 +1,59 @@
+code: 05PR06
+titre: Perte de connaissance en équipe
+page: 159
+date: 07-2026
+pse: 1
+themes: [voies-aeriennes]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 ». Rattachement : LOGI06."
+cartes:
+  - id: 05PR06-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Perte de connaissance en équipe, victime qui respire, **événement non traumatique** : que fais-je ?
+    verso: |
+      La placer en **position latérale de sécurité (PLS) à un secouriste**.
+      <i>Femme enceinte ou victime obèse : côté gauche, pour éviter une détresse par compression de vaisseaux de l'abdomen.</i>
+
+  - id: 05PR06-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    themes: [trauma]
+    recto: |
+      Perte de connaissance en équipe, victime qui respire, **traumatisme ou origine inconnue** : que fais-je ?
+    verso: |
+      • **La laisser sur le dos**, dans l'attente d'un avis médical ;
+      • **stabiliser la tête à deux mains** ;
+      • **liberté des voies aériennes** permanente ;
+      • **demander un avis médical** : **PLS à deux secouristes seulement sur indication médicale**, sinon sur le dos.
+
+  - id: 05PR06-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Perte de connaissance en équipe, dans tous les cas : que fais-je d'autre ?
+    verso: |
+      • Si nécessaire : **oxygène en inhalation** et **aspiration** des sécrétions ;
+      • **protéger** du froid, de la chaleur, des intempéries ;
+      • **surveiller attentivement** la **conscience** et la **respiration**.
+
+  - id: 05PR06-004
+    type: basique
+    niveau: approfondi
+    themes: [trauma]
+    recto: |
+      PLS à deux secouristes sur indication médicale : comment choisir le côté du retournement ?
+    verso: |
+      Par une **palpation sommaire** à la recherche de **lésions traumatiques**.
+
+  - id: 05PR06-005
+    type: basique
+    niveau: essentiel
+    themes: [trauma]
+    recto: |
+      Perte de connaissance, victime qui respire : qu'est-ce qui change entre un événement **non traumatique** et un **traumatisme** ?
+    verso: |
+      • **Non traumatique** : **PLS** d'emblée ;
+      • **traumatisme ou origine inconnue** : **sur le dos**, tête stabilisée, **PLS seulement sur indication médicale**.

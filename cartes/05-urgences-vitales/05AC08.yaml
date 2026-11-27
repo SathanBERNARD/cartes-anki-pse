@@ -1,0 +1,61 @@
+code: 05AC08
+titre: Détresse circulatoire
+page: 168
+date: 07-2026
+pse: 1
+themes: [detresse]
+commentaire: "Passage surligné : « au 1er regard ou au 4e regard » (maj). Rattachement : LOGI00-006, LOGI07."
+cartes:
+  - id: 05AC08-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime **pâle** (lèvres, paupière inférieure), avec des **marbrures** aux genoux, **sueurs froides**, **pouls radial imperceptible**, agitée ou angoissée : à quoi dois-je penser ?
+    verso: |
+      À une **détresse circulatoire**.
+
+  - id: 05AC08-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Détresse circulatoire : quelles valeurs mesurées la confirment ?
+    verso: |
+      • **TRC > 2 secondes** ;
+      • **FC > 120/min** au repos, ou **< 40/min** ;
+      • **PA systolique < 90 mmHg**, ou diminuée de **plus de 30 %** chez l'hypertendu.
+
+  - id: 05AC08-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Détresse circulatoire **en cours de constitution** : quels signes doivent me la faire suspecter ?
+    verso: |
+      • Apparition progressive des signes de détresse ;
+      • **impossibilité de rester assis ou debout** (vertiges) ;
+      • **sensation de soif** ;
+      • en surveillance : **pouls qui s'accélère**, **TRC qui s'allonge**, **PA qui se pince puis chute**.
+
+  - id: 05AC08-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Détresse circulatoire : quels sont les principes de mon action ?
+    verso: |
+      • **Arrêter immédiatement toute cause évidente** (hémorragie externe) ;
+      • **position d'attente** adaptée et **oxygène** ;
+      • **aide médicale** rapide ;
+      • **surveiller** et adapter les gestes.
+
+  - id: 05AC08-005
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Détresse circulatoire : quelles sont ses causes ?
+    verso: |
+      • **Atteinte du cœur** (infarctus, insuffisance cardiaque) ;
+      • **diminution du volume de sang** : **hémorragie**, **déshydratation** (diarrhée, brûlure étendue) ;
+      • **dilatation des vaisseaux** : **réaction allergique grave**, **intoxication grave**.
+      Certaines causes sont évoquées grâce au **1er** ou au **4e regard**.

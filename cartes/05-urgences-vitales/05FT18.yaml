@@ -1,0 +1,62 @@
+code: 05FT18
+titre: Position latérale de sécurité à un secouriste
+page: 163
+date: 12-2023
+pse: 1
+themes: [voies-aeriennes]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 05FT18-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      PLS à un secouriste : chez qui ?
+    verso: |
+      Victime qui **ne répond pas, ne réagit pas, mais respire**, après un **événement non traumatique**, ou **à la demande du service de secours** alerté.
+      <i>Pourquoi : la PLS maintient libres les voies aériennes, permet l'écoulement des liquides et évite la chute de la langue.</i>
+
+  - id: 05FT18-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      PLS à un secouriste chez l'adulte ou l'enfant : comment préparer le retournement ?
+    verso: |
+      • **Retirer les lunettes**, **rapprocher les jambes** de l'axe du corps ;
+      • bras côté sauveteur **à angle droit**, coude plié, **paume vers le haut** ;
+      • amener le **dos de l'autre main contre son oreille**, côté sauveteur, et l'y **maintenir paume contre paume** ;
+      • saisir la **jambe opposée derrière le genou** et la **relever**, pied au sol.
+
+  - id: 05FT18-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      PLS à un secouriste : comment retourner puis stabiliser la victime ?
+    verso: |
+      • **Tirer sur la jambe** relevée pour la faire pivoter vers moi, **genou au sol**, **sans brusquerie, en un seul temps** ;
+      • **dégager doucement ma main** sous sa tête en maintenant son coude ;
+      • ajuster la jambe du dessus, **hanche et genou à angle droit** ;
+      • **ouvrir la bouche** sans mobiliser la tête.
+
+  - id: 05FT18-004
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    recto: |
+      PLS chez le **nourrisson** : comment faire ?
+    verso: |
+      Le placer **sur le côté**, le plus souvent **dans mes bras**, **dos contre moi**.
+
+  - id: 05FT18-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      PLS : quel inconvénient, et quels critères d'une PLS réussie ?
+    verso: |
+      Elle **rend difficile la surveillance de la respiration**. Elle doit :
+      • **limiter les mouvements** de la colonne ;
+      • être **stable** et la **plus latérale possible** ;
+      • permettre le **contrôle permanent de la respiration** ;
+      • permettre l'**écoulement des liquides** (bouche ouverte).

@@ -1,0 +1,49 @@
+code: 05PR09
+titre: Détresse circulatoire
+page: 170
+date: 07-2026
+pse: 1
+themes: [detresse, oxygene]
+commentaire: "Passages surlignés : oxygène adapté à la SpO2, pression artérielle (maj)."
+cartes:
+  - id: 05PR09-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Détresse circulatoire, victime **consciente** (urgence vitale traitée) : que fais-je ?
+    verso: |
+      • L'**allonger en position horizontale** ;
+      • **oxygène en inhalation**, adapté à la **SpO2** (sans SpO2 : jusqu'à l'avis médical) ;
+      • la **réchauffer**, et la **protéger** du froid, de la chaleur, des intempéries ;
+      • **surveiller** : **conscience**, **fréquence cardiaque**, **pression artérielle**.
+      <i>Pourquoi réchauffer : l'hypothermie aggrave l'état de la victime.</i>
+
+  - id: 05PR09-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Détresse circulatoire : quel moment présente un risque majeur ?
+    verso: |
+      **Toute mobilisation** (relevage, brancardage) : risque d'**aggravation brutale avec arrêt cardiaque**.
+
+  - id: 05PR09-003
+    type: basique
+    niveau: approfondi
+    themes: [hemorragie]
+    recto: |
+      Hémorragie : pourquoi placer la victime en position horizontale ?
+    verso: |
+      Elle **facilite la circulation sanguine**, notamment au niveau du **cerveau**, facilite les gestes de secours et **retarde les conséquences** de l'hémorragie sur les fonctions vitales.
+
+  - id: 05PR09-004
+    type: basique
+    niveau: essentiel
+    refs: [05PR08]
+    recto: |
+      Victime consciente en détresse : **respiratoire** ou **circulatoire**, quelle position ?
+    verso: |
+      • **Respiratoire** : **demi-assise ou assise**, position la plus confortable ;
+      • **circulatoire** : **allongée à l'horizontale**.

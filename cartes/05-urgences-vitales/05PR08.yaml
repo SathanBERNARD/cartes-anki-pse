@@ -1,0 +1,22 @@
+code: 05PR08
+titre: Détresse respiratoire
+page: 167
+date: 07-2026
+pse: 1
+themes: [detresse, oxygene]
+commentaire: "Passages surlignés : oxygène adapté à la SpO2, protection, surveillance (maj)."
+cartes:
+  - id: 05PR08-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Détresse respiratoire, victime **consciente** (urgence vitale traitée) : que fais-je ?
+    verso: |
+      • La laisser s'installer dans la **position la plus confortable** : lui proposer la position **demi-assise ou assise** ;
+      • **desserrer les vêtements** ;
+      • **oxygène en inhalation**, adapté à la **SpO2** (sans SpO2 : jusqu'à l'avis médical) ;
+      • **protéger** du froid, de la chaleur, des intempéries ;
+      • **surveiller attentivement la ventilation**.
+      <i>Pourquoi assise ou demi-assise : elle libère les mouvements du diaphragme et améliore la respiration.</i>

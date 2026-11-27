@@ -1,0 +1,43 @@
+code: 05FT17
+titre: Position latérale de sécurité à deux secouristes
+page: 161
+date: 12-2022
+pse: 1
+themes: [voies-aeriennes, trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 05FT17-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      PLS à deux secouristes : chez qui, et à quelle condition ?
+    verso: |
+      Victime qui a **perdu connaissance**, **respire normalement** et est **suspecte de traumatisme**, **après avis médical**.
+      <i>Pourquoi l'avis médical : la PLS peut aggraver une lésion du rachis ou du bassin.</i>
+
+  - id: 05FT17-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      PLS à deux secouristes : quel est le rôle de chacun ?
+    verso: |
+      • **Secouriste 1**, à la tête : **maintient la tête à deux mains** et la main de la victime contre son oreille, **commande** la manœuvre ;
+      • **secouriste 2** : prépare la victime, puis la **fait rouler d'un bloc** en tirant hanche et épaule, et la **stabilise** (hanche et genou à angle droit, **coussin sous la tête**, **bouche ouverte**).
+
+  - id: 05FT17-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      PLS à deux secouristes : victime avec une lésion du thorax ou d'un membre. Sur quel côté la coucher ?
+    verso: |
+      Autant que possible **sur le côté atteint**.
+
+  - id: 05FT17-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      PLS : pourquoi place-t-on un coussin sous la tête, et pourquoi ouvrir la bouche ?
+    verso: |
+      • Le **coussin** compense l'espace entre la tête et le sol et maintient la tête **dans l'axe du tronc** ;
+      • la **bouche ouverte** facilite l'**écoulement des liquides** vers l'extérieur.
