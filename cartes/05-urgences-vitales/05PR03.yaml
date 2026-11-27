@@ -1,0 +1,104 @@
+code: 05PR03
+titre: Obstruction des voies aériennes
+page: 129
+date: 07-2026
+pse: 1
+themes: [voies-aeriennes]
+commentaire: >
+  Fiche à date surlignée (nouvelle ou entièrement modifiée) : toutes les cartes
+  sont « maj::2026 ». Rattachement : LOGI04.
+cartes:
+  - id: 05PR03-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Suspicion d'obstruction des voies aériennes : que fais-je dans tous les cas ?
+    verso: |
+      **Demander à la victime si elle s'étouffe**, et lui **demander de tousser**.
+
+  - id: 05PR03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Obstruction des voies aériennes, la victime **peut parler, crier, tousser** : que fais-je ?
+    verso: |
+      • **Continuer à l'encourager à tousser** ;
+      • **surveiller l'efficacité de la toux** ou l'apparition de **signes de fatigue**.
+      <i>Pourquoi : la toux génère une pression élevée et soutenue dans les voies respiratoires et peut expulser le corps étranger.</i>
+
+  - id: 05PR03-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Obstruction des voies aériennes, la victime **ne peut plus parler, crier, tousser** : que fais-je ?
+    verso: |
+      • La **laisser dans sa position** (debout ou assise) ;
+      • **1 à 5 claques dans le dos** ;
+      • si inefficaces ou impossibles : **1 à 5 compressions** (abdominales, ou thoraciques selon la victime) ;
+      • **répéter le cycle** claques / compressions.
+
+  - id: 05PR03-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Obstruction totale : compressions **abdominales** ou **thoraciques** ?
+    verso: |
+      • **Abdominales** : **adulte** ou **enfant** ;
+      • **thoraciques** : **nourrisson** ; personne **obèse** ou **femme enceinte** dont on ne peut encercler l'abdomen ; personne **alitée ou allongée**, difficilement mobilisable.
+
+  - id: 05PR03-005
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Désobstruction (claques, compressions) : quand arrêter les manœuvres ?
+    verso: |
+      Dès :
+      • l'apparition d'une **toux efficace**, de **cris** ou de **pleurs** ;
+      • la **reprise de la respiration** ;
+      • le **rejet du corps étranger**.
+
+  - id: 05PR03-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Obstruction des voies aériennes, la victime respire (toux efficace) ou les manœuvres ont réussi : que fais-je ?
+    verso: |
+      • L'installer **sans délai** en **position d'attente**, confortablement ;
+      • **desserrer les vêtements** ;
+      • poursuivre le bilan et **surveiller sa respiration** ;
+      • **transmettre le bilan pour avis médical**.
+
+  - id: 05PR03-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Désobstruction réussie : pourquoi un avis médical est-il quand même nécessaire ?
+    verso: |
+      • De **petits fragments** peuvent passer dans les voies aériennes et les **poumons** et provoquer des **complications** secondaires ;
+      • les **compressions**, même bien faites, peuvent provoquer des **lésions internes**.
+
+  - id: 05PR03-008
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Obstruction des voies aériennes, la victime **perd connaissance** : que fais-je ?
+    verso: |
+      L'**accompagner au sol** et réaliser une **réanimation cardio-pulmonaire**.
+
+  - id: 05PR03-009
+    type: basique
+    niveau: essentiel
+    tags: [forme::situation]
+    refs: [05FT07, 05FT08]
+    recto: |
+      Obstruction — mise en situation : au restaurant, un adulte qui mangeait ne peut soudain plus parler ni tousser. Que fais-je ?
+    verso: |
+      • Le **laisser debout ou assis** ;
+      • **1 à 5 claques vigoureuses dans le dos**, entre les omoplates, penché en avant ;
+      • si inefficaces : **1 à 5 compressions abdominales** ;
+      • **répéter** jusqu'à toux, reprise de la respiration ou rejet du corps étranger ;
+      • s'il perd connaissance : **au sol** et **RCP**.

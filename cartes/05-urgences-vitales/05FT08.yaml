@@ -1,0 +1,39 @@
+code: 05FT08
+titre: Désobstruction par des compressions abdominales
+page: 132
+date: 12-2023
+pse: 1
+themes: [voies-aeriennes]
+commentaire: >
+  Passage surligné : « sans appuyer les avant-bras sur les côtes » (maj).
+cartes:
+  - id: 05FT08-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Compressions abdominales : quand les réaliser ?
+    verso: |
+      Obstruction **complète** chez un **adulte** ou un **enfant**, **après 5 claques dans le dos inefficaces**, si je peux me tenir **debout ou à genoux derrière** la victime.
+
+  - id: 05FT08-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Compressions abdominales : comment les réaliser ?
+    verso: |
+      • **Pencher la victime en avant**, me placer **derrière elle**, contre son dos ;
+      • passer mes bras **sous les siens** ;
+      • **poing fermé** (dos de la main vers le ciel) **juste au-dessus du nombril**, l'autre main par-dessus ;
+      • **tirer franchement vers l'arrière et vers le haut**, **sans appuyer les avant-bras sur les côtes** ;
+      • **1 à 5 compressions**, en relâchant entre chacune.
+
+  - id: 05FT08-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Compressions abdominales : quel est le principe, et quel risque ?
+    verso: |
+      Comprimer l'air des poumons pour expulser le corps étranger par **effet « piston »**.
+      Risque de **lésions des organes internes, des côtes et du sternum**, qui ne doit pas diminuer leur **vigueur**.

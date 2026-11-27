@@ -1,0 +1,78 @@
+code: 05FT06
+titre: Techniques de réchauffement d'une victime
+page: 126
+date: 12-2022
+pse: 1
+themes: [environnement, detresse]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 05FT06-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Techniques de réchauffement : chez quelles victimes les mettre en œuvre ?
+    verso: |
+      • Victime qui **se plaint d'avoir froid** (frissons) ;
+      • **exposée à une température basse** (neige, hiver, chambre froide) ;
+      • **détresse circulatoire** ;
+      • **hémorragie** ;
+      • **hypothermie**.
+
+  - id: 05FT06-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime qui a froid : quels sont les 4 moyens de la protéger du froid ou de la réchauffer ?
+    verso: |
+      • **L'envelopper** (drap, couverture), **mains, pieds et tête** compris ;
+      • **l'isoler du sol** et des surfaces froides ou humides ;
+      • **la protéger du vent et de l'humidité** : abri, **retirer les vêtements mouillés**, **sécher** ;
+      • **la réchauffer** : endroit chaud, couverture chauffante, bouillottes.
+
+  - id: 05FT06-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Bouillottes, chaufferettes chimiques, briques chaudes : où les placer, et quelle précaution ?
+    verso: |
+      Au niveau du **passage des gros vaisseaux** : **cou**, **aisselles**, **plis de l'aine**.
+      **Jamais au contact direct de la peau** : interposer une **épaisseur de tissu** et **contrôler régulièrement la peau**.
+      <i>Pourquoi : limiter le risque de brûlures.</i>
+
+  - id: 05FT06-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pertes de chaleur : quels sont les 4 mécanismes ?
+    verso: |
+      • **Rayonnement** : différence de température entre l'air et le corps ;
+      • **conduction** : contact avec un objet froid (eau, sol) ;
+      • **convection** : air ambiant, **vent** ;
+      • **évaporation** : transpiration, respiration.
+
+  - id: 05FT06-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Vêtements mouillés : de combien augmentent-ils la perte de chaleur ?
+    verso: |
+      Elle est **5 fois plus grande**.
+
+  - id: 05FT06-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Couverture chauffante : à quelle température ?
+    verso: |
+      **40 à 42 °C**.
+
+  - id: 05FT06-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Réchauffement : comment savoir qu'il est efficace ?
+    verso: |
+      • **Disparition des signes de refroidissement** ;
+      • **amélioration de l'état** de la victime ;
+      • **augmentation de sa température**.
+      Toute mobilisation pour la protéger du froid doit être **délicate**.

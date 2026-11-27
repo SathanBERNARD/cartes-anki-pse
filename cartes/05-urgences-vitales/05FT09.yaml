@@ -1,0 +1,52 @@
+code: 05FT09
+titre: Désobstruction par des compressions thoraciques
+page: 133
+date: 07-2026
+pse: 1
+themes: [voies-aeriennes]
+commentaire: >
+  Passages surlignés : « sans appuyer les avant-bras sur les côtes »,
+  « successives », « complètement », technique chez le nourrisson (maj).
+cartes:
+  - id: 05FT09-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Compressions thoraciques de désobstruction : chez qui ?
+    verso: |
+      Obstruction complète quand il est **impossible d'encercler l'abdomen** : **adulte obèse**, **femme enceinte**, personne **alitée ou allongée** difficilement mobilisable ; et chez le **nourrisson**.
+
+  - id: 05FT09-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Compressions thoraciques chez l'obèse ou la femme enceinte : comment les réaliser ?
+    verso: |
+      • Derrière la victime, **encercler la poitrine** sous ses bras ;
+      • **poing fermé au milieu du sternum**, **sans appuyer sur sa pointe inférieure**, l'autre main par-dessus ;
+      • **tirer franchement vers l'arrière**, **sans appuyer les avant-bras sur les côtes** ;
+      • **1 à 5 compressions successives**, en relâchant complètement entre chacune.
+
+  - id: 05FT09-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [pediatrie]
+    tags: [prio::vitale]
+    recto: |
+      Compressions thoraciques de désobstruction chez le **nourrisson** : comment les réaliser ?
+    verso: |
+      • Le tourner **face vers le ciel**, en soutenant sa tête ;
+      • **dos et tête sur mes deux cuisses**, **tête plus basse** que le corps ;
+      • **entourer le thorax** avec les mains, **deux pouces l'un sur l'autre au milieu du sternum** ;
+      • **1 à 5 compressions** successives, relâchement complet, profondeur **au-delà d'un tiers** de la hauteur du thorax.
+
+  - id: 05FT09-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Obstruction chez une personne **alitée ou allongée**, difficilement mobilisable : quelles compressions ?
+    verso: |
+      Des **compressions thoraciques**, **comme pour une victime en arrêt cardiaque**.

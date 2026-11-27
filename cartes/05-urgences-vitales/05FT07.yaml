@@ -1,0 +1,74 @@
+code: 05FT07
+titre: Désobstruction par des claques dans le dos
+page: 130
+date: 07-2026
+pse: 1
+themes: [voies-aeriennes]
+commentaire: >
+  Passages surlignés : indication (victime consciente incapable de…), « entre les
+  omoplates », « vigoureuses » (maj).
+cartes:
+  - id: 05FT07-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [pediatrie]
+    recto: |
+      Claques dans le dos : chez qui sont-elles indiquées ?
+    verso: |
+      Victime **consciente** avec un corps étranger, incapable de :
+      • **parler ou tousser**, ou dont la **toux devient inefficace** (adulte, adolescent, enfant) ;
+      • **pleurer fortement** ou **reprendre sa respiration** (nourrisson, jeune enfant), notamment pendant un repas ou un jeu sans surveillance.
+
+  - id: 05FT07-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Claques dans le dos chez l'adulte ou le grand enfant : comment les donner ?
+    verso: |
+      • Me placer **sur le côté**, **légèrement en arrière** ;
+      • **soutenir le thorax** d'une main et **pencher la victime en avant** ;
+      • **1 à 5 claques vigoureuses**, **entre les omoplates**, avec le **talon de la main ouverte**.
+
+  - id: 05FT07-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [pediatrie]
+    tags: [prio::vitale]
+    recto: |
+      Claques dans le dos chez le **nourrisson** (tient sur l'avant-bras) : comment les donner ?
+    verso: |
+      • **Maintenir sa tête** avec les doigts de part et d'autre de la bouche, sans appuyer sur la gorge ;
+      • le coucher **à califourchon sur l'avant-bras**, **face vers le sol** ;
+      • **tête plus basse que le thorax** ;
+      • **1 à 5 claques vigoureuses entre les omoplates**, talon de la main ouverte.
+
+  - id: 05FT07-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Claques dans le dos chez une victime qui peut tenir sur ma cuisse : comment faire ?
+    verso: |
+      **M'asseoir**, **basculer la victime sur ma cuisse**, **face vers le bas**, et donner **1 à 5 claques vigoureuses** entre les omoplates.
+
+  - id: 05FT07-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Claques dans le dos : faut-il retenir leur force par crainte de blesser ?
+    verso: |
+      **Non** : le risque minime de blessure ne doit pas diminuer la **vigueur**, **absolument nécessaire** au rejet du corps étranger.
+      <i>Le but est de provoquer un mouvement de toux pour expulser le corps étranger.</i>
+
+  - id: 05FT07-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Claques dans le dos : comment juger de leur efficacité ?
+    verso: |
+      • **Rejet** du corps étranger ;
+      • apparition de **toux** (adulte), de **pleurs ou de cris** (enfant, nourrisson) ;
+      • **reprise d'une respiration normale**.

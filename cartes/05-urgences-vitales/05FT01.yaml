@@ -1,0 +1,126 @@
+code: 05FT01
+titre: Administration d'oxygène par inhalation
+page: 113
+date: 12-2022
+pse: 1
+themes: [oxygene, detresse]
+commentaire: "Aucun passage surligné. Tableaux 11 et 12 recopiés."
+cartes:
+  - id: 05FT01-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Inhalation d'oxygène : chez quelles victimes est-elle nécessaire ?
+    verso: |
+      Victime qui **respire** (fréquence > 6/min) et présente :
+      • une **détresse respiratoire ou circulatoire** ;
+      • une **intoxication aux fumées** d'incendie ou au **monoxyde de carbone** ;
+      • un **accident de plongée** ;
+      • une **SpO2 < 94 %** (**< 89 %** chez l'**insuffisant respiratoire chronique**) ;
+      • une **crise douloureuse** chez un **drépanocytaire**.
+
+  - id: 05FT01-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Oxygène : quels objectifs de saturation (SpO2) viser ?
+    verso: |
+      • **94 à 98 %** chez l'adulte, l'enfant et le nourrisson ;
+      • **89 à 94 %** chez l'**insuffisant respiratoire chronique**.
+
+  - id: 05FT01-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime en **détresse vitale** : quel dispositif d'inhalation, et quel débit initial ?
+    verso: |
+      **D'emblée** le **masque à haute concentration (MHC)**, débit initial **15 l/min**.
+
+  - id: 05FT01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Inhalation d'oxygène : plages de débit et débit initial pour le MHC, le masque simple et les lunettes ?
+    verso: |
+      • **MHC** : **15 à 9 l/min**, initial **15 l/min** ;
+      • **masque simple** : **9 à 6 l/min**, initial **9 l/min** ;
+      • **lunettes** : **6 à 1 l/min**, initial **2 l/min** (ou 1 à 2 l/min de plus que le débit habituel).
+
+  - id: 05FT01-005
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Intoxication aux **fumées** ou au **CO**, ou **accident de décompression** : comment administrer l'oxygène ?
+    verso: |
+      **MHC à 15 l/min**, **quel que soit le niveau de SpO2**.
+
+  - id: 05FT01-006
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime en détresse, SpO2 **impossible à mesurer** (pas de pouls périphérique, hypothermie, extrémités froides…) : que fais-je ?
+    verso: |
+      **Inhalation d'oxygène systématique** : **MHC à 15 l/min**, **quels que soient ses antécédents**, dans l'attente d'un avis médical.
+
+  - id: 05FT01-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Inhalation d'oxygène : comment la mettre en place ?
+    verso: |
+      • **Ouvrir la bouteille**, relier le tuyau du masque ;
+      • détresse vitale : **MHC d'emblée** ;
+      • **régler le débit initial** ;
+      • MHC : **remplir le ballon réserve** en obturant la valve avec les doigts ;
+      • **mettre le masque** en place ;
+      • **ajuster le débit** aux objectifs de saturation, et **surveiller**.
+
+  - id: 05FT01-008
+    type: basique
+    niveau: essentiel
+    recto: |
+      Puis-je utiliser un **insufflateur manuel** pour faire inhaler de l'oxygène à une victime qui respire ?
+    verso: |
+      **Non.**
+      <i>Pourquoi : il augmente la résistance à l'inspiration et peut aggraver une détresse respiratoire, particulièrement chez l'enfant.</i>
+
+  - id: 05FT01-009
+    type: basique
+    niveau: essentiel
+    recto: |
+      Administration d'oxygène : chez quelles victimes peut-elle être dangereuse ou néfaste ?
+    verso: |
+      • **Insuffisance respiratoire chronique avancée** ;
+      • **AVC** ou **maladie cardiaque** avec un taux d'oxygène normal (**hyperoxie**).
+      Lutter contre l'**hypoxie** sans entraîner d'**hyperoxie** : **adapter l'oxygène à la SpO2**.
+
+  - id: 05FT01-010
+    type: basique
+    niveau: approfondi
+    recto: |
+      Masque à haute concentration : quel débit minimum, et pourquoi le masque simple pas en dessous de 5 l/min ?
+    verso: |
+      • **MHC** : **jamais en dessous de 6 l/min** ;
+      • **masque simple** : un débit **< 5 l/min** augmente la résistance à l'inspiration et provoque une **réinhalation de l'air expiré** (CO2).
+
+  - id: 05FT01-011
+    type: basique
+    niveau: approfondi
+    recto: |
+      Lunettes à oxygène : dans quelle situation sont-elles particulièrement indiquées ?
+    verso: |
+      L'**aggravation d'une insuffisance respiratoire chronique**, pour maintenir une SpO2 **entre 89 et 94 %**, si possible après **avis médical**.
+      <i>Au-delà de 4 l/min sans humidification : risque d'irritation nasale.</i>
+
+  - id: 05FT01-012
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime laryngectomisée (respire par un orifice à la base du cou) : comment lui administrer de l'oxygène ?
+    verso: |
+      Avec un **masque pour laryngectomisé**, sur l'orifice ou le tube de trachéotomie, **limité dans le temps** (humidification nécessaire). Une **aspiration des sécrétions** est souvent nécessaire.

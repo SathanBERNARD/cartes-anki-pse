@@ -1,0 +1,66 @@
+code: 05AC04
+titre: Obstruction des voies aériennes
+page: 128
+date: 07-2026
+pse: 1
+themes: [voies-aeriennes]
+commentaire: >
+  Passages surlignés : « par un corps étranger », risques et conséquences, signes,
+  principe de l'action (maj). Rattachement : LOGI00-004, LOGI04.
+cartes:
+  - id: 05AC04-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      La victime **ne peut plus parler, crier, tousser** ni émettre un son, **garde la bouche ouverte**, **s'agite** et **devient rapidement bleue** : à quoi dois-je penser ?
+    verso: |
+      À une **obstruction totale des voies aériennes**.
+
+  - id: 05AC04-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Obstruction des voies aériennes : la victime **peut parler, crier, tousser et respirer** (parfois avec un bruit). Que conclure ?
+    verso: |
+      L'obstruction **n'est pas totale**. Elle peut durer plusieurs minutes, car la respiration n'est pas complètement interrompue.
+
+  - id: 05AC04-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Obstruction totale des voies aériennes : comment évolue l'état de la victime sans intervention rapide ?
+    verso: |
+      **Hypoxie**, **perte de connaissance**, puis **arrêt cardiaque** en **quelques minutes**.
+
+  - id: 05AC04-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Obstruction des voies aériennes : quels sont les principes de mon action ?
+    verso: |
+      • **Désobstruer** les voies aériennes en cas d'**obstruction totale** ;
+      • **empêcher toute aggravation**.
+
+  - id: 05AC04-005
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Obstruction des voies aériennes : qu'est-ce que c'est, et quand survient-elle le plus souvent ?
+    verso: |
+      La gêne ou l'empêchement **brutal** des mouvements de l'air entre l'extérieur et les poumons **par un corps étranger**.
+      Le plus souvent en **mangeant**, en **buvant** ou en **portant un objet à la bouche** ; plus fréquente chez l'**enfant** et la **personne âgée**.
+
+  - id: 05AC04-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Obstruction des voies aériennes : quels facteurs de risque ?
+    verso: |
+      **Médicaments**, **alcool**, **maladies neurologiques** altérant la déglutition ou la toux, **démence**, **mauvaise dentition**.

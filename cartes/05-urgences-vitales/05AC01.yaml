@@ -1,0 +1,83 @@
+code: 05AC01
+titre: La bouteille d'oxygène
+page: 110
+date: 06-2018
+pse: 1
+themes: [oxygene, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 05AC01-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Bouteille d'oxygène : comment calculer la quantité d'oxygène disponible ?
+    verso: |
+      **Pression (bar) × volume en eau de la bouteille (litres)** = quantité d'oxygène en litres.
+      <i>L'autonomie dépend aussi du débit administré à la victime.</i>
+
+  - id: 05AC01-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Bouteille d'oxygène : quel est le risque principal, et que ne faut-il jamais en approcher ?
+    verso: |
+      L'oxygène est un **comburant** : il entretient et active la combustion, et peut enflammer les **corps gras**, les poussières, les objets inflammables.
+      Ne **jamais** approcher une **flamme**, une **source de chaleur > 50 °C** ou un appareil générant des **étincelles**.
+
+  - id: 05AC01-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Bouteille d'oxygène : quelles règles pour l'ouvrir ?
+    verso: |
+      • **Jamais couchée**, ni près de **matières inflammables** ;
+      • l'ouvrir **lentement** ;
+      • **débitmètre réglé à 0 l/min** au préalable : **jamais ouvert avant le robinet** ;
+      • la **sortie** du robinet **jamais dirigée vers l'intervenant ou la victime**.
+
+  - id: 05AC01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Bouteille d'oxygène : que faire en cas de fuite, de phénomène anormal ou de chute ?
+    verso: |
+      • **Fuite** ou phénomène anormal (étincelles, crépitements) : **refermer le robinet** ;
+      • bouteille **tombée**, ou anomalie ou défaillance : **ne plus l'utiliser** et la **rapporter au responsable** de l'oxygène, quelle que soit sa pression résiduelle.
+
+  - id: 05AC01-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Oxygène : pourquoi les mains, le visage de la victime et le masque doivent-ils être exempts de graisse ?
+    verso: |
+      Parce que l'oxygène peut **enflammer les corps gras**.
+      Mains **propres et sans graisse**, **pas de corps gras** sur le visage ni le masque, et des **tuyaux spécifiques à l'oxygène**.
+
+  - id: 05AC01-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Bouteilles d'oxygène : comment les stocker et les transporter ?
+    verso: |
+      • **Pleines et vides séparées** ;
+      • **arrimées**, protégées des chutes et des chocs ;
+      • à l'abri des intempéries et de la chaleur (**≥ 50 °C**), dans un local aéré ;
+      • **verticales**, **robinet fermé** ;
+      • ni traînées, ni roulées, ni **soulevées par le robinet**, ni graissées.
+
+  - id: 05AC01-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Bouteille d'oxygène : que vérifier à la prise de fonction ?
+    verso: |
+      Le **bon état du matériel**, la **présence d'oxygène**, la **date limite d'utilisation** et l'**intégrité des étiquetages**.
+
+  - id: 05AC01-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Doute sur la délivrance d'oxygène : comment vérifier ?
+    verso: |
+      **Pincer l'extrémité du tuyau** une à deux secondes, puis relâcher : on entend un **bruit sec** de sortie du gaz.
