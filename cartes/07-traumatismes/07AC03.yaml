@@ -1,0 +1,44 @@
+code: 07AC03
+titre: Amputation ou arrachement complet d'une partie du corps
+page: 214
+date: 07-2026
+pse: 1
+themes: [trauma, hemorragie]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 »."
+cartes:
+  - id: 07AC03-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Amputation ou arrachement : quel est le premier risque, et quand peut-il apparaître ?
+    verso: |
+      L'**hémorragie externe**, dont la survenue peut être **retardée de plusieurs minutes**. Son contrôle reste **la priorité**.
+
+  - id: 07AC03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Amputation ou arrachement : quels sont les principes de mon action ?
+    verso: |
+      • **Arrêter le saignement** ;
+      • **lutter contre la détresse circulatoire** ;
+      • **retrouver et préserver** la partie amputée ;
+      • la **transporter avec la victime**.
+
+  - id: 07AC03-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Amputation **complète** ou **partielle** : quelle différence ?
+    verso: |
+      • **Complète** : partie **entièrement séparée**, sans aucune liaison (muscles, tendons, peau) ;
+      • **partielle** : des **connexions résiduelles** sont conservées, ce qui augmente les chances de réparation.
+
+  - id: 07AC03-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Réimplantation d'une partie amputée : de quoi dépend sa réussite ?
+    verso: |
+      De la **qualité de la prise en charge initiale** de la partie sectionnée : le **temps d'ischémie** est décisif, et une **conservation correcte par refroidissement** augmente les chances.

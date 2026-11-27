@@ -1,0 +1,103 @@
+code: 07PR02
+titre: Plaie
+page: 207
+date: 07-2026
+pse: 1
+themes: [plaie, trauma]
+commentaire: "Passages surlignés : plaie grave (positions, protection), plaie simple (nettoyage, conseils), dent (maj). Rattachement : LOGI09."
+cartes:
+  - id: 07PR02-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Plaie grave avec un **corps étranger pénétrant** (couteau, morceau de verre) : que fais-je de l'objet ?
+    verso: |
+      **Ne jamais le retirer.**
+      <i>Pourquoi : cela risque d'aggraver la plaie.</i>
+
+  - id: 07PR02-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Plaie grave : quelle position d'attente selon la localisation ?
+    verso: |
+      • **Thorax** : **assise**, plaie **à l'air libre** ;
+      • **abdomen** : **allongée, jambes fléchies** ;
+      • **œil** : **allongée, yeux fermés**, sans bouger la tête ;
+      • **autres cas** : **allongée**.
+
+  - id: 07PR02-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Plaie grave : que fais-je, en plus de la position d'attente ?
+    verso: |
+      • Sauf plaie du **thorax** : **protéger la plaie** par un **pansement ou un champ stérile humidifié** (eau stérile, sérum physiologique) ;
+      • **protéger** du froid, de la chaleur, des intempéries ;
+      • **surveiller attentivement** : risque d'**aggravation brutale**.
+
+  - id: 07PR02-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Plaie **simple** : comment la soigner ?
+    verso: |
+      • **Me laver les mains** et **mettre des gants** ;
+      • **nettoyer** à l'**eau courante propre** ou en bouteille (à défaut **sérum physiologique**), avec du **savon** si souillée, une compresse si besoin ;
+      • **sécher** autour et **protéger par un pansement**.
+
+  - id: 07PR02-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Plaie simple soignée : dans quels cas dois-je conseiller à la victime de consulter un médecin ?
+    verso: |
+      • Elle n'est **pas à jour** de sa **vaccination antitétanique** ;
+      • la plaie devient **chaude**, **rouge**, **suinte**, **gonfle** ou **continue de faire mal** dans les **24 heures**.
+
+  - id: 07PR02-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Plaie par **injection de liquide sous pression** : que fais-je ?
+    verso: |
+      • Recueillir la **nature du produit** et la **pression d'injection**, si possible ;
+      • **avis médical** en transmettant le bilan.
+
+  - id: 07PR02-007
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Dent tombée après un choc : comment la conditionner ?
+    verso: |
+      • La saisir **par la couronne**, **pas par la racine** ;
+      • si souillée, la **rincer 10 secondes maximum** (sérum physiologique ou eau courante) ;
+      • l'**envelopper dans un film étirable alimentaire** ;
+      • à défaut, dans un petit récipient de **lait de vache** ou de **salive** de la victime (**jamais** d'eau du robinet ni de sérum physiologique) ;
+      • la transporter avec la victime, qui consulte **immédiatement un chirurgien-dentiste**.
+
+  - id: 07PR02-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Traumatisme dentaire : comment aider à arrêter le saignement dans la bouche ?
+    verso: |
+      Faire **rincer la bouche** à l'eau froide si possible, poser une **compresse humide** sur la zone qui saigne et faire **mordre** la compresse (sauf risque de l'avaler : petit enfant, personne agitée ou troubles de conscience).
+
+  - id: 07PR02-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Plaie grave : pourquoi ces positions (thorax assis, abdomen jambes fléchies, œil yeux fermés) ?
+    verso: |
+      • **Assise** : **facilite la respiration** ;
+      • **jambes fléchies** : le relâchement des muscles de l'abdomen **diminue la douleur** ;
+      • **yeux fermés, tête immobile** : **limite l'aggravation** de la lésion de l'œil ;
+      • **allongée** : **prévient les détresses** et les complications.

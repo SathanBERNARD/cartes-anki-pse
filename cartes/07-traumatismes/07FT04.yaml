@@ -1,0 +1,30 @@
+code: 07FT04
+titre: Conditionner une partie du corps amputée ou arrachée
+page: 216
+date: 07-2026
+pse: 1
+themes: [trauma, materiel]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 »."
+cartes:
+  - id: 07FT04-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Partie du corps amputée : comment la conditionner ?
+    verso: |
+      • La **récupérer rapidement**, la garder **au frais sans la congeler** ;
+      • l'**envelopper** dans un **pansement stérile** ou un **tissu propre humidifié** (solution saline ou eau) ;
+      • la placer dans un **sac ou récipient propre et étanche** ;
+      • mettre ce sac **dans un autre sac de glace ou d'eau glacée** (à défaut, glacière avec accumulateurs) ;
+      • **noter le nom** de la victime et l'**heure** ; la **transporter avec la victime**.
+
+  - id: 07FT04-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Partie amputée : puis-je la mettre directement au contact de la glace ?
+    verso: |
+      **Non** : **jamais de contact direct** avec la glace ou l'accumulateur de froid.
+      <i>Pourquoi : il provoquerait des gelures qui compromettent la réimplantation.</i>

@@ -1,0 +1,35 @@
+code: 07FT02
+titre: Maintien d'un pansement
+page: 211
+date: 09-2014
+pse: 1
+themes: [plaie, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Maintien d'un pansement par bande ou filet : quelles règles ?
+    verso: |
+      Le dispositif :
+      • **ne doit jamais être posé directement sur la plaie** ou la brûlure ;
+      • **ne doit pas déplacer** le pansement ;
+      • doit **largement dépasser** les dimensions du pansement.
+
+  - id: 07FT02-002
+    type: basique
+    niveau: approfondi
+    themes: [trauma]
+    recto: |
+      Plaie du crâne chez une victime allongée suspecte de traumatisme du rachis : comment maintenir le pansement ?
+    verso: |
+      Avec un **filet tubulaire**, en **maintenant la tête** et en le **glissant délicatement sous celle-ci** ; **pas avec une bande**.
+
+  - id: 07FT02-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Filet tubulaire : quel avantage sur la bande ?
+    verso: |
+      Il **évite toute compression circulaire** d'un membre et laisse la victime **libre de ses mouvements**. La bande, elle, **protège mieux des souillures**.

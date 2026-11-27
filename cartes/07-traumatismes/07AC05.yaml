@@ -1,0 +1,49 @@
+code: 07AC05
+titre: Traumatisme du thorax
+page: 219
+date: 09-2014
+pse: 2
+themes: [trauma, detresse]
+commentaire: "Passages surlignés : notes 1 à 3 (maj)."
+cartes:
+  - id: 07AC05-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme du thorax : quelles détresses peut-il entraîner ?
+    verso: |
+      • **Respiratoire** : côtes cassées, **pneumothorax** ou **hémothorax** qui comprime le poumon, rupture de la trachée ou des bronches ;
+      • **circulatoire**, voire **arrêt cardiaque** : atteinte des gros vaisseaux ou du cœur.
+
+  - id: 07AC05-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Traumatisme du thorax : quels signes à l'examen ?
+    verso: |
+      • **Douleur à la palpation** des côtes ;
+      • **plaie**, avec ou sans **bulles sanglantes à l'expiration** ;
+      • **contusion**, **déformation** du thorax ;
+      • **anomalie du soulèvement** de la poitrine ;
+      • **toux incessante** ou **crachats de sang rouge**.
+
+  - id: 07AC05-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Plaie du thorax avec **bulles sanglantes à l'expiration** : que dois-je vérifier ?
+    verso: |
+      **Le dos** de la victime.
+      <i>Toute plaie thoracique est considérée comme grave, même sans détresse respiratoire.</i>
+
+  - id: 07AC05-004
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Traumatisme du thorax : pourquoi une décélération brusque est-elle dangereuse ?
+    verso: |
+      Elle peut entraîner des **lésions des organes intrathoraciques** qui viennent **s'écraser sur les côtes**.

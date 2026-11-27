@@ -1,0 +1,40 @@
+code: 07PR07
+titre: Traumatisme des membres
+page: 225
+date: 07-2026
+pse: 1
+themes: [trauma]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 ». Rattachement : LOGI11."
+cartes:
+  - id: 07PR07-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme de membre : que fais-je dans tous les cas ?
+    verso: |
+      • **Conseiller fermement de ne pas bouger** la partie atteinte, **limiter les mouvements** ;
+      • position d'attente : **allongée** (membre inférieur), **assise** (membre supérieur) ;
+      • **immobiliser** avec l'**attelle la plus appropriée** ;
+      • **appliquer du froid**, **sauf fracture ouverte** ;
+      • **surveiller**.
+
+  - id: 07PR07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Fracture **ouverte** ou **avec déformation** : que fais-je en plus ?
+    verso: |
+      • **Ne pas toucher** un morceau d'os ou un corps étranger visible ;
+      • recouvrir la plaie non hémorragique d'un **pansement stérile avant l'immobilisation** ;
+      • **immobiliser en respectant la déformation**.
+      <i>Le réalignement, très douloureux, est réalisé par un médecin ou à sa demande.</i>
+
+  - id: 07PR07-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Traumatisme du membre supérieur, victime assise : comment tient-elle son bras ?
+    verso: |
+      **Contre sa poitrine**, soutenu par une main, dans la **position la moins douloureuse**.

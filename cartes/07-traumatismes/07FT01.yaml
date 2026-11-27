@@ -1,0 +1,48 @@
+code: 07FT01
+titre: Pansement
+page: 209
+date: 12-2022
+pse: 1
+themes: [plaie, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Pansement : quelle règle d'hygiène respecter en le posant ?
+    verso: |
+      **Ne jamais toucher**, même avec des gants, **la partie du pansement qui sera en contact avec la plaie**.
+
+  - id: 07FT01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Pansement ou bandage circulaire : quel risque, et que surveiller ?
+    verso: |
+      Il peut **cacher un saignement** et provoquer un **effet garrot**. Surveiller l'apparition d'une **douleur diffuse** ou d'un **saignement**, et la **circulation** du membre en dessous (**pouls**, **TRC**, **aspect de la peau**).
+
+  - id: 07FT01-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pansement individuel sur une **plaie par balle** : comment l'utiliser ?
+    verso: |
+      Une compresse sur le **point d'entrée**, l'autre, **coulissante**, sur le **point de sortie**, puis attacher la bande avec l'épingle.
+
+  - id: 07FT01-004
+    type: basique
+    niveau: approfondi
+    themes: [trauma]
+    recto: |
+      Pansement du front ou du cuir chevelu avec une bande : pourquoi est-il impossible chez une victime allongée suspecte de traumatisme du rachis cervical ?
+    verso: |
+      Il faudrait **soulever la tête** pour passer la bande.
+
+  - id: 07FT01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pansement : comment savoir qu'il est bien posé ?
+    verso: |
+      La lésion est **entièrement recouverte**, et **aucune douleur** n'apparaît sous la zone bandée après **une dizaine de minutes**.

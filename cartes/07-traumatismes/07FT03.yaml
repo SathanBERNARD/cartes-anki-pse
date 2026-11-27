@@ -1,0 +1,32 @@
+code: 07FT03
+titre: Emballage au moyen d'un pansement stérile
+page: 213
+date: 07-2026
+pse: 1
+themes: [brulure, plaie, materiel]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 »."
+cartes:
+  - id: 07FT03-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Emballage au moyen d'un pansement stérile : dans quels cas, et pourquoi ?
+    verso: |
+      Pour protéger **une ou plusieurs plaies étendues** et les **brûlures graves**.
+      <i>Pourquoi : il protège mieux des souillures et limite la déperdition de chaleur.</i>
+
+  - id: 07FT03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Pansement stérile pour brûlures (type SSA) : quelle face poser sur la brûlure, et quelle règle respecter ?
+    verso: |
+      La **face argentée alvéolée** sur la brûlure. **Ne jamais toucher** avec les doigts, même gantés, la partie qui sera **en contact avec la victime**.
+
+  - id: 07FT03-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Drap ou champ stérile : comment l'utiliser ?
+    verso: |
+      Le saisir **par ses extrémités**, le **déployer**, **envelopper la lésion** sans que la partie qui la recouvre touche le **sol**, les **vêtements** ou le **secouriste**, puis le **maintenir** avec du ruban adhésif.

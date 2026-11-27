@@ -1,0 +1,92 @@
+code: 07AC01
+titre: Brûlures
+page: 201
+date: 07-2026
+pse: 1
+themes: [brulure, trauma]
+commentaire: "Passages surlignés : définition, simple et grave, risques (maj). Rattachement : LOGI10."
+cartes:
+  - id: 07AC01-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Brûlure **simple** : à quoi la reconnaître ?
+    verso: |
+      **Rougeur de la peau** chez l'**adulte**, ou **cloque** d'une surface **inférieure à la moitié de la paume** de la main de la victime.
+
+  - id: 07AC01-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Brûlure **grave** : quels critères ?
+    verso: |
+      • **Cloques** d'une surface totale **supérieure à la moitié de la paume** ;
+      • **destruction profonde** (blanchâtre ou noirâtre, parfois indolore) ;
+      • brûlure **circulaire** (cou, membre) ;
+      • **localisation** : **visage, cou, mains, articulations**, voisinage des **orifices naturels** ;
+      • **rougeur étendue chez l'enfant** ;
+      • origine **chimique, électrique ou radiologique**.
+
+  - id: 07AC01-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime d'incendie : **traces noires autour des narines, de la bouche ou sur la langue**, **toux ou crachats noirs**, **voix rauque** : à quoi dois-je penser ?
+    verso: |
+      À une **brûlure des voies aériennes**.
+
+  - id: 07AC01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Brûlure : que traduit l'aspect de la peau sur la profondeur ?
+    verso: |
+      • Peau **rouge, sèche, douloureuse** : atteinte **superficielle** ;
+      • **cloques** (phlyctènes), douleur forte ou modérée, ou zone **humide** : atteinte **plus profonde** ;
+      • **pâleur cireuse**, aspect **noirâtre ou brunâtre**, souvent **peu douloureux** : atteinte **très profonde**.
+
+  - id: 07AC01-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Brûlure chez l'enfant ou sur une petite surface : comment estimer l'étendue ?
+    verso: |
+      Avec la **surface de la main** de la victime (**paume et doigts**), qui vaut **1 %** de la surface de sa peau, **quel que soit l'âge**. Chez l'adulte : **règle de Wallace**.
+
+  - id: 07AC01-006
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Brûlure : quels dangers peut-elle entraîner ?
+    verso: |
+      • **Danger immédiat** : défaillance **circulatoire** (brûlure étendue) ou **respiratoire** (visage, cou, inhalation de fumée) ;
+      • **douleur sévère** ;
+      • conséquences **retardées** : infection, séquelles.
+      Elle est **évolutive** : sans action immédiate, elle s'étend en profondeur et en surface.
+
+  - id: 07AC01-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Brûlure : quels sont les principes de mon action ?
+    verso: |
+      • **Supprimer la cause** ;
+      • **identifier la gravité** et la nature ;
+      • **limiter l'étendue** ;
+      • **soulager la douleur** et l'œdème ;
+      • **éviter ou limiter une détresse vitale** ;
+      • **limiter le risque d'infection**.
+
+  - id: 07AC01-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Brûlure par ingestion : quand la suspecter ?
+    verso: |
+      Après absorption d'un liquide **brûlant** ou **caustique**, devant de **violentes douleurs** dans la **poitrine** ou l'**abdomen**, parfois avec des lésions ou des **traces blanchâtres** sur les lèvres ou la bouche.

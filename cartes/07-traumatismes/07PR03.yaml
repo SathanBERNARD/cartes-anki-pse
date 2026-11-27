@@ -1,0 +1,20 @@
+code: 07PR03
+titre: Amputation et arrachement complet d'une partie du corps
+page: 215
+date: 07-2026
+pse: 1
+themes: [trauma, hemorragie]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 »."
+cartes:
+  - id: 07PR03-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Amputation ou arrachement : que fais-je ?
+    verso: |
+      • **Arrêter immédiatement l'hémorragie** si elle est présente ;
+      • conduite à tenir face à une **plaie grave** ;
+      • **pansement compressif sur la plaie, même en l'absence de saignement** ;
+      • **conditionner la partie amputée** ;
+      • **surveiller attentivement la circulation**.

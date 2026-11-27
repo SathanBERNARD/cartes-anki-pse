@@ -1,0 +1,41 @@
+code: 07PR05
+titre: Traumatisme du thorax
+page: 220
+date: 07-2026
+pse: 2
+themes: [trauma]
+commentaire: "Passages surlignés : corps étranger, plaie grave (maj)."
+cartes:
+  - id: 07PR05-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Corps étranger pénétrant dans le thorax : puis-je le retirer ?
+    verso: |
+      **Jamais**, **sauf s'il empêche la réalisation d'une RCP**.
+
+  - id: 07PR05-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme du thorax sans détresse apparente : que fais-je ?
+    verso: |
+      • Conduite face à une **plaie grave** ;
+      • **assise ou demi-assise** dès qu'il existe une **gêne respiratoire** (maintenue au relevage et au transport) ;
+      • **dénuder le thorax** et vérifier le **dos** ;
+      • **plaie** : **dispositif non occlusif** spécifique, sinon **à l'air libre** ;
+      • **oxygène** si nécessaire.
+
+  - id: 07PR05-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Plaie du thorax : faut-il la recouvrir d'un pansement fermé ?
+    verso: |
+      **Non** : un **dispositif médical non occlusif** spécifique, ou à défaut la plaie **à l'air libre**.
+      <i>Pourquoi : le pansement non occlusif laisse sortir l'air piégé dans le thorax et empêche sa pénétration.</i>

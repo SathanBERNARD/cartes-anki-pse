@@ -1,0 +1,52 @@
+code: 07AC04
+titre: Traumatisme de l'abdomen
+page: 217
+date: 06-2018
+pse: 2
+themes: [trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07AC04-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme de l'abdomen : quel est le danger principal ?
+    verso: |
+      Une **détresse circulatoire par hémorragie interne** (foie, rate, reins, gros vaisseaux), parfois **extrêmement brutale**, parfois **retardée** (signes secondaires).
+
+  - id: 07AC04-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Traumatisme de l'abdomen : quels signes à l'examen ?
+    verso: |
+      • **Douleur à la palpation** prudente des côtes ou de l'abdomen, abdomen **anormalement dur** ;
+      • **absence de soulèvement de l'abdomen** à l'inspiration ;
+      • **contusion** ou **plaie** (éventuelle éviscération) ;
+      • **vomissements de sang rouge**.
+
+  - id: 07AC04-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Plaie abdominale sans signe de détresse : quelle gravité ?
+    verso: |
+      **Toute plaie abdominale est grave**, même sans signe de détresse.
+
+  - id: 07AC04-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Traumatisme de l'abdomen : quels mécanismes, et quelles zones atteintes ?
+    verso: |
+      **Choc direct** ou **compression**, **corps étranger pénétrant**, **décélération brusque**, **explosion** (blast). L'atteinte peut venir de la face antérieure, mais aussi des **flancs**, du **dos** ou du **bas du thorax**.
+
+  - id: 07AC04-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Traumatisme de l'abdomen avec atteinte d'un organe creux (estomac, intestin) : quel risque ?
+    verso: |
+      Un **risque infectieux important**, car leur contenu est septique.

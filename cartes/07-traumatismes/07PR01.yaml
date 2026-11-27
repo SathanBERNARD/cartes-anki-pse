@@ -1,0 +1,140 @@
+code: 07PR01
+titre: Brûlures
+page: 203
+date: 07-2026
+pse: 1
+themes: [brulure, trauma]
+commentaire: "Passages surlignés nombreux (refroidissement des enfants, brûlure grave, simple, électrique, chimique) : maj. Rattachement : LOGI10."
+cartes:
+  - id: 07PR01-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Brûlure **thermique** : à quelles conditions refroidir immédiatement la surface brûlée ?
+    verso: |
+      • Brûlure de **moins de 30 minutes** ;
+      • victime **consciente** ;
+      • **pas de détresse circulatoire** ;
+      • surface brûlée **inférieure à 20 %** chez l'adulte, **10 %** chez l'enfant ou le nourrisson.
+
+  - id: 07PR01-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Refroidissement d'une brûlure thermique : avec quoi, combien de temps, et que retirer ?
+    verso: |
+      **Eau courante tempérée**, à **faible pression**, **au moins 10 minutes**, **idéalement 20**. Retirer **vêtements** (s'ils n'adhèrent pas) et **bijoux** sur ou près de la brûlure.
+      <i>Débuter l'arrosage après 30 minutes n'a pas d'intérêt.</i>
+
+  - id: 07PR01-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [pediatrie]
+    recto: |
+      Jeune enfant brûlé, refroidi à l'eau courante : quelle surveillance ?
+    verso: |
+      Surveiller tout signe de **refroidissement excessif du corps**.
+
+  - id: 07PR01-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Brûlure **grave** : que fais-je ?
+    verso: |
+      • **Dès le début de l'arrosage**, **avis médical** ; poursuivre le refroidissement selon les consignes ;
+      • puis **position d'attente** : **allongée**, ou **assise** si gêne respiratoire ;
+      • **ne pas percer les cloques**, protéger par un **pansement**, un **champ stérile** ou un **film plastique non adhésif** (drap stérile si très étendue) ;
+      • **couverture isotherme**.
+      <i>Pourquoi la couverture isotherme : chez un brûlé grave, l'hypothermie peut survenir rapidement.</i>
+
+  - id: 07PR01-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Brûlure **simple** : que fais-je ?
+    verso: |
+      • **Refroidir jusqu'à disparition de la douleur** ;
+      • **ne jamais percer les cloques** ;
+      • protéger par un **pansement stérile** ou un **film plastique non adhésif**.
+
+  - id: 07PR01-006
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [pediatrie]
+    recto: |
+      Brûlure simple soignée : dans quels cas dois-je conseiller à la victime de consulter un médecin ?
+    verso: |
+      • Elle n'est **pas à jour** de sa **vaccination antitétanique** ;
+      • c'est un **enfant** ou un **nourrisson** ;
+      • des **signes d'infection** apparaissent dans les jours qui suivent : **fièvre**, **suintements**, zone **chaude**, **rouge**, **gonflée** ou **douloureuse**, notamment dans les 24 heures.
+
+  - id: 07PR01-007
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Brûlure **électrique** : comment adapter la conduite face à une brûlure thermique grave ?
+    verso: |
+      • **Ne jamais toucher la victime avant la suppression du risque électrique** ;
+      • **arroser les zones visiblement brûlées** à l'eau courante tempérée.
+
+  - id: 07PR01-008
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Brûlure **chimique** (projection sur la peau, les vêtements ou dans l'œil) : que fais-je ?
+    verso: |
+      • **Me protéger** de tout contact avec le produit ;
+      • faire **rincer immédiatement et abondamment** à l'eau courante tempérée : **tout le corps**, en **ôtant sous l'eau** les vêtements imbibés ; pour l'**œil**, rincer l'œil atteint et **retirer les lentilles** pendant le rinçage ;
+      • **me laver les mains** après.
+
+  - id: 07PR01-009
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Brûlure par **ingestion** ou par **inhalation** : que fais-je ?
+    verso: |
+      • **Ingestion** : **ne jamais faire vomir ni boire**, et **conserver les informations du produit** ;
+      • **inhalation** avec difficultés respiratoires : **position assise**.
+      <i>Les difficultés respiratoires peuvent survenir à distance de l'accident.</i>
+
+  - id: 07PR01-010
+    type: basique
+    niveau: essentiel
+    recto: |
+      Brûlure : quelles caractéristiques recueillir ?
+    verso: |
+      **Surface**, **localisation**, **circonstances**, **traces noires** autour des narines, de la bouche ou sur la langue, **voix rauque**, **produit** (emballage, fiche de données de sécurité).
+
+  - id: 07PR01-011
+    type: basique
+    niveau: approfondi
+    recto: |
+      Brûlure thermique : pas de point d'eau tempérée. Que puis-je utiliser ?
+    verso: |
+      Des **compresses stériles enduites de gel d'eau**, dans les mêmes conditions que l'arrosage.
+
+  - id: 07PR01-012
+    type: basique
+    niveau: essentiel
+    tags: [forme::situation]
+    recto: |
+      Brûlure — mise en situation : un adulte conscient vient de se brûler l'avant-bras avec de l'eau bouillante, il y a 5 minutes ; une cloque plus petite que la moitié de sa paume. Que fais-je ?
+    verso: |
+      Brûlure **simple** :
+      • **refroidir** à l'eau courante tempérée, faible pression, **jusqu'à disparition de la douleur** ;
+      • **ne pas percer la cloque** ;
+      • **pansement stérile** ou **film plastique non adhésif** ;
+      • conseils de **consultation** (tétanos, signes d'infection).

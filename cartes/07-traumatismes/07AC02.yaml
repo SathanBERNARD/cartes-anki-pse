@@ -1,0 +1,75 @@
+code: 07AC02
+titre: Plaie
+page: 205
+date: 09-2014
+pse: 1
+themes: [plaie, trauma]
+commentaire: "Aucun passage surligné. Rattachement : 4e regard, LOGI09."
+cartes:
+  - id: 07AC02-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Plaie : quels critères la rendent **grave** ?
+    verso: |
+      • **Hémorragie** associée ;
+      • **mécanisme pénétrant** (objet tranchant ou perforant, morsure, projectile) ;
+      • **localisation** : **cou**, **thorax**, **abdomen**, **œil**, **orifices naturels** ;
+      • **aspect** déchiqueté ou écrasé ;
+      • **plaies multiples**.
+      **En cas de doute, la plaie est considérée comme grave.**
+
+  - id: 07AC02-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Plaie **simple** : à quoi la reconnaître ?
+    verso: |
+      Une **petite coupure superficielle** ou une **éraflure saignant peu**, **pas située** au niveau d'un **orifice naturel** ou de l'**œil**.
+
+  - id: 07AC02-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Plaie par **injection de liquide sous pression** (accident de travail, bricolage) : quelle gravité ?
+    verso: |
+      **Toujours grave**, avec une **prise en charge chirurgicale urgente**, même si son aspect extérieur ne l'est pas.
+
+  - id: 07AC02-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Plaie : quand faut-il consulter un médecin pour le **tétanos** ?
+    verso: |
+      Si la personne **n'est pas vaccinée**, ou si sa vaccination date de **plus de 10 ans** chez l'adulte, **plus de 5 ans** chez l'enfant.
+      <i>Toute plaie, même minime, peut provoquer le tétanos ; seule la vaccination en protège.</i>
+
+  - id: 07AC02-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Plaie : quels aspects distingue-t-on ?
+    verso: |
+      • **Contusion** (hématome) ;
+      • **écorchure** : superficielle, rouge, suintante ;
+      • **coupure** : objet tranchant ;
+      • **plaie punctiforme** : objet pointu, souvent **profonde** et grave malgré son aspect ;
+      • **lacération** : déchirure par arrachement ou écrasement.
+
+  - id: 07AC02-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Plaie : quelles conséquences peut-elle avoir ?
+    verso: |
+      **Hémorragie**, **atteinte des organes sous-jacents**, **infection** (pouvant s'étendre à tout l'organisme), **tétanos** ; et pour l'intervenant, une **contamination** par le sang.
+
+  - id: 07AC02-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hématome très étendu : que peut-il traduire ?
+    verso: |
+      Une **lésion plus profonde**, comme une **fracture** ou une **lésion interne**.

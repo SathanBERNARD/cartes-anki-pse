@@ -1,0 +1,40 @@
+code: 07PR06
+titre: Traumatisme de la face et de la face antérieure du cou
+page: 222
+date: 07-2026
+pse: 2
+themes: [trauma, plaie]
+commentaire: "Passages surlignés : conduites plaie grave, œil, dents, fracture de la face (maj). Puces vides surlignées non exploitées."
+cartes:
+  - id: 07PR06-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Plaie de la face ou du cou : comment la prendre en charge ?
+    verso: |
+      Comme une **plaie grave** (sauf éraflure sans gravité). **Laisser les corps étrangers en place**, **même transfixiants**, **sauf s'ils obstruent les voies aériennes**.
+
+  - id: 07PR06-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Atteinte traumatique de l'œil : que fais-je ?
+    verso: |
+      • Conduite face à une **plaie grave de l'œil** ;
+      • victime **à plat dos** autant que possible ;
+      • **recouvrir les deux yeux** par des **compresses stériles**, **sans appuyer**, et seulement s'il n'y a pas de corps étranger.
+      <i>Pourquoi à plat dos : cela évite une aggravation de la lésion de l'œil.</i>
+
+  - id: 07PR06-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Fracture de la face (mandibule, maxillaire, os du nez) : quelle position ?
+    verso: |
+      **Sur le côté**, et conduite devant une **détresse respiratoire** si nécessaire. Traumatisme mineur : conduite devant un **saignement de nez**.
+      <i>Pourquoi : le saignement abondant peut encombrer les voies aériennes.</i>

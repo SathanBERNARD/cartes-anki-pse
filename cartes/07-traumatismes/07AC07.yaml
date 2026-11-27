@@ -1,0 +1,57 @@
+code: 07AC07
+titre: Traumatisme des membres
+page: 223
+date: 12-2023
+pse: 1
+themes: [trauma]
+commentaire: "Aucun passage surligné. Rattachement : LOGI11."
+cartes:
+  - id: 07AC07-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Après une chute ou un choc : **craquement**, **douleur vive** augmentée par le mouvement, **difficulté à bouger** le membre, **déformation** et **gonflement** : à quoi dois-je penser ?
+    verso: |
+      À un **traumatisme d'un membre** (entorse, luxation ou fracture).
+
+  - id: 07AC07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme de membre : quelles complications rechercher ?
+    verso: |
+      • **Atteinte des vaisseaux** : gonflement, extrémité **froide et pâle** ;
+      • **lésion des nerfs** : **fourmillements**, perte de **sensibilité** ou de **motricité** des doigts ou des orteils ;
+      • **plaie** : **fracture ouverte**, parfois hémorragique.
+      Fracture de la **cuisse** ou fractures multiples : risque de **détresse circulatoire**.
+
+  - id: 07AC07-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime qui a perdu connaissance : quand suspecter une fracture ?
+    verso: |
+      Devant une **manifestation douloureuse** à la **palpation** ou à la **mobilisation**, **même sans déformation ni gonflement**.
+
+  - id: 07AC07-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Traumatisme de membre : quels sont les principes de mon action ?
+    verso: |
+      • Rechercher le **mécanisme** et sa **violence** ;
+      • **éviter tout déplacement** de la zone blessée ;
+      • rechercher et parer aux **complications** ;
+      • **immobiliser avant tout déplacement** ;
+      • **avis médical**.
+
+  - id: 07AC07-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Entorse, luxation, fracture : quelles différences ?
+    verso: |
+      • **Entorse** : atteinte des **ligaments** par un mouvement forcé (faux mouvement) ;
+      • **luxation** : articulation **déboîtée**, les os ne sont plus en contact ;
+      • **fracture** : **rupture** totale ou partielle de l'**os**, simple ou compliquée (lésions associées, plaie, déplacement).

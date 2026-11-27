@@ -1,0 +1,37 @@
+code: 07PR04
+titre: Traumatisme de l'abdomen
+page: 218
+date: 07-2026
+pse: 2
+themes: [trauma]
+commentaire: "Passage surligné : conduite face à une plaie grave (maj)."
+cartes:
+  - id: 07PR04-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Traumatisme de l'abdomen, sans détresse apparente : que fais-je ?
+    verso: |
+      • Conduite face à une **plaie grave** ;
+      • **allongée, à plat dos, jambes fléchies**, position maintenue au relevage et au transport ;
+      • **rechercher des lésions dans le dos**, surtout lors de la mobilisation.
+
+  - id: 07PR04-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Éviscération : que fais-je ?
+    verso: |
+      • **Ne pas remettre les viscères en place** ;
+      • les **envelopper dans un champ stérile humidifié** (eau stérile, sérum physiologique), **sans les mobiliser ni les comprimer**, **sans compresses**.
+
+  - id: 07PR04-003
+    type: basique
+    niveau: essentiel
+    themes: [accouchement]
+    recto: |
+      Femme enceinte victime d'un traumatisme violent (accident, chute, coup dans l'abdomen) : que retenir ?
+    verso: |
+      Elle est **considérée comme traumatisée de l'abdomen** et doit **consulter dans un service d'urgence ou spécialisé**.
