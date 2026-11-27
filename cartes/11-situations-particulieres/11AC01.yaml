@@ -1,0 +1,52 @@
+code: 11AC01
+titre: Situation à nombreuses victimes
+page: 373
+date: 12-2023
+pse: 1
+themes: [nombreuses-victimes]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 11AC01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Situation à nombreuses victimes : quels principes de l'action de secours ?
+    verso: |
+      1. **Reconnaissance rapide** du site ;
+      2. **sécurité** ;
+      3. **transmettre sans délai** et **demander des renforts** ;
+      4. **repérage** des victimes ;
+      5. **gestes les plus urgents**.
+
+  - id: 11AC01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Accident catastrophique à effet limité : combien de victimes ?
+    verso: |
+      Un afflux brutal mais limité, **entre 10 et 100** victimes, auquel les secours ne peuvent pas faire face immédiatement.
+
+  - id: 11AC01-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Nombreuses victimes : pourquoi leur nombre est-il difficile à apprécier au début ?
+    verso: |
+      Les **blessés valides fuient** souvent les lieux avant l'arrivée des secours ; d'autres sont **recouverts** ou **enfouis**.
+
+  - id: 11AC01-004
+    type: basique
+    niveau: approfondi
+    themes: [psychologie]
+    recto: |
+      Nombreuses victimes : que faire des personnes **non blessées** mais choquées ?
+    verso: |
+      Ce sont aussi des **victimes** (traumatisme psychique) : les **regrouper** dans une **zone dédiée aux impliqués**, leur apporter **aide et écoute**, aux côtés de la **CUMP**.
+
+  - id: 11AC01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Nombreuses victimes : pourquoi une victime sans détresse peut-elle s'aggraver plus tard ?
+    verso: |
+      Des **lésions internes** (explosion, compression prolongée, toxiques) peuvent entraîner des détresses vitales **après un temps de latence**.

@@ -1,0 +1,55 @@
+code: LOGI02
+titre: Effectuer le repérage de nombreuses victimes
+page: 5
+date: 07-2026
+pse: 1
+themes: [nombreuses-victimes]
+commentaire: >
+  Même algorithme que 11FT01 (p. 376). Les couleurs sont en cartes dans 11FT01 ; ici,
+  l'ordre des questions et l'action associée à chaque branche. Pas d'écart relevé avec
+  le référentiel.
+cartes:
+  - id: LOGI02-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    refs: [11FT01]
+    recto: |
+      Repérage de nombreuses victimes (logigramme 02) : dans quel ordre les questions pour chaque victime ?
+    verso: |
+      1. **Décès** sans doute ?
+      2. **Hémorragie** ?
+      3. **Perte de connaissance** ? (→ LVA, respire ?)
+      4. **Détresse vitale** ?
+      5. **Incapacité à se déplacer** ?
+
+  - id: LOGI02-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    refs: [11FT01]
+    recto: |
+      Repérage (logigramme 02) : victime qui a perdu connaissance. Que fais-je, et quelle couleur ?
+    verso: |
+      **LVA** : si elle **respire**, **PLS** → **ROUGE** ; sinon → **NOIR**.
+
+  - id: LOGI02-003
+    type: basique
+    niveau: essentiel
+    refs: [11FT01]
+    recto: |
+      Repérage (logigramme 02) : que fais-je pour une victime **NOIR**, **ROUGE**, **JAUNE**, **VERT** ?
+    verso: |
+      • **NOIR** : **ne pas déplacer** ;
+      • **ROUGE** : **couvrir** si possible, **laisser sur place** ;
+      • **JAUNE** : **laisser sur place** ;
+      • **VERT** : **envoyer au PRV**.
+
+  - id: LOGI02-004
+    type: basique
+    niveau: essentiel
+    refs: [11FT01]
+    recto: |
+      Repérage (logigramme 02) : victime classée, que fais-je avant de passer à la suivante ?
+    verso: |
+      **Poser un bracelet** si possible, puis **changer de victime**.

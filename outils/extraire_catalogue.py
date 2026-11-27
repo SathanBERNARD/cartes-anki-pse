@@ -20,7 +20,7 @@ PAGES_SOMMAIRE = range(3, 9)  # pages imprimées = pages PDF
 
 LIGNE = re.compile(
     r"^\[(?P<code>\d{2}(?:AC|PR|FT)\d{2}) / (?P<date>\d{2}[-/]\d{4})\]\s*"
-    r"(?:PSE(?P<pse>[①②]))?\s*(?P<titre>.*?)\s*_*\s*(?P<page>\d+)$"
+    r"(?:PSE(?P<pse>[①②]+))?\s*(?P<titre>.*?)\s*_*\s*(?P<page>\d+)$"
 )
 JAUNE = (1.0, 1.0, 0.0)
 
@@ -49,7 +49,10 @@ def main():
             # le mot de la date est le 3e : "[05PR01", "/", "07-2026]"
             rect_date = mots[2][1]
             surligne = any(j.intersects(rect_date) for j in jaunes)
-            pse = {"①": 1, "②": 2, None: "complementaire"}[m["pse"]]
+            # « PSE①② » : fiche commune aux deux niveaux, rangée en PSE1
+            # (elle entre alors aussi dans les paquets PSE2, qui incluent PSE1).
+            marque = m["pse"] or ""
+            pse = 1 if "①" in marque else 2 if "②" in marque else "complementaire"
             fiches.append({
                 "code": m["code"],
                 "date": m["date"].replace("/", "-"),
@@ -63,8 +66,9 @@ def main():
         sys.exit("Codes en double dans le sommaire : vérifier l'extraction")
     entete = ("# Généré par outils/extraire_catalogue.py depuis le sommaire du référentiel.\n"
               "# Ne pas modifier à la main : corriger le script et le relancer.\n")
-    SORTIE.write_text(entete + yaml.safe_dump({"fiches": fiches}, allow_unicode=True,
-                                              sort_keys=False), encoding="utf-8")
+    with open(SORTIE, "w", encoding="utf-8", newline="\n") as f:  # LF, comme dans le dépôt
+        f.write(entete + yaml.safe_dump({"fiches": fiches}, allow_unicode=True,
+                                        sort_keys=False))
     print(f"{len(fiches)} fiches -> {SORTIE.relative_to(RACINE)}")
 
 

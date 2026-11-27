@@ -1,0 +1,52 @@
+code: 12AC03
+titre: Alerte et protection des populations
+page: 382
+date: 07-2026
+pse: 1
+themes: [securite]
+commentaire: "Passages surlignés ponctuels (X, liens). Outils de réseaux sociaux non repris."
+cartes:
+  - id: 12AC03-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Alerte aux populations déclenchée : que fais-je ?
+    verso: |
+      • **Me mettre en sécurité** (bâtiment le plus proche) ;
+      • **ne pas aller chercher les enfants** à l'école ;
+      • **m'informer** ;
+      • **ne pas téléphoner**, sauf urgence vitale ;
+      • **respecter les consignes** (confinement ou évacuation).
+      <i>Les enfants sont protégés par leurs enseignants ; les réseaux restent libres pour les secours.</i>
+
+  - id: 12AC03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Consigne de **confinement** : que faire au minimum ?
+    verso: |
+      **Fermer** portes et fenêtres, **calfeutrer** portes, fenêtres et bouches d'aération, **arrêter** ventilation et climatisation.
+
+  - id: 12AC03-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Signal national d'alerte (sirène) : comment le reconnaître, et le signal de fin ?
+    verso: |
+      **Début** : son modulé, **3 cycles de 1 min 41 s** séparés de 5 s. **Fin** : **son continu de 30 s**. Essai le **1er mercredi du mois à midi** (un seul cycle).
+
+  - id: 12AC03-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      **FR-Alert** : à quelles conditions mon téléphone reçoit-il l'alerte ?
+    verso: |
+      Être dans la **zone affectée**, **allumé**, avec du **réseau**. **Ni inscription ni application.**
+
+  - id: 12AC03-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Consigne d'**évacuation** : quoi emporter ?
+    verso: |
+      Le **kit d'urgence** préparé à l'avance.

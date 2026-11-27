@@ -19,6 +19,8 @@ Pour chaque version, signaler en particulier :
 - Chapitre 08 Atteintes circonstancielles et environnementales : 35 fiches (dont 14 complémentaires), LOGI 13.
 - Chapitre 09 Souffrance psychique et comportements inhabituels : 2 fiches.
 - Chapitre 10 Relevage et brancardage : 14 fiches (indications, contre-indications et règles ; détail gestuel non repris).
+- Chapitre 11 Situations à nombreuses victimes : 2 fiches, LOGI 02.
+- Chapitre 12 Divers : morphologie, alerte (15, 18, 112, 114), alerte aux populations. Chapitre 13 (obligations des formations) : pas de cartes.
 
 ### Modifié
 - **Chapitre test réécrit de zéro** à partir du référentiel et de la ligne éditoriale revue (89 cartes, identifiants renumérotés, jamais publiés) :
@@ -29,6 +31,7 @@ Pour chaque version, signaler en particulier :
   - tags `prio::vitale` et `forme::situation` ;
   - LOGI 03 relu sur un agrandissement : un pansement compressif inefficace renvoie à la compression manuelle (et non directement à « zone garrottable ? ») ;
   - première carte de LOGI 00 (2e regard → hémorragie).
+- `outils/extraire_catalogue.py` : pastille « PSE①② » reconnue (fiches 12AC01, 13AC01), fichier écrit en LF.
 - `validate.py` avertit quand une réponse compte plus de 7 passages en gras.
 - Journal `Docs/questions-redaction.md` : incertitudes, interprétations et contenus laissés de côté pendant la rédaction.
 - Aperçu de relecture : recto (question) et verso (réponse) dans deux cadres distincts.

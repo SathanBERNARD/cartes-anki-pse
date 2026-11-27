@@ -1,0 +1,61 @@
+code: 12AC02
+titre: Alerte
+page: 380
+date: 07-2026
+pse: 1
+themes: [bilan]
+commentaire: "Passage surligné : 114 (maj)."
+cartes:
+  - id: 12AC02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Numéros d'urgence : à quoi servent le **15**, le **18** et le **112** ?
+    verso: |
+      • **15** : **SAMU** (réponse médicale, conseil médical) ;
+      • **18** : **sapeurs-pompiers** (secours aux personnes, accidents, incendies) ;
+      • **112** : appels d'urgence valable dans toute l'**Union européenne**.
+
+  - id: 12AC02-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Numéro d'urgence **114** : pour qui, et comment ?
+    verso: |
+      Personnes **sourdes**, **sourdaveugles**, **malentendantes**, **aphasiques**, et victimes de **violences intrafamiliales** qui ne peuvent pas parler à voix haute. Par visio, tchat, images ou SMS.
+
+  - id: 12AC02-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Alerte : quelles informations minimales transmettre ?
+    verso: |
+      • **Numéro de téléphone** (ou de la borne) ;
+      • **nature du problème** ;
+      • **nombre de victimes** si plusieurs ;
+      • **localisation** la plus précise possible.
+
+  - id: 12AC02-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Alerte : quand puis-je raccrocher ?
+    verso: |
+      **Sur instruction de l'opérateur.**
+
+  - id: 12AC02-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Je fais donner l'alerte par un témoin : que vérifier ?
+    verso: |
+      **Avant** : qu'il a **tous les éléments**. **Après** : qu'il a **correctement donné l'alerte**. Si possible, envoyer quelqu'un **accueillir les secours**.
+
+  - id: 12AC02-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Personne avec toux et fièvre, sans détresse vitale : qui appeler ?
+    verso: |
+      Son **médecin traitant** (téléconsultation possible), en respectant les **mesures barrières**. Si elle a **du mal à respirer** ou une urgence vitale : **numéro d'urgence**.

@@ -1,0 +1,27 @@
+code: 12AC01
+titre: Informations générales
+page: 378
+date: 09-2014
+pse: 1
+themes: [pediatrie]
+commentaire: "Pastille PSE①② : rangée en PSE1. Abréviations non mises en cartes (glossaire) ; seule la morphologie est retenue."
+cartes:
+  - id: 12AC01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Adulte, enfant, nourrisson, nouveau-né : comment les distinguer sur le terrain ?
+    verso: |
+      Par la **morphologie** :
+      • **enfant** : peut **tenir sur la cuisse** du secouriste ;
+      • **nourrisson** et **nouveau-né** (quelques semaines) : peuvent **tenir sur l'avant-bras**.
+
+  - id: 12AC01-002
+    type: basique
+    niveau: approfondi
+    themes: [hygiene]
+    recto: |
+      **Détergent** et **désinfectant** : quelle différence ?
+    verso: |
+      • **Détergent** : **nettoie** (décolle et met en suspension les salissures), **sans substance antimicrobienne** ;
+      • **désinfectant** : **élimine les micro-organismes**, uniquement sur une **surface déjà propre**.

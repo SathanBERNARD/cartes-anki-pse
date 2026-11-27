@@ -50,6 +50,9 @@ Statut : **à trancher** · **choix fait, à valider** · **réglé**.
 | LOGI 13 : page de synthèse du chapitre 08, avec beaucoup d'écarts. Seules 2 cartes ont été faites : la règle générale et le placement par regard pour l'accident électrique. | choix fait, à valider |
 | Chapitre 10 (relevage, brancardage) : les manœuvres pas à pas (commandements, rôle de chaque secouriste) ne sont pas en cartes. Elles s'apprennent au geste, et une carte texte les retiendrait mal. Les cartes portent sur les indications, les contre-indications, les rôles clés et les règles de sécurité. | choix fait, à valider |
 | 09PR01 : les phrases types du référentiel (« Madame, regardez-moi bien dans les yeux », questions sur le suicide) ne sont pas en cartes mot pour mot. Seule l'intention est reprise. | choix fait, à valider |
+| 13AC01 (obligations pour les formations : salle, liste du matériel) : **aucune carte**. Ce contenu s'adresse aux organismes de formation, pas aux apprenants. | choix fait, à valider |
+| 12AC01 : les abréviations ne sont pas en cartes (glossaire). Seules la morphologie (adulte, enfant, nourrisson) et la différence détergent / désinfectant sont retenues. | choix fait, à valider |
+| 12AC01 et 13AC01 portent la pastille « PSE①② ». L'extraction du sommaire les lisait mal (titre « ② … »). Corrigé : elles sont rangées en PSE1, donc présentes aussi dans les paquets PSE2. | réglé |
 | LOGI 08 : la note liée à l'astérisque de « Femme enceinte » n'apparaît pas sur la page. | à trancher |
 | Rattachement au déroulé (ligne éditoriale, § 3.7) : il est sans objet pour les chapitres 01 (attitude) et 03 (hygiène) ; c'est noté dans les commentaires. | choix fait, à valider |
 | Les fiches PR de type « appliquer la conduite à tenir devant un malaise, adapter avec… » donnent peu de matière. Je n'ai rédigé que la partie « adapter avec », pour éviter les doublons. | choix fait, à valider |
