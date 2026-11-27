@@ -17,8 +17,15 @@ cartes:
 
   - id: 10FT05-002
     type: basique
-    niveau: approfondi
+    niveau: essentiel
+    tags: [forme::etapes]
     recto: |
-      Alèse portoir : comment la mettre en place sous une victime au sol ?
+      Alèse portoir sous une victime au sol (trois secouristes) : quelles étapes ?
     verso: |
-      Par **roulement au sol** à **trois secouristes** au minimum (celui de la tête commande) : tourner d'un bloc, glisser l'alèse, reposer, puis répéter **de l'autre côté** pour la déplier.
+      1. **Bras** de la victime le long du corps, **paumes sur les cuisses** ;
+      2. secouriste 1 **à la tête** (prise **latéro-latérale**), il commande ; 2 et 3 du **côté du retournement**, alèse **enroulée et centrée** le long de la victime ;
+      3. 2 et 3 saisissent l'**épaule**, le **bassin** et les **membres inférieurs** du côté opposé ;
+      4. « **Attention pour tourner… Tournez !** » : rotation **lente, d'un bloc**, tête gardée dans l'axe ;
+      5. « **Glissez le portoir !** » : l'alèse **le plus loin possible** sous le dos ;
+      6. « **Posez !** » ;
+      7. **de l'autre côté** : tourner, **dérouler l'alèse**, reposer.

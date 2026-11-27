@@ -17,11 +17,16 @@ cartes:
 
   - id: 10FT09-002
     type: basique
-    niveau: approfondi
+    niveau: essentiel
+    tags: [forme::etapes]
     recto: |
-      Relevage d'une victime en PLS : comment conserver la position ensuite ?
+      Relevage d'une victime **en PLS** : quelles étapes ?
     verso: |
-      Si possible avec un **MID**. Le secouriste aux pieds **ramène la jambe fléchie sur l'autre** et saisit les chevilles ensemble.
+      1. **Quatre secouristes en pont** (trois si la victime n'est pas traumatisée) ;
+      2. le secouriste **de tête** maintient la tête (prise **latéro-latérale**) ;
+      3. dès que les autres maintiennent la victime, celui **des pieds** **ramène la jambe fléchie sur l'autre** et **saisit les chevilles ensemble** ;
+      4. relever et poser selon la **méthode en pont** ;
+      5. maintenir la position, si possible avec un **MID**.
 
   - id: 10FT09-003
     type: basique
@@ -30,3 +35,28 @@ cartes:
       Relevage d'une victime **à plat dos, cuisses fléchies** : comment saisir les membres inférieurs ?
     verso: |
       **Au niveau des genoux**, par le secouriste aux pieds ; deux ou trois secouristes soulèvent le haut du corps en pont.
+
+  - id: 10FT09-004
+    type: basique
+    niveau: approfondi
+    tags: [forme::etapes]
+    recto: |
+      Relevage d'une victime **en position demi-assise** : comment la saisir ?
+    verso: |
+      1. Le secouriste **de tête** glisse ses **avant-bras sous les aisselles** (il peut saisir **les poignets opposés** ou **la ceinture**) ;
+      2. les autres secouristes suivent les **règles générales du relevage** ;
+      3. après la dépose, **transférer le calage** du sol sur le brancard, s'il ne maintient pas cette position.
+
+  - id: 10FT09-005
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Victime **assise** à transférer sur une **chaise de transport** : quelles étapes ?
+    verso: |
+      1. Secouriste 1 : **chaise préparée sur le côté** de la victime ;
+      2. secouriste 2 : **croise les bras** de la victime sur sa poitrine, se place **derrière**, avant-bras **sous les aisselles**, **saisit les poignets opposés** ;
+      3. secouriste 3 : **face à la victime**, légèrement accroupi, **un pied décalé vers la chaise**, avant-bras **sous les genoux** ;
+      4. le secouriste 2 commande : « **Levez !** » : se relever **dos plat**, **déplacer latéralement** au-dessus de la chaise, **poser doucement** (le 1 aide à la réception) ;
+      5. **envelopper** dans le drap, éventuellement une **couverture** ;
+      6. **arrimer** avant de transporter.

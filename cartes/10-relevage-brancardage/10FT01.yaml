@@ -22,3 +22,15 @@ cartes:
       Aide à la marche : à un ou à deux secouristes ?
     verso: |
       **À un** si la victime porte son poids et tient debout sur ses deux jambes ; **à deux** (un de chaque côté) si elle a du mal à tenir debout seule.
+
+  - id: 10FT01-003
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Aide à la marche à un secouriste : quelles étapes ?
+    verso: |
+      1. **Aider la victime à se mettre debout** ;
+      2. passer **son bras autour de mon cou**, et le **tenir au poignet** d'une main ;
+      3. passer **mon autre avant-bras derrière son dos**, main **sous l'aisselle** ou **à la ceinture**.
+      À deux : la même technique, **un secouriste de chaque côté**.

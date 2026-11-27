@@ -35,6 +35,7 @@ La préface des logigrammes l'indique : **les Références techniques nationales
 
 | Fiche | Texte | Remarque |
 |---|---|---|
+| 10FT12 (p. 367) | Brancardage **à trois** : « Secouristes 2, 3 et 4 : Prêts ! » | Il n'y a pas de secouriste 4 ; repris du brancardage à quatre. La carte 10FT12-002 ne cite pas les numéros |
 | 08FT02 (p. 287) | « Un message utérin est indiqué… » | « massage » |
 | 08AC05 (p. 290) | Coup de chaleur : « effort physique **prolongé (< 30 min)** » | « prolongé » et « moins de 30 min » se contredisent. La carte 08AC05-002 parle seulement d'« effort physique » |
 | 08PR02 (p. 273) | Immobilisation avant la sortie de l'eau : « plongeon en **eau profonde** » | Même tournure qu'en 07AC08. La carte 08PR02-010 écrit seulement « plongeon » |

@@ -29,3 +29,17 @@ cartes:
       Dans le véhicule, qui est responsable de l'arrimage de la victime et de la fermeture des portes ?
     verso: |
       Le **conducteur** du véhicule.
+
+  - id: 10FT13-004
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Chargement d'un **chariot-brancard** dans le véhicule : quelles étapes ?
+    verso: |
+      1. **Vérifier l'arrimage** de la victime ;
+      2. **deux secouristes à la tête** maintiennent le chariot et **guident les roulettes dans les rails** ;
+      3. avant posé sur les rails : celui des pieds **libère les pieds avant** (poignée de commande) et **pousse** ;
+      4. chariot rentré **aux deux tiers** : **soutenir**, **libérer et replier les pieds arrière** ;
+      5. **vérifier que la fixation est verrouillée**.
+      Déchargement : **à l'inverse**, pieds du chariot **verrouillés** avant de le déplacer.

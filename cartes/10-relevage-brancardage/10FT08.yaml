@@ -13,3 +13,31 @@ cartes:
       Relevage à trois secouristes porteurs : à quelle condition ?
     verso: |
       Si la **corpulence** de la victime le permet. Une **4e personne** peut glisser le brancard sous la victime.
+
+  - id: 10FT08-002
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      **Pont néerlandais à trois porteurs** : quelles étapes ?
+    verso: |
+      1. **Brancard le long** de la victime, **roulettes bloquées** ; **avant-bras de la victime sur son tronc** ;
+      2. secouristes 1 (**tête**, il commande) et 2 (**pieds**) **se font face**, **pied côté brancard bloquant les poignées** ;
+      3. secouriste 3 **s'appuie sur l'épaule** du 1, **enjambe** la victime, **pied au milieu de la hampe extérieure** ;
+      4. prises : 1 **sous la nuque et les omoplates**, 2 **aux chevilles**, 3 **sous la taille** (ceinture) ;
+      5. « **Attention pour lever… Levez !** » : se relever **dos plat**, **déplacer latéralement** jusqu'au brancard ;
+      6. **poser doucement**, se dégager **sans heurter** la victime.
+
+  - id: 10FT08-003
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      **Pont simple** (trois porteurs et un aide) : quelles étapes ?
+    verso: |
+      1. **Brancard dans l'axe**, si possible **aux pieds** (un aide le glissera) ; **avant-bras de la victime sur son tronc** ;
+      2. secouriste 1 **à la tête** (il commande) ; secouristes 2 (**pieds**) et 3 (**bassin**) **en pont**, face à lui ;
+      3. **s'accroupir dos plat** ;
+      4. prises : 1 **sous la nuque et les omoplates**, 2 **aux chevilles**, 3 **sous la taille** ;
+      5. « **Levez !** » : soulever ; « **Envoyez le brancard !** » : l'aide le glisse **jusque sous la tête** ;
+      6. « **Posez !** » : poser doucement, se dégager **sans heurter** la victime.

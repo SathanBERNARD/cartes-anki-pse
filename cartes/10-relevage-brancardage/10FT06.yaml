@@ -40,3 +40,31 @@ cartes:
       Brancard cuillère : combien de secouristes, et qui commande ?
     verso: |
       **Trois** : celui **à la tête** (maintien latéro-latéral) commande ; les deux autres glissent chacun une cuillère, **à tour de rôle**.
+
+  - id: 10FT06-005
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Brancard cuillère : quelles étapes **avant** le relevage ?
+    verso: |
+      1. **Déplier** le brancard, le **placer le long** de la victime ;
+      2. **régler sa longueur** à sa taille et le **verrouiller** ;
+      3. **vérifier la rigidité** en tirant sur la partie mobile, côté jambes ;
+      4. **désolidariser** les deux parties ;
+      5. **stabiliser ou restreindre** le rachis cervical si un traumatisme du rachis est suspecté.
+
+  - id: 10FT06-006
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Brancard cuillère : quelles étapes **du relevage** ?
+    verso: |
+      1. **Paumes des mains** de la victime **sur ses cuisses** ;
+      2. **glisser une cuillère à tour de rôle**, l'autre secouriste tirant légèrement la victime vers lui (**épaule, hanche**) ;
+      3. la 2e cuillère **bien en face** de la première ;
+      4. **solidariser** les deux parties : **tête d'abord**, puis pieds ;
+      5. **vérifier la fermeture** en tirant latéralement ;
+      6. **blocs de tête** si disponibles (le maintien de la tête peut alors être relâché) ;
+      7. **arrimer** la victime si un brancardage suit.

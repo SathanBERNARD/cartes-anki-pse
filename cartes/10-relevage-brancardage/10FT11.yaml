@@ -21,3 +21,45 @@ cartes:
       Brancardage dans une pente ou un escalier, **en descente** : dans quel sens porter la victime ?
     verso: |
       De préférence **les pieds en avant**, le brancard maintenu **horizontal** (secouristes du bas, poignées relevées).
+
+  - id: 10FT11-003
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Brancardage à quatre **en terrain plat** : quelles étapes et quels commandements ?
+    verso: |
+      1. « **Pour le brancardage… En position !** » : chacun **accroupi devant sa poignée**, face au brancard, **dos plat** ;
+      2. « **Êtes-vous prêts ? – Prêts !** » ;
+      3. « **Attention pour lever… Levez !** » : se relever **à la force des cuisses** ;
+      4. « **Attention pour avancer…** » : **quart de tour** dans le sens de la marche, une main sur la poignée ;
+      5. « **Avancez !** » ; ceux de l'avant **annoncent les obstacles** ;
+      6. « **Attention pour arrêter… Arrêtez !** » ;
+      7. « **Attention pour poser…** » : quart de tour **face au brancard** ; « **Posez !** » : descendre **horizontalement**.
+
+  - id: 10FT11-004
+    type: basique
+    niveau: approfondi
+    tags: [forme::etapes]
+    recto: |
+      Brancardage à quatre : **franchissement d'un obstacle**, quelles étapes ?
+    verso: |
+      1. Brancard **perpendiculaire à l'obstacle**, tout contre ;
+      2. « **Face au brancard !** » : 2 et 3 (avant) font face au brancard ; 4 **passe entre les poignées arrière** et les soutient ;
+      3. le chef (1) **franchit l'obstacle** et se place pour **réceptionner** ;
+      4. « **Envoyez !** » : 2 et 3 font **coulisser** le brancard jusqu'au chef ; 4 accompagne ;
+      5. 2 et 3 **passent l'obstacle** et soutiennent le brancard **au plus près** de celui-ci ;
+      6. « **Envoyez !** » : coulisser jusqu'à ce que 4 touche l'obstacle ; 4 **lâche et passe** ;
+      7. s'arrêter **à distance**, **chacun reprend sa place**.
+
+  - id: 10FT11-005
+    type: basique
+    niveau: approfondi
+    tags: [forme::etapes]
+    recto: |
+      Brancardage : **passage étroit**, quelles étapes ?
+    verso: |
+      1. Le chef **fait arrêter** le brancard avant le passage ;
+      2. les secouristes passent, **l'un après l'autre**, **à l'intérieur des hampes**, **sans les lâcher** : ils se retrouvent **dos à dos** ;
+      3. « **Avancez !** » : progresser **en pas chassés** ;
+      4. **arrêt** après le passage, chacun **reprend sa place** à l'extérieur des hampes.

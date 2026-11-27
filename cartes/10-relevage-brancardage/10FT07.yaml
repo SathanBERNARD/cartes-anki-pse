@@ -38,3 +38,33 @@ cartes:
       Relevage en pont : dans quel ordre les secouristes se dégagent-ils ?
     verso: |
       Ceux du **bassin et des épaules**, puis celui **des pieds** ; celui **de la tête en dernier**.
+
+  - id: 10FT07-005
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      **Pont néerlandais à quatre porteurs** : quelles étapes ?
+    verso: |
+      1. **Brancard le long** de la victime, **roulettes bloquées** ; **bras de la victime sur son tronc** ;
+      2. secouriste 1 **à la tête** (maintien **latéro-latéral**), **genou côté brancard à terre** entre les hampes, contre la poignée ; il **commande** ;
+      3. secouriste 2 **aux pieds**, **pied côté brancard bloquant les poignées** ;
+      4. secouristes 3 et 4 (bassin, épaules) **se font face** et **enjambent** la victime en s'appuyant l'un sur l'autre, **pied sur la hampe extérieure**, sous le drap ;
+      5. mains **sous les épaules** et **sous la taille** ; le secouriste 2 saisit **les chevilles** ;
+      6. « **Attention pour lever… Levez !** » : se relever **dos plat**, **déplacer latéralement** jusqu'au brancard ;
+      7. **poser doucement**, puis se dégager : **3 et 4**, puis **2** ; la **tête en dernier**.
+
+  - id: 10FT07-006
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      **Pont amélioré** (quatre secouristes et un aide) : quelles étapes ?
+    verso: |
+      1. **Brancard dans l'axe**, si possible **aux pieds** (un aide le glissera) ;
+      2. secouriste 1 **en trépied à la tête**, maintien **latéro-latéral** ; il **commande** ;
+      3. **bras de la victime sur son tronc** ;
+      4. secouristes 2, 3, 4 **en pont**, l'un après l'autre, aux **épaules**, au **bassin**, aux **jambes** (épaules et bassin face à face, jambes face à la tête) ;
+      5. **s'accroupir dos plat**, mains **sous les épaules**, **sous la taille**, aux **chevilles** ;
+      6. « **Levez !** » : soulever légèrement ; « **Envoyez le brancard !** » : l'aide le glisse **jusque sous la tête** ;
+      7. « **Posez !** », puis se dégager : **3 et 4**, puis **2** ; la **tête en dernier**.

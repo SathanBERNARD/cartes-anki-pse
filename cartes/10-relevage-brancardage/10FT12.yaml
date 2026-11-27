@@ -13,3 +13,42 @@ cartes:
       Brancardage à trois ou à quatre : comment choisir ?
     verso: |
       **À trois** si la **corpulence** le permet ; **à quatre** pour un **trajet long ou difficile** ou une victime **de forte corpulence**.
+
+  - id: 10FT12-002
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Brancardage à trois **en terrain plat** : quelles étapes et quels commandements ?
+    verso: |
+      1. Le chef (1) **aux pieds, entre les hampes** ; 2 et 3 **à la tête**, de part et d'autre ;
+      2. « **Pour le brancardage… En position !** » : accroupis face au brancard, **dos plat** ;
+      3. « **Êtes-vous prêts ? – Prêts !** » puis « **Attention pour lever… Levez !** » ;
+      4. « **Attention pour avancer…** » : **2 et 3** font un quart de tour ; « **Avancez !** » ;
+      5. « **Attention pour arrêter… Arrêtez !** » ;
+      6. « **Attention pour poser…** » : 2 et 3 face au brancard ; « **Posez !** » : descendre **horizontalement**.
+
+  - id: 10FT12-003
+    type: basique
+    niveau: approfondi
+    tags: [forme::etapes]
+    recto: |
+      Brancardage à trois : **franchissement d'un obstacle**, quelles étapes ?
+    verso: |
+      1. Brancard **perpendiculaire à l'obstacle**, tout contre ;
+      2. « **Face au brancard !** » : 2 et 3 font face, **posent l'avant du brancard sur l'obstacle** ; le chef (1) **maintient** ;
+      3. 2 et 3 **passent l'obstacle** et saisissent les **poignées avant** ;
+      4. « **Envoyez !** » : avancer jusqu'à ce que le chef **touche l'obstacle** ;
+      5. le chef **passe l'obstacle** et se place **entre les poignées avant** ; 2 et 3 **coulissent** jusqu'à l'obstacle, hampe **à deux mains** ;
+      6. « **Envoyez !** » : **dégager** le brancard, poser, **reprendre les places**.
+
+  - id: 10FT12-004
+    type: basique
+    niveau: approfondi
+    tags: [forme::etapes]
+    recto: |
+      Brancardage à trois **en pente ou dans un escalier** : comment placer les secouristes ?
+    verso: |
+      1. **Vérifier l'arrimage** ;
+      2. **en montée** : **un à l'avant**, **deux à l'arrière** ; **en descente** : **deux à l'avant**, **un à l'arrière** (victime de préférence **pieds en avant**) ;
+      3. ceux du bas tiennent les poignées **à deux mains**, relevées jusqu'à la **ceinture**, la **poitrine** ou l'**épaule** : brancard **horizontal**.

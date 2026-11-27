@@ -9,10 +9,15 @@ cartes:
   - id: 10FT04-001
     type: basique
     niveau: essentiel
+    tags: [forme::etapes]
     recto: |
-      Préparation d'un brancard : dans quel ordre envelopper et sangler la victime ?
+      Préparation d'un brancard : quelles étapes ?
     verso: |
-      **Drap** (ou couverture de survie) posé sur le brancard → victime → **couverture** par-dessus → **sangles par-dessus la couverture**.
+      1. **Monter** le brancard si nécessaire ;
+      2. y installer un **drap** ou une **couverture de survie** ;
+      3. installer la victime (technique adaptée) et l'**envelopper** ;
+      4. la **recouvrir d'une couverture** ;
+      5. **sangler** la victime, **sangles par-dessus la couverture**.
 
   - id: 10FT04-002
     type: basique

@@ -13,3 +13,42 @@ cartes:
       Déplacer une victime non valide sur quelques mètres sans matériel : quelles techniques, et pour quelles victimes ?
     verso: |
       **Saisie des extrémités**, **chaise à mains**, **chaise** d'ameublement, à deux secouristes au minimum ; **jamais** si traumatisme de la **colonne** ou des **membres** est suspecté.
+
+  - id: 10FT03-002
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Déplacement par **saisie des extrémités** : quelles étapes ?
+    verso: |
+      1. **Aider la victime à s'asseoir** ;
+      2. secouriste 1 : **accroupi derrière son dos**, avant-bras **sous les aisselles**, il **saisit les poignets opposés** ;
+      3. secouriste 2 : **accroupi entre ses jambes**, face à la marche, bras **sous les genoux**, de l'extérieur vers l'intérieur ;
+      4. « Êtes-vous prêt ? – Prêt ! – **Avancez !** » : **se redresser** et avancer ;
+      5. « **Halte ! Attention pour poser… Posez !** » : **déposer délicatement** la victime au sol ou sur une chaise.
+
+  - id: 10FT03-003
+    type: basique
+    niveau: approfondi
+    tags: [forme::etapes]
+    recto: |
+      Déplacement par une **chaise à mains** : quelles étapes ?
+    verso: |
+      1. Un secouriste **de chaque côté**, au niveau des **hanches** ;
+      2. un avant-bras **derrière le dos** de la victime, saisir **l'épaule du secouriste d'en face** ;
+      3. l'autre avant-bras **sous les genoux**, **agripper les poignets** de l'autre secouriste (ou un **anneau de toile**) ;
+      4. la victime **s'assoit** et passe **ses bras autour du cou** de chacun ;
+      5. déplacer **au commandement** de l'un des secouristes.
+
+  - id: 10FT03-004
+    type: basique
+    niveau: approfondi
+    tags: [forme::etapes]
+    recto: |
+      Déplacement **à l'aide d'une chaise** : quelles étapes ?
+    verso: |
+      1. Choisir une **chaise solide**, **faire asseoir** la victime ;
+      2. secouriste 1 : **accroupi derrière le dossier**, il en saisit **le bas** ;
+      3. il **prévient** la victime et **bascule doucement la chaise en arrière**, en la maintenant d'une main ;
+      4. secouriste 2 : **accroupi entre les pieds avant**, face à la victime, il saisit **l'extrémité des pieds** (jambes de la victime entre les pieds de la chaise) ;
+      5. au commandement du secouriste 1 : **se relever ensemble** et déplacer la victime.

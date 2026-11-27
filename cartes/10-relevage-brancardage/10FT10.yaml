@@ -24,3 +24,14 @@ cartes:
       Arrimage : sur quelles zones une sangle ne doit-elle jamais appuyer ?
     verso: |
       Une **blessure**, le **cou**, le **bas du thorax**, le **haut de l'abdomen**.
+
+  - id: 10FT10-003
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Arrimage de la victime sur le brancard : quelles étapes ?
+    verso: |
+      1. **Refermer le drap** et la ou les **couvertures** ;
+      2. **arrimer** : **harnais** du brancard, ou **sangle-araignée**, ou **trois sangles** (haut du thorax, bassin, cuisses) ;
+      3. **vérifier** qu'aucune sangle n'appuie sur une **blessure**, le **cou**, le **bas du thorax** ou le **haut de l'abdomen**, et que le **serrage n'est pas excessif**.

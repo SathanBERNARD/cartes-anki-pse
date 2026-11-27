@@ -29,3 +29,17 @@ cartes:
       Chaise de transport dans un escalier : quel rôle pour le 3e secouriste ?
     verso: |
       **Précéder** la chaise : ouvrir les portes, dégager le passage, **tenir par la ceinture** le secouriste aux pieds pendant la descente.
+
+  - id: 10FT02-004
+    type: basique
+    niveau: essentiel
+    tags: [forme::etapes]
+    recto: |
+      Déplacement sur une chaise de transport : quelles étapes ?
+    verso: |
+      1. Vérifier le **verrouillage de la chaise** ;
+      2. **installer et arrimer** la victime ;
+      3. lui demander de **croiser les mains sur la poitrine**, sans s'agripper ;
+      4. **saisir la chaise par les poignées** ;
+      5. **prévenir** la victime, puis **basculer légèrement la chaise en arrière** ;
+      6. **faire rouler** la chaise, en prenant garde aux obstacles.

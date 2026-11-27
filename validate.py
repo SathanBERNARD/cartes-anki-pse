@@ -34,6 +34,13 @@ def avertissements(cartes):
     for c in cartes:
         reponse = c.champs.get("Verso") or c.champs.get("Extra") or ""
         reponse = re.sub(r"<i>.*?</i>", "", reponse)  # « Pourquoi » non exigé
+        if "forme::etapes" in c.tags:
+            # carte d'étapes : on compte les étapes numérotées, pas le gras
+            n = len(re.findall(r"(?:^|<br>)\d+\. ", reponse))
+            if n > MAX_GRAS:
+                messages.append(f"{c.fichier} : {c.id} : {n} étapes, "
+                                f"découper la manœuvre en phases de {MAX_GRAS} étapes au plus")
+            continue
         n = reponse.count("<b>")
         if n > MAX_GRAS:
             messages.append(f"{c.fichier} : {c.id} : {n} passages en gras, "

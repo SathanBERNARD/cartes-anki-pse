@@ -64,7 +64,7 @@ cartes:
 | `chapitre::05`, `fiche::05FT04` | fiches du référentiel |
 | `logi::03` | logigrammes |
 | `theme::…` | `themes` de la fiche et de la carte |
-| `prio::vitale`, `forme::situation` | ajoutés à la main par la clé `tags` de la carte (voir la ligne éditoriale § 3.9 et § 3.11) |
+| `prio::vitale`, `forme::situation`, `forme::etapes` | ajoutés à la main par la clé `tags` de la carte (voir la ligne éditoriale § 3.9, § 3.11 et § 3.13) |
 | `maj::2026` | toutes les cartes d'une fiche dont la date est **surlignée** dans le sommaire (fiche nouvelle ou entièrement modifiée), toutes les cartes de logigramme (document nouveau), et les cartes avec `maj: true` |
 
 ## Contrôles de `validate.py`

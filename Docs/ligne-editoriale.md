@@ -88,7 +88,14 @@ C'est le format principal des fiches PR. La réponse donne les actions sans num�
 ### 3.12 Les logigrammes
 Une carte par **embranchement** : « je suis à tel point, telle condition est vraie : que fais-je ? ». Au verso, on affiche le logigramme, ou le recadrage de la branche concernée. Recadrer est un simple extrait de l'image officielle, on ne crée rien.
 
-### 3.13 Toujours citer ses références
+### 3.13 Les manœuvres : une carte d'étapes
+Chaque manœuvre d'une fiche technique (relevage, brancardage…) a **une carte qui demande ses étapes dans l'ordre**. Redonner les étapes pousse l'apprenant à **visualiser les gestes**, et l'aide à se remémorer la manœuvre juste avant de la faire en intervention. La carte ne remplace pas l'apprentissage au geste.
+- Les étapes sont **numérotées**, dans l'**ordre du référentiel**, avec le **rôle de chaque secouriste** et les **commandements** (« Attention pour lever… Levez ! »).
+- **7 étapes au plus** par carte. Au-delà, on découpe la manœuvre en phases (par exemple « avant le relevage » et « relevage »). `validate.py` compte les étapes numérotées de ces cartes, au lieu du gras.
+- Tag **`forme::etapes`**, pour faire un paquet filtré de révision des manœuvres avant une garde.
+- La manœuvre de base est en `essentiel` ; les variantes (obstacle, passage étroit…) en `approfondi`.
+
+### 3.14 Toujours citer ses références
 Chaque carte affiche ses sources (code, titre, document, page) et son identifiant (« Carte 05PR01-003 »). Quand une carte s'appuie sur plusieurs fiches ou logigrammes, **toutes** sont citées avec la clé `refs`.
 
 ## 4. Fidélité : jamais rien hors référentiel
