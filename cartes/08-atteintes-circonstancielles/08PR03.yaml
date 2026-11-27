@@ -1,0 +1,51 @@
+code: 08PR03
+titre: Accidents liés à la plongée
+page: 278
+date: 06-2018
+pse: complementaire
+themes: [environnement, oxygene]
+commentaire: "Fiche sans pastille (complémentaire). Passages surlignés : sortie de l'eau, renseignements de plongée."
+cartes:
+  - id: 08PR03-001
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Accident de plongée : que fais-je au préalable ?
+    verso: |
+      **Sortir la victime de l'eau** le plus rapidement possible, et la **déséquiper**.
+
+  - id: 08PR03-002
+    type: basique
+    niveau: approfondi
+    tags: [prio::vitale]
+    recto: |
+      Accident de plongée sans détresse vitale : que fais-je ?
+    verso: |
+      • **Repos**, position adaptée ou **demi-assise** ;
+      • **déshabiller**, **sécher**, **protéger du froid** ;
+      • **oxygène 15 l/min** au masque haute concentration, **quelle que soit la SpO2** ;
+      • **faire boire de l'eau plate** ;
+      • **bilan**, **surveiller**.
+
+  - id: 08PR03-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accident de plongée : combien faire boire, et quand ne pas le faire ?
+    verso: |
+      **0,5 à 1 litre d'eau plate**, fractionné sur **une heure**. Pas si **trouble de la conscience**, **vomissements** ou **refus**.
+
+  - id: 08PR03-004
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Accident de plongée : quels renseignements recueillir avant de transmettre le bilan ?
+    verso: |
+      • **Paramètres** : type, lieu, profondeur, durée, paliers, heure de sortie ;
+      • **tables** ou **ordinateur** de plongée ;
+      • **nombre de plongées** dans les 24 h ;
+      • **évènements** (stress, remontée rapide, douleurs) ;
+      • **heure des symptômes** et évolution.
+      À reporter sur la **fiche d'évacuation du plongeur accidenté**.

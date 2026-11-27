@@ -1,0 +1,39 @@
+code: 08AC15
+titre: Accident liés à la foudre
+page: 321
+date: 11-2021
+pse: complementaire
+themes: [environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné. Titre au singulier dans le catalogue (« Accident liés »), repris tel quel."
+cartes:
+  - id: 08AC15-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime foudroyée : quelles atteintes possibles ?
+    verso: |
+      Elle est possiblement **électrisée**, **polytraumatisée**, **blastée**, **brûlée** et **hypotherme**.
+
+  - id: 08AC15-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Orage en montagne : quels signes indiquent un **danger immédiat** de foudre ?
+    verso: |
+      **Filaments bleus ou violets** (feux de Saint-Elme) et **crépitements** (« abeille »).
+
+  - id: 08AC15-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime foudroyée avec des **marques cutanées en forme de fougère** : est-ce une brûlure ?
+    verso: |
+      **Non** : elles **disparaissent progressivement**.
+
+  - id: 08AC15-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime foudroyée avec une **paralysie** : comment la considérer ?
+    verso: |
+      **Systématiquement suspecte d'un traumatisme de la colonne vertébrale** (les paralysies de foudre peuvent régresser en 48 heures).

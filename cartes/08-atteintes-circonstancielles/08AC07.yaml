@@ -1,0 +1,43 @@
+code: 08AC07
+titre: Gelures
+page: 298
+date: 06-2018
+pse: complementaire
+themes: [environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné. Description détaillée des degrés non reprise."
+cartes:
+  - id: 08AC07-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gelures : où siègent-elles en général ?
+    verso: |
+      Aux **extrémités** (**pieds**, **mains**) et au **visage** (nez, oreilles, joues, lèvres).
+
+  - id: 08AC07-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gelure : quels signes à l'examen des zones exposées ?
+    verso: |
+      **Pâleur cireuse**, zone **glacée**, **durcissement** au toucher ; si évoluée, **cloques** et **œdème**.
+
+  - id: 08AC07-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gelure : que préciser à l'interrogatoire ?
+    verso: |
+      Les **signes ressentis** (piqûres d'aiguilles, douleur, engourdissement, insensibilité), les **régions atteintes** et la **durée d'exposition** au froid.
+
+  - id: 08AC07-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gelures : quels facteurs favorisants ?
+    verso: |
+      • **Personne âgée**, origine de pays chauds ;
+      • maladie, fatigue, médicaments ;
+      • **alimentation insuffisante**, déshydratation ;
+      • **alcool**, tabac, drogues ;
+      • **humidité**, **striction** par les vêtements, **immobilité**.

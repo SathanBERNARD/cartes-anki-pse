@@ -1,0 +1,28 @@
+code: 08PR12
+titre: Syndrome de suspension
+page: 311
+date: 12-2023
+pse: complementaire
+themes: [environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 08PR12-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime suspendue, en attendant son dégagement : que faire ?
+    verso: |
+      Essayer de **maintenir ses membres inférieurs à l'horizontale** ; si elle coopère, lui demander de le faire elle-même.
+
+  - id: 08PR12-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime décrochée après une suspension, consciente : que fais-je ?
+    verso: |
+      • **Allongée horizontale** ;
+      • **desserrer le harnais** ;
+      • **lésions associées** (chute, électrisation) ;
+      • **oxygène** si nécessaire ;
+      • **lutter contre l'hypothermie** ;
+      • **avis médical**, **surveiller**.

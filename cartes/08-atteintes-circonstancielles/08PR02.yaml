@@ -1,0 +1,102 @@
+code: 08PR02
+titre: Noyade
+page: 273
+date: 07-2026
+pse: 1
+themes: [environnement, arret-cardiaque]
+commentaire: "Passages surlignés : secouriste isolé (5 cycles), compressions thoraciques (maj)."
+cartes:
+  - id: 08PR02-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime en train de se noyer, proche de la berge : comment la secourir sans me mettre en danger ?
+    verso: |
+      • **Alerter** les secours spécialisés ;
+      • **éviter d'entrer dans l'eau** ;
+      • **lui parler** et lui **envoyer un objet** (bouée, bâton, corde, vêtement).
+      Si je dois entrer dans l'eau : avec un **dispositif de flottaison**, **jamais seul**, **jamais tête la première**.
+
+  - id: 08PR02-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime de noyade : faut-il immobiliser le rachis avant de la sortir de l'eau ?
+    verso: |
+      **Non**, la **sortir rapidement** : une lésion du rachis est **très peu probable**. En arrêt cardiaque : **le plus vite possible**, en limitant la **flexion-extension du cou**.
+
+  - id: 08PR02-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Noyade, je suis seul, la victime est en arrêt cardiaque : que fais-je avant d'aller alerter ?
+    verso: |
+      **Cinq cycles de RCP** avant de quitter la victime.
+
+  - id: 08PR02-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Noyade en arrêt cardiaque : quand puis-je débuter les compressions thoraciques ?
+    verso: |
+      **Seulement hors de l'eau** : **sur terre** ou **dans une embarcation**.
+
+  - id: 08PR02-005
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime de noyade : faut-il faire des tapes dans le dos ou des compressions abdominales pour vider l'eau ?
+    verso: |
+      **Non, jamais** : ces manœuvres sont **dangereuses** (régurgitation, inhalation, lésions) et **retardent la RCP**.
+      <i>La quantité d'eau inhalée est en général faible.</i>
+
+  - id: 08PR02-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime de noyade avec de la **mousse aux lèvres** : que fais-je ?
+    verso: |
+      **Ne pas insister pour l'enlever** : très fréquente, elle **ne gêne pas la ventilation**.
+
+  - id: 08PR02-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Noyade en arrêt cardiaque : quelles adaptations pour l'oxygène et la défibrillation ?
+    verso: |
+      • **Oxygène** : **rapide**, **systématique**, **15 l/min**, tant que dure l'arrêt et sans SpO2 fiable ;
+      • **défibrillation** : **sécher le thorax** avant de poser les électrodes.
+
+  - id: 08PR02-008
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime de noyade sortie de l'eau : que fais-je dans tous les cas ?
+    verso: |
+      • **Déshabiller** sans mobilisation intempestive ;
+      • **sécher sans friction** ;
+      • **couvertures**, **à l'abri du vent** ;
+      • **bilan** et **surveillance**.
+
+  - id: 08PR02-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      RCP d'une victime de noyade : elle régurgite et cela gêne la ventilation. Que fais-je ?
+    verso: |
+      La **tourner immédiatement sur le côté** (d'un bloc si lésion cervicale suspectée), **retirer les débris** avec les doigts, puis **aspirer**.
+
+  - id: 08PR02-010
+    type: basique
+    niveau: approfondi
+    recto: |
+      Noyade : dans quels rares cas les sauveteurs spécialisés immobilisent-ils le rachis avant la sortie de l'eau ?
+    verso: |
+      **Plongeon**, ou **accident de sport nautique** avec des **signes d'atteinte du rachis**, ou victime **impossible à examiner**.

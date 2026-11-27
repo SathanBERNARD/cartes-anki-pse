@@ -1,0 +1,28 @@
+code: 08PR16
+titre: Victimes d’avalanche
+page: 320
+date: 11-2021
+pse: complementaire
+themes: [environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 08PR16-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Dégagement de la tête d'une victime d'avalanche : que repérer et noter ?
+    verso: |
+      La présence ou non d'une **poche d'air** devant les voies aériennes ; l'**heure d'ensevelissement** et l'**heure de dégagement** de la tête.
+
+  - id: 08PR16-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime d'avalanche dégagée : que fais-je ?
+    verso: |
+      • **Stabiliser le rachis cervical** ;
+      • **libérer les voies aériennes** ;
+      • **oxygène** si nécessaire ;
+      • bilan des **lésions traumatiques** ;
+      • **réchauffer** (conduite hypothermie) ;
+      • **rassurer**.

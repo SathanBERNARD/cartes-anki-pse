@@ -1,0 +1,36 @@
+code: 08PR17
+titre: Accidents liés à la foudre
+page: 322
+date: 11-2021
+pse: complementaire
+themes: [environnement, securite]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 08PR17-001
+    type: basique
+    niveau: approfondi
+    tags: [prio::vitale]
+    recto: |
+      Risque de foudre persistant pendant l'intervention : quelles règles de sécurité ?
+    verso: |
+      • **Casque** ;
+      • **plus de 3 m** entre individus ;
+      • **petits pas** ;
+      • radios et téléphones **au fond du sac** ;
+      • **s'éloigner** des arêtes, sommets, **arbres isolés** ; éviter les clairières.
+
+  - id: 08PR17-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Risque de foudre élevé : quelle position adopter ?
+    verso: |
+      **Assis en boule** sur un sac ou une corde, **délesté du matériel métallique**.
+
+  - id: 08PR17-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime foudroyée avec des troubles de la sensibilité ou de la motricité : quelle conduite ?
+    verso: |
+      Celle du **traumatisme du dos et du cou** (impossible de savoir si le déficit vient de la foudre ou d'une chute).

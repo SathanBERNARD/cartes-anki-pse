@@ -1,0 +1,74 @@
+code: 08AC02
+titre: Noyade
+page: 271
+date: 07-2026
+pse: 1
+themes: [environnement, detresse]
+commentaire: "Passages surlignés : états de la victime aux autres regards, facteurs de gravité (maj)."
+cartes:
+  - id: 08AC02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Noyade : quelle différence entre **submersion** et **immersion** ?
+    verso: |
+      • **Submersion** : le **visage est recouvert** d'eau → **asphyxie** et **arrêt cardiaque** en quelques minutes ;
+      • **immersion** : corps dans l'eau, **tête au-dessus** (gilet de sauvetage) → la victime devient rapidement **hypotherme**.
+
+  - id: 08AC02-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Noyade : quelle est la conséquence majeure, et qu'est-ce qui conditionne le devenir de la victime ?
+    verso: |
+      L'**hypoxie** ; sa **durée** est le facteur essentiel du devenir.
+
+  - id: 08AC02-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Noyade : dans quels états peut se trouver la victime lors des autres regards ?
+    verso: |
+      1. **Consciente**, **fatiguée**, **froide**, souvent **angoissée** ;
+      2. **consciente** avec une **détresse respiratoire** (vomissements, frissons, toux persistante) ;
+      3. **a perdu connaissance**, détresse respiratoire **sans arrêt** de la respiration ;
+      4. **arrêt cardiaque**.
+      <i>Communément appelés stades 1 à 4.</i>
+
+  - id: 08AC02-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Noyade : quels facteurs de gravité prendre en compte au bilan ?
+    verso: |
+      Le **temps passé dans l'eau**, l'**âge** et les **antécédents**.
+
+  - id: 08AC02-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime de noyade consciente qui **tousse de façon persistante** : que signifie cette toux ?
+    verso: |
+      Un **passage d'eau dans les poumons**.
+
+  - id: 08AC02-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Noyade : quels risques en plus de l'hypoxie ?
+    verso: |
+      • **Régurgitations** et **inhalation** de liquide gastrique ;
+      • **hypothermie**, toujours rapide (surtout nourrisson et enfant) ;
+      • **arrêt cardiaque**, le plus souvent **d'origine respiratoire** ;
+      • **traumatisme** (nuque, crâne).
+
+  - id: 08AC02-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Noyade : quels facteurs peuvent la faciliter ?
+    verso: |
+      **Hypothermie**, **hypoglycémie**, **alcool** ou **toxiques**.

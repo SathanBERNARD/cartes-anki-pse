@@ -1,0 +1,72 @@
+code: 08FT03
+titre: Techniques de refroidissement d’une victime
+page: 292
+date: 07-2026
+pse: 2
+themes: [environnement]
+commentaire: "Date surlignée dans le sommaire : maj automatique."
+cartes:
+  - id: 08FT03-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      **Refroidissement passif** : comment le réaliser ?
+    verso: |
+      • **Soustraire à la cause** ;
+      • installer dans un **endroit frais** (climatisé si possible) ;
+      • **retirer les vêtements superflus** (garder les sous-vêtements) ;
+      • **limiter tout effort**.
+
+  - id: 08FT03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      **Refroidissement actif simple** : quels moyens ?
+    verso: |
+      • **Pulvériser de l'eau** à température ambiante ;
+      • **ventiler** (courant d'air, ventilateur) ;
+      • **linges imbibés d'eau froide** ;
+      • **glace sans contact direct** : aines, aisselles, tête, nuque.
+
+  - id: 08FT03-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      **Refroidissement actif avancé** : comment le réaliser ?
+    verso: |
+      **Immerger tout le corps** dans un bain d'eau **la plus froide possible**, **tête hors de l'eau**, en **remuant l'eau** activement.
+
+  - id: 08FT03-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Refroidissement par immersion : quelles victimes ne peuvent **pas** être immergées ?
+    verso: |
+      **Seulement** celles en **arrêt cardiaque** ou qui **convulsent**.
+
+  - id: 08FT03-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Coup de chaleur, victime qui a **perdu connaissance** et **respire normalement** : peut-on la refroidir activement ?
+    verso: |
+      **Oui, en urgence**, avec une **surveillance permanente** des voies aériennes et de la ventilation.
+      <i>Le refroidissement lui permet souvent de redevenir consciente rapidement.</i>
+
+  - id: 08FT03-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Refroidissement actif avancé sans baignoire : comment improviser ?
+    verso: |
+      **Bâche plastique** avec eau et glace (en faisant osciller), **petite piscine** pour enfants, baignoire de la personne, glace chez un voisin ou au bar, **renforts**.
+
+  - id: 08FT03-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pourquoi remuer l'eau autour de la victime pendant l'immersion ?
+    verso: |
+      Pour **favoriser les échanges thermiques** et **éviter une brûlure** par la glace restée au contact de la peau.

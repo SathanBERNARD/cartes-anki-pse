@@ -1,0 +1,24 @@
+code: 08AC13
+titre: Compression de membre
+page: 317
+date: 06-2018
+pse: complementaire
+themes: [trauma, environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 08AC13-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Compression de membre : à partir de quand est-elle dite **prolongée** ?
+    verso: |
+      **Plus de deux heures** (« crush syndrome », syndrome des ensevelis).
+
+  - id: 08AC13-002
+    type: basique
+    niveau: approfondi
+    tags: [prio::vitale]
+    recto: |
+      Compression prolongée de membre : quel danger au moment de la levée de la compression ?
+    verso: |
+      Les **déchets toxiques** accumulés passent dans tout l'organisme : **arrêt cardiaque** ou **détresse circulatoire** brutale, puis atteinte des **reins**. D'où un **traitement médical avant la levée** de la compression.

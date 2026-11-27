@@ -1,0 +1,56 @@
+code: 08PR01
+titre: Accident électrique
+page: 270
+date: 12-2023
+pse: 2
+themes: [environnement, securite]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 08PR01-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime électrisée encore au contact d'un fil ou d'un appareil sous tension : que fais-je ?
+    verso: |
+      • **Ne pas l'approcher ni la toucher** avant d'être **certain que le courant est coupé** ;
+      • **faire écarter** les personnes présentes ;
+      • **couper le courant** (débrancher) ou le **faire couper** par une personne qualifiée.
+
+  - id: 08PR01-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale, forme::situation]
+    recto: |
+      Une voiture est en contact avec une ligne électrique tombée. Que fais-je ?
+    verso: |
+      **Ne pas m'approcher** du véhicule, et **ordonner aux occupants de rester dedans** tant que le service compétent n'a pas confirmé que la ligne est **hors tension**.
+      <i>Le véhicule est isolé de la terre par ses pneumatiques.</i>
+
+  - id: 08PR01-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime frappée par la **foudre** : puis-je la toucher ?
+    verso: |
+      **Oui**, on peut **s'approcher et manipuler** une victime frappée par la foudre.
+
+  - id: 08PR01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Accident électrique, courant coupé : que fais-je ensuite ?
+    verso: |
+      • **Enlever les vêtements en combustion** et les **chaussures** ;
+      • détresse vitale : conduite à tenir adaptée ;
+      • brûlures : conduite **brûlure thermique et électrique** ;
+      • **rechercher les lésions** de contraction musculaire ou de projection ;
+      • **avis médical** (préciser une **grossesse**).
+
+  - id: 08PR01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Électrisation avec brûlure : pourquoi appliquer à la fois la conduite brûlure thermique et brûlure électrique ?
+    verso: |
+      L'**arc ou le flash** provoque une **brûlure thermique** au point de contact ; la **traversée du courant** provoque des **lésions internes**.

@@ -1,0 +1,48 @@
+code: 08FT01
+titre: Soin au cordon ombilical
+page: 285
+date: 12-2022
+pse: 2
+themes: [accouchement]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 08FT01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Cordon ombilical : quand le clamper et le couper ?
+    verso: |
+      **Après la 1re minute de vie** ; parfois **pendant l'accouchement** en cas de **circulaire serré** du cordon. Nouveau-né en détresse : **dès que possible**.
+
+  - id: 08FT01-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Section du cordon : où poser les clamps, et où couper ?
+    verso: |
+      1er clamp à **10 à 15 cm de l'ombilic** ; vider le cordon sur **3 à 5 cm** ; 2e clamp ; couper **uniquement entre les deux clamps**.
+
+  - id: 08FT01-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pourquoi poser le premier clamp suffisamment loin de l'ombilic ?
+    verso: |
+      Pour **ne pas pincer une partie d'intestin**.
+
+  - id: 08FT01-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Section du cordon : quelle règle absolue, et comment juger son efficacité ?
+    verso: |
+      **Ne jamais tirer sur le cordon.** **Pas de saignement** après la section.
+
+  - id: 08FT01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Circulaire du cordon impossible à libérer : comment sectionner ?
+    verso: |
+      Clamps **plus rapprochés**, section **prudente**, les **doigts du secouriste en protection** entre le cordon et le nouveau-né.

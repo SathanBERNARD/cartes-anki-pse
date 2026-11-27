@@ -1,0 +1,23 @@
+code: 08PR14
+titre: Victimes d’explosion
+page: 316
+date: 06-2018
+pse: complementaire
+themes: [environnement, nombreuses-victimes]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 08PR14-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Explosion, quelques victimes : pour qui transmettre un bilan ?
+    verso: |
+      **Systématiquement** pour **toute personne exposée** à l'effet de souffle.
+
+  - id: 08PR14-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Explosion : les protections respiratoires des secours protègent-elles du risque respiratoire lié à l'explosion ?
+    verso: |
+      **Non.**

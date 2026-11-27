@@ -1,0 +1,47 @@
+code: 08AC03
+titre: Accidents liés à la plongée
+page: 275
+date: 06-2018
+pse: complementaire
+themes: [environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné. Physiopathologie détaillée non reprise."
+cartes:
+  - id: 08AC03-001
+    type: basique
+    niveau: approfondi
+    tags: [prio::vitale]
+    recto: |
+      Plongeur qui présente une manifestation inhabituelle **le lendemain matin** de sa plongée : à quoi penser ?
+    verso: |
+      À un **accident de plongée** : toute manifestation inhabituelle **pendant, juste après ou dans les 24 heures** qui suivent une plongée en est un.
+
+  - id: 08AC03-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accidents de plongée : quels grands types ?
+    verso: |
+      • **Barotraumatiques** (surpression : oreille, **surpression pulmonaire**) ;
+      • **de désaturation** (décompression : bulles d'azote) ;
+      • **toxiques** (narcose, gaz polluants) ;
+      • **apnée après hyperventilation** (perte de connaissance, noyade).
+
+  - id: 08AC03-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accident de plongée : de quoi la victime consciente peut-elle se plaindre ?
+    verso: |
+      • **Maux de tête**, **vertiges** ;
+      • **fourmillements**, engourdissement des membres ;
+      • **douleurs** de la poitrine, du dos, des **articulations** ;
+      • **picotements** sous la peau ;
+      • **crampes**.
+
+  - id: 08AC03-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accident de plongée : que peut-on trouver à la palpation, à la base du cou ?
+    verso: |
+      De l'**air sous la peau** (emphysème sous-cutané).

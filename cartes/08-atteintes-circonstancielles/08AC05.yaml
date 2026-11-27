@@ -1,0 +1,88 @@
+code: 08AC05
+titre: Affections liées à la chaleur
+page: 289
+date: 07-2026
+pse: 2
+themes: [environnement]
+commentaire: "Passages surlignés : personnes sensibles, facteurs aggravants, risques, signes, insolation, coup de chaleur (maj)."
+cartes:
+  - id: 08AC05-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      **Coup de chaleur** : quelle définition ?
+    verso: |
+      **Température corporelle > 40 °C** et **troubles neurologiques**, évoluant vers une **détresse vitale** (troubles circulatoires). C'est la forme la plus grave.
+
+  - id: 08AC05-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale, forme::situation]
+    recto: |
+      Coureur pendant une course, **confus**, démarche instable : à quoi penser, même si la température ambiante n'est pas élevée ?
+    verso: |
+      À un **coup de chaleur** (hyperthermie maligne d'effort) : **effort physique** avec **trouble neurologique**, **quelle que soit la température ambiante**.
+      <i>Les signes neurologiques peuvent précéder la température élevée.</i>
+
+  - id: 08AC05-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      **Insolation** : quels signes ?
+    verso: |
+      **Impression de chaleur**, **céphalées**, parfois **vertiges**, **peau rouge**, **température ≤ 40 °C**.
+
+  - id: 08AC05-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Affections liées à la chaleur : quelles personnes y sont particulièrement sensibles ?
+    verso: |
+      Les **personnes âgées** et les **nourrissons**, surtout avec des **maladies chroniques**.
+
+  - id: 08AC05-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Affections liées à la chaleur : quels **signes neurologiques** rechercher ?
+    verso: |
+      **Confusion**, **désorientation**, **délire**, **troubles du comportement** (prostration, agressivité, agitation), **perte de connaissance**, **convulsions**.
+
+  - id: 08AC05-006
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Affections liées à la chaleur : quels signes cutanés ?
+    verso: |
+      **Peau chaude, rouge**, avec ou sans sueurs, **hémorragie sous-cutanée** puis extériorisée, **température > 37,5 °C**.
+
+  - id: 08AC05-007
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Affections liées à la chaleur : quels facteurs les aggravent ?
+    verso: |
+      La **durée de l'exposition** et les **vêtements contraignants** qui empêchent l'évaporation de la sueur. Certains **traitements** ou **toxiques** les favorisent.
+
+  - id: 08AC05-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Affections liées à la chaleur : dans quels cas demander un avis médical ?
+    verso: |
+      En cas d'**épuisement** et de **coup de chaleur**.
+
+  - id: 08AC05-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime qui ne présente que des **crampes** après un effort à la chaleur : comment nommer ce cas ?
+    verso: |
+      **Crampes liées à la chaleur**.

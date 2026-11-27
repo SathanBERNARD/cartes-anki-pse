@@ -1,0 +1,45 @@
+code: 08AC12
+titre: Victimes d’explosion
+page: 314
+date: 06-2018
+pse: complementaire
+themes: [environnement, nombreuses-victimes]
+commentaire: "Fiche sans pastille (complémentaire). Passage surligné : sécurité de tous, personne apparemment indemne (maj)."
+cartes:
+  - id: 08AC12-001
+    type: basique
+    niveau: approfondi
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Personne exposée à une explosion, **apparemment indemne**, qui ne se plaint de rien : que fais-je ?
+    verso: |
+      La considérer comme **suspecte de blast** : **bilan**, **surveillance**, **examen systématique par un médecin**.
+      <i>Les lésions peuvent se révéler plus de 24 heures après (détresse respiratoire secondaire).</i>
+
+  - id: 08AC12-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Explosion : quels sont les quatre mécanismes de blast ?
+    verso: |
+      • **Primaire** : l'**onde de choc** ;
+      • **secondaire** : **projection de matériaux** sur la victime ;
+      • **tertiaire** : **projection de la victime** ;
+      • **quaternaire** : **brûlures**, **intoxications**, traumatisme psychologique.
+
+  - id: 08AC12-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime d'explosion : quels signes auditifs sont révélateurs d'un blast ?
+    verso: |
+      **Bourdonnement d'oreille**, **saignement du conduit auditif**, **surdité**.
+
+  - id: 08AC12-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Blast primaire aérien : quels organes touche-t-il ?
+    verso: |
+      Plutôt les **organes creux** : **tympans**, **larynx**, **poumons**, organes creux de l'**abdomen**.

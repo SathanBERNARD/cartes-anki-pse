@@ -1,0 +1,28 @@
+code: 08PR15
+titre: Compression de membre
+page: 318
+date: 06-2018
+pse: complementaire
+themes: [trauma, environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 08PR15-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Compression de membre : que fais-je ?
+    verso: |
+      • **Évaluer la durée** de compression ;
+      • regards et gestes adaptés ;
+      • **bilan** pour avis médical ;
+      • **protéger** (froid, chaleur, projections) ;
+      • **rassurer** ;
+      • **surveiller**.
+
+  - id: 08PR15-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Compression de membre, sans avis ni équipe médicale possible (situation exceptionnelle) : quand poser un garrot ?
+    verso: |
+      Si la compression dure **plus de quatre heures**, ou pour une **hémorragie externe non accessible**. Puis **dégager la victime** dans tous les cas.

@@ -1,0 +1,60 @@
+code: 08AC01
+titre: Accident électrique
+page: 268
+date: 06-2018
+pse: 2
+themes: [environnement]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 08AC01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      **Électrisation** et **électrocution** : quelle différence ?
+    verso: |
+      • **Électrisation** : ensemble des lésions dues au **passage du courant** dans le corps ;
+      • **électrocution** : électrisation **mortelle**, immédiatement ou très précocement.
+
+  - id: 08AC01-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Accident électrique : quelles conséquences possibles ?
+    verso: |
+      • **Perte de connaissance** ;
+      • **arrêt de la respiration** (tétanisation des muscles respiratoires) ;
+      • **arrêt cardiaque** (fibrillation ventriculaire) ;
+      • **brûlure thermique** (flash, arc) ;
+      • **brûlure électrique interne**, seuls les **points d'entrée et de sortie** étant visibles ;
+      • **traumatismes**, surtout du **rachis cervical** (projection).
+
+  - id: 08AC01-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime d'un accident électrique qui ne présente aucun signe : un avis médical est-il utile ?
+    verso: |
+      **Oui, indispensable** : des **manifestations secondaires** peuvent apparaître.
+
+  - id: 08AC01-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accident électrique : que provoquent surtout la **haute tension** et la **basse tension** ?
+    verso: |
+      • **Haute tension** (≥ 1000 V) : **brûlures profondes** et **traumatismes** ;
+      • **basse tension** (< 1000 V) : surtout **fibrillation ventriculaire**.
+      <i>On dit que les hauts voltages « brûlent » et les faibles voltages « tuent ».</i>
+
+  - id: 08AC01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accident électrique : que rechercher systématiquement au bilan ?
+    verso: |
+      • Les **points d'entrée et de sortie** du courant ;
+      • une **grossesse** (risque pour le fœtus) ;
+      • les **traumatismes** d'une chute ou d'une projection.
+      <i>Le liquide amniotique est un excellent conducteur électrique.</i>

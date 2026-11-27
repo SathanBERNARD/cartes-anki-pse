@@ -1,0 +1,69 @@
+code: 08AC04
+titre: Accouchement inopiné
+page: 279
+date: 12-2023
+pse: 2
+themes: [accouchement]
+commentaire: "Passages surlignés ponctuels (étapes, rupture de la poche des eaux) : seuls les passages complets reçoivent maj."
+cartes:
+  - id: 08AC04-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Accouchement : quelles sont les trois étapes ?
+    verso: |
+      1. Le **travail** (contractions, ouverture du col, perte des eaux) ;
+      2. l'**expulsion** du nouveau-né ;
+      3. la **délivrance** (placenta), en général **20 à 30 minutes** après la naissance.
+
+  - id: 08AC04-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Femme enceinte : quels signes font penser à un **accouchement imminent** ?
+    verso: |
+      • **Rupture de la poche des eaux** ;
+      • **envie irrépressible de pousser** ;
+      • **tête du nouveau-né visible à la vulve**.
+
+  - id: 08AC04-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Contractions d'un début de travail : comment les reconnaître ?
+    verso: |
+      **Régulières** en fréquence et en intensité, en général **douloureuses** ; main posée sur le ventre, il **devient très dur puis se relâche**. Elles deviennent **de plus en plus rapprochées**.
+
+  - id: 08AC04-004
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Rupture de la poche des eaux : quelle couleur normale du liquide, et peut-elle précéder les contractions ?
+    verso: |
+      Liquide normalement **clair**. **Oui**, elle peut survenir **avant le début du travail**, sans aucune contraction.
+
+  - id: 08AC04-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accouchement : quelles présentations du nouveau-né exposent à des complications ?
+    verso: |
+      La présentation **par le siège** ou **par l'épaule** (la normale est **tête en avant**).
+
+  - id: 08AC04-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accouchement **prématuré** : à partir de quand parle-t-on d'accouchement normal ?
+    verso: |
+      Normal entre **37 et 41 semaines** d'aménorrhée ; **avant 37** : **prématuré**.
+
+  - id: 08AC04-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accouchement inopiné : quelles causes ?
+    verso: |
+      **Antécédents d'accouchement rapide** ou inopiné, **grossesse mal ou non suivie**, **multiparité**.

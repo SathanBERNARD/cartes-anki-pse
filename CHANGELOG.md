@@ -16,6 +16,7 @@ Pour chaque version, signaler en particulier :
 - Chapitre 05 Urgences vitales : 37 fiches, LOGI 03 à 07.
 - Chapitre 06 Malaises et affections spécifiques : 17 fiches, LOGI 08 et 12.
 - Chapitre 07 Traumatismes : 36 fiches, LOGI 09 à 11.
+- Chapitre 08 Atteintes circonstancielles et environnementales : 35 fiches (dont 14 complémentaires), LOGI 13.
 
 ### Modifié
 - **Chapitre test réécrit de zéro** à partir du référentiel et de la ligne éditoriale revue (89 cartes, identifiants renumérotés, jamais publiés) :

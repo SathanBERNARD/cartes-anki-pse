@@ -1,0 +1,32 @@
+code: 08AC14
+titre: Victimes d’avalanche
+page: 319
+date: 11-2021
+pse: complementaire
+themes: [environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 08AC14-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Avalanche : quelle est la cause principale de décès ?
+    verso: |
+      L'**asphyxie**.
+
+  - id: 08AC14-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime ensevelie sous une avalanche : à quelle vitesse se refroidit-elle ?
+    verso: |
+      Environ **3 degrés par heure**.
+
+  - id: 08AC14-003
+    type: basique
+    niveau: approfondi
+    tags: [prio::vitale]
+    recto: |
+      Victime d'avalanche **rigide** : est-ce un signe de mort certaine ?
+    verso: |
+      **Non** : chez l'hypotherme, la **rigidité n'est pas un critère de mort certaine**.

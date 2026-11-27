@@ -1,0 +1,148 @@
+code: 08PR04
+titre: Accouchement inopiné
+page: 281
+date: 07-2026
+pse: 2
+themes: [accouchement]
+commentaire: "Passages surlignés : bilan, poussée, position, dégagement, délivrance, massage utérin (maj)."
+cartes:
+  - id: 08PR04-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Femme enceinte, accouchement pas encore eu lieu : dans quelle position l'installer ?
+    verso: |
+      **Sur le côté**, de préférence **gauche**. L'installation **sur le dos est à proscrire**.
+
+  - id: 08PR04-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Accouchement à venir, 4e regard : que recueillir sur **ce qui se passe maintenant** ?
+    verso: |
+      • **Contractions** : heure de début, durée, intervalle ;
+      • **perte des eaux** : heure, **couleur** du liquide ;
+      • **perte de sang** ;
+      • sent-elle le **bébé bouger** ?
+
+  - id: 08PR04-014
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Accouchement à venir, 4e regard : que recueillir sur **la grossesse** ?
+    verso: |
+      • **Date et lieu prévus** de l'accouchement ;
+      • grossesse **suivie** ou non, **problèmes** (diabète, hypertension…) ;
+      • grossesse **simple ou multiple** ;
+      • accouchement prévu (**voie basse ou césarienne**), **présentation** ;
+      • **accouchements antérieurs**.
+
+  - id: 08PR04-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Accouchement à venir : à quelle condition le réaliser sur place ?
+    verso: |
+      Si le **transport ne peut pas être réalisé**, **après avis médical**. Sinon : brancard, **sur le côté**, **ceinturée**, transport.
+
+  - id: 08PR04-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Accouchement sur place : à partir de quand faire pousser la parturiente ?
+    verso: |
+      • Quand le **haut du crâne** du nouveau-né **apparaît à la vulve** ;
+      • quand elle ressent un **besoin irrépressible de pousser**.
+
+  - id: 08PR04-005
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Accouchement : la **moitié de la tête** du nouveau-né est sortie. Que fais-je ?
+    verso: |
+      **Cesser de faire pousser**, laisser l'expulsion se terminer naturellement en **ralentissant la sortie de la tête** d'une main.
+      <i>Pour éviter les déchirures du périnée.</i>
+
+  - id: 08PR04-006
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Accouchement : la tête est sortie mais **ne tourne pas**. Que fais-je ?
+    verso: |
+      **Arrêter la poussée** et **vérifier s'il y a un circulaire du cordon** autour du cou ; s'il y en a un, le **dégager**.
+
+  - id: 08PR04-007
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Sortie du nouveau-né : quelle règle absolue ?
+    verso: |
+      **Ne jamais tirer sur l'enfant.** Le **soutenir** avec les mains sous lui, **fermement** (il est très glissant).
+
+  - id: 08PR04-008
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Délivrance sans équipe médicale : que fais-je ?
+    verso: |
+      • Laisser sortir le placenta **sans tirer** dessus ni sur le cordon, **en faisant pousser** ;
+      • **recueillir le placenta** et l'emmener à l'hôpital ;
+      • **massage utérin** ;
+      • **pansement absorbant** ;
+      • **surveiller** l'absence d'**hémorragie**.
+
+  - id: 08PR04-009
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Le placenta n'est **toujours pas sorti 30 minutes** après la naissance : que fais-je ?
+    verso: |
+      Un **massage utérin**, pour prévenir une hémorragie.
+
+  - id: 08PR04-010
+    type: basique
+    niveau: essentiel
+    recto: |
+      Arrivée sur place, l'accouchement a déjà eu lieu : que fais-je ?
+    verso: |
+      **Bilan simultané** de la mère et du nouveau-né, **heure de naissance**, **avis médical** avec les deux bilans, **prise en charge du nouveau-né**.
+
+  - id: 08PR04-011
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accouchement sur place : quel matériel préparer ?
+    verso: |
+      • **Protection** contre les projections (gants, masque, lunettes) ;
+      • **serviettes** propres et sèches ;
+      • **récipient** pour liquides et placenta ;
+      • matériel de **réanimation du nouveau-né** (oxygène, insufflateur pédiatrique, aspirateur, oxymètre).
+
+  - id: 08PR04-012
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Parturiente en position demi-assise : comment l'installer et l'aider pendant la poussée ?
+    verso: |
+      **Fesses légèrement au-delà du bord** du lit ou du brancard, cuisses fléchies ; pendant la poussée, elle **attrape ses cuisses** et les **hyper-fléchit sur l'abdomen**.
+
+  - id: 08PR04-013
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Expulsion : comment sortent les épaules, et que fais-je pendant ce temps ?
+    verso: |
+      L'une **après l'autre** (antérieure puis postérieure) ; je **maintiens la tête**.

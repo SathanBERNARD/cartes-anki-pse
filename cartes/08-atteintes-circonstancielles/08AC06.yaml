@@ -1,0 +1,90 @@
+code: 08AC06
+titre: Hypothermie
+page: 294
+date: 06-2018
+pse: 2
+themes: [environnement]
+commentaire: "Passage surligné isolé (« hémorragie ou ») ; classification lue en colonnes."
+cartes:
+  - id: 08AC06-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Hypothermie accidentelle : quelle définition ?
+    verso: |
+      Une chute involontaire de la température corporelle **au-dessous de 35 °C**.
+
+  - id: 08AC06-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime de traumatisme ou de brûlure grave, sans froid important autour : l'hypothermie la menace-t-elle ?
+    verso: |
+      **Oui** : l'hypothermie menace **toute victime d'un traumatisme ou d'une brûlure grave**, et peut aussi venir d'une **hémorragie**.
+
+  - id: 08AC06-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime en hypothermie qui **ne frissonne plus** : est-ce rassurant ?
+    verso: |
+      **Non** : la disparition du frisson signe l'**épuisement** de l'organisme (hypothermie modérée, sévère ou grave).
+
+  - id: 08AC06-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Hypothermie sévère : pourquoi mobiliser la victime avec une grande prudence ?
+    verso: |
+      Toute **mobilisation** peut déclencher des **troubles du rythme**, voire un **arrêt cardiaque**.
+
+  - id: 08AC06-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hypothermie : quels sont les quatre stades et leurs températures ?
+    verso: |
+      • **Légère** : 35 à 32 °C ;
+      • **modérée** : 32 à 28 °C ;
+      • **sévère** : 28 à 24 °C ;
+      • **grave** : < 24 °C.
+
+  - id: 08AC06-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hypothermie **légère** : quels signes ?
+    verso: |
+      Victime **consciente**, respiration et pouls **rapides**, **frissons permanents**, **peau froide**.
+
+  - id: 08AC06-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hypothermie **modérée** : quels signes ?
+    verso: |
+      **Délire**, **hallucinations**, **troubles de la conscience** ; respiration et pouls **ralentis** ; **plus de frissons**, **rigidité musculaire** modérée.
+
+  - id: 08AC06-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hypothermie **sévère**, puis **grave** : quels signes ?
+    verso: |
+      • **Sévère** : **perte de connaissance**, pouls difficile à percevoir, respiration et pouls lents, **rigidité importante** ;
+      • **grave** : **arrêt cardiaque apparent**.
+
+  - id: 08AC06-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hypothermie : quels facteurs favorisants ?
+    verso: |
+      • **Âge** : enfant, personne âgée ; origine de **pays chauds** ;
+      • **état** : maladie, fatigue, alimentation insuffisante ;
+      • **alcool**, tabac, drogues, médicaments ;
+      • **transpiration** ;
+      • **immobilité**, **immersion**.

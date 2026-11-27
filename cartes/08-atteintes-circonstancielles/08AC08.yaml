@@ -1,0 +1,69 @@
+code: 08AC08
+titre: Intoxications
+page: 301
+date: 09-2019
+pse: 2
+themes: [environnement, securite]
+commentaire: "Passage surligné : sécurité de tous, renforts si environnement toxique (maj)."
+cartes:
+  - id: 08AC08-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Intoxication : par quelles voies le toxique pénètre-t-il ?
+    verso: |
+      **Ingestion**, **inhalation**, **injection** (plaie), **absorption** à travers la peau saine.
+
+  - id: 08AC08-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Environnement toxique : quels indices au 1er regard ?
+    verso: |
+      • **Nuage** visible ;
+      • **odeur** forte, désagréable ou irritante ;
+      • **plusieurs personnes** avec les **mêmes signes** ;
+      • **animaux** malades ou morts.
+
+  - id: 08AC08-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Environnement toxique : pourquoi la sécurité des intervenants est-elle une priorité ?
+    verso: |
+      Ils peuvent entrer en contact avec le toxique **sans le savoir** : certains gaz mortels sont **inodores et invisibles** (**monoxyde de carbone**).
+
+  - id: 08AC08-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Intoxication par ingestion suspectée : que rechercher au 1er regard ?
+    verso: |
+      • **Boîtes de médicaments vides** ;
+      • **flacons suspects** (pictogrammes de danger) ;
+      • **bouteilles d'alcool** ;
+      • une **lettre d'adieu** ;
+      • **plantes** ou **fruits toxiques** (enfants).
+
+  - id: 08AC08-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Intoxication : quels principes de l'action de secours ?
+    verso: |
+      • **Identifier** le toxique ;
+      • **sécurité de tous** ;
+      • **renforts** si l'environnement est toxique ;
+      • lutter contre une **détresse vitale** ;
+      • **avis médical**.
+
+  - id: 08AC08-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Intoxication : quels signes à l'examen peuvent évoquer une consommation de drogues ?
+    verso: |
+      **Patchs médicamenteux** sur la peau (quelle que soit leur localisation), **traces de piqûres**, **scarifications**, **cicatrices**.

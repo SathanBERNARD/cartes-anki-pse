@@ -1,0 +1,24 @@
+code: 08PR10
+titre: Intoxication en environnement toxique
+page: 304
+date: 09-2014
+pse: 2
+themes: [environnement, securite]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 08PR10-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Intoxication en environnement toxique : que fais-je d'abord ?
+    verso: |
+      **Me protéger** : **rester à distance**, si nécessaire **supprimer la cause** ou **aérer** ; puis **soustraire la victime** au plus vite.
+
+  - id: 08PR10-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Environnement toxique, quelques victimes : où réaliser le bilan et les gestes ?
+    verso: |
+      **À distance de l'atmosphère toxique**, en demandant des **moyens spécialisés** si nécessaire.

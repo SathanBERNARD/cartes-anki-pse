@@ -1,0 +1,53 @@
+code: 08FT02
+titre: Massage utérin
+page: 287
+date: 07-2026
+pse: 2
+themes: [accouchement, hemorragie]
+commentaire: "Date surlignée dans le sommaire : maj automatique. « Un message utérin » (coquille du référentiel) lu « massage »."
+cartes:
+  - id: 08FT02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Massage utérin : à quoi sert-il ?
+    verso: |
+      À **prévenir ou réduire les hémorragies extériorisées** immédiatement **après l'accouchement**.
+      <i>Le saignement vient le plus souvent d'un manque de tonicité de l'utérus ; le massage stimule ses contractions.</i>
+
+  - id: 08FT02-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Massage utérin : comment le réaliser ?
+    verso: |
+      • Expliquer le geste ;
+      • **tranche de la main au niveau du nombril**, paume vers les pieds ;
+      • **pression douce de 5 à 8 cm** vers l'arrière et le bas pour percevoir le **fond de l'utérus** ;
+      • **mouvements circulaires** doux, comme pour former une boule.
+
+  - id: 08FT02-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Massage utérin : combien de temps et à quel rythme ?
+    verso: |
+      • **Sans hémorragie** : **1 minute toutes les 10 minutes** ;
+      • **avec hémorragie** : **en continu**.
+
+  - id: 08FT02-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Massage utérin : la mère refuse que je le fasse. Que proposer ?
+    verso: |
+      Qu'elle **le fasse elle-même** : mouvement circulaire ferme avec le **talon de la main**, **sous le nombril**. En cas d'hémorragie, il est préférable que le secouriste le fasse.
+
+  - id: 08FT02-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Massage utérin : que prévenir avant, et que peut-on proposer à la mère en même temps ?
+    verso: |
+      Le geste est **très douloureux** : l'en informer. On peut laisser le **nouveau-né peau à peau**, et proposer de le **mettre au sein**.

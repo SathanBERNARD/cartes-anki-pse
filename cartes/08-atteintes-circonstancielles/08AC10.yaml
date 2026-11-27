@@ -1,0 +1,39 @@
+code: 08AC10
+titre: Syndrome de suspension
+page: 309
+date: 06-2018
+pse: complementaire
+themes: [environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 08AC10-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Syndrome de suspension : quelle définition ?
+    verso: |
+      Les manifestations chez une victime **suspendue, immobile, verticale**, pendant **plus de 5 minutes**.
+
+  - id: 08AC10-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime suspendue dans son harnais : quels signes peuvent annoncer une perte de connaissance ?
+    verso: |
+      **Étourdissement**, **fatigue intense** ou malaise, **nausées**, **tremblements** des membres, **angoisse**, **troubles visuels**.
+
+  - id: 08AC10-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Syndrome de suspension : quelles informations rechercher ?
+    verso: |
+      **Nature du harnais**, **position** pendant la suspension, **durée** de suspension, **hauteur de chute**.
+
+  - id: 08AC10-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime dégagée après une suspension : pourquoi la surveiller attentivement ?
+    verso: |
+      L'**aggravation** peut être **rapide et brutale** après le dégagement.

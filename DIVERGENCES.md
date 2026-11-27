@@ -12,6 +12,9 @@ La préface des logigrammes l'indique : **les Références techniques nationales
 | LOGI 11 (p. 14), « Application froid » | 07PR07 | Froid seulement en l'absence de fracture | Froid **sauf fracture ouverte** | Pas de carte LOGI ; 07PR07-001 suit le référentiel |
 | LOGI 11 (p. 14), tableau « Restriction » | 07AC08 (p. 240) | Blocs de tête, collier cervical, **MID** | Restriction : **dispositif cervical** (collier, blocs de tête). Le MID relève de l'immobilisation | 07AC08-003 suit le référentiel |
 | LOGI 09 (p. 12), « Liquide sous pression » | 07PR02 (p. 207) | Se renseigner → **pansement stérile humidifié** | Recueillir produit et pression, **demander un avis médical** | LOGI09-008 ne cite que le renseignement |
+| LOGI 13 (p. 16), « Noyade » | 08PR02 (p. 273) | « Sécher **en frictionnant** » | « sécher prudemment et **sans friction** » | Pas de carte LOGI ; 08PR02-008 suit le référentiel |
+| LOGI 13 (p. 16), « Intoxications », opiacés | 08PR09 (p. 303) | FR < 12 → oxygène ; **FR < 6 et > 14 ans → naloxone** ; « 1 injection toutes les 3 min » | FR < 12 **ou** perte de connaissance → oxygène, patchs, avis, **naloxone** (14 ans et plus), renouvelée **au bout de 2 à 3 min** ; **FR < 6 → ventilation artificielle** | Pas de carte LOGI ; 08PR09-003 à 005 suivent le référentiel |
+| LOGI 13 (p. 16), pastilles des encadrés | Chapitre 08 | Accouchement, soin au cordon : **PSE1** ; noyade, plongée, gelures, explosion, compression : **PSE2** ; pendaison : **OPT** | Accouchement, cordon, pendaison : **PSE2** ; noyade : **PSE1** ; plongée, gelures, explosion, compression, suspension, avalanche, foudre : **sans pastille** (complémentaire) | Les tags `PSE::` suivent les pastilles du référentiel |
 
 ## Contenus présents uniquement dans les logigrammes
 
@@ -32,6 +35,9 @@ La préface des logigrammes l'indique : **les Références techniques nationales
 
 | Fiche | Texte | Remarque |
 |---|---|---|
+| 08FT02 (p. 287) | « Un message utérin est indiqué… » | « massage » |
+| 08AC05 (p. 290) | Coup de chaleur : « effort physique **prolongé (< 30 min)** » | « prolongé » et « moins de 30 min » se contredisent. La carte 08AC05-002 parle seulement d'« effort physique » |
+| 08PR02 (p. 273) | Immobilisation avant la sortie de l'eau : « plongeon en **eau profonde** » | Même tournure qu'en 07AC08. La carte 08PR02-010 écrit seulement « plongeon » |
 | 07AC08 (p. 239) | « chute sur la tête (plongeon en eau profonde) » | Probablement « peu profonde ». La carte 07AC08-005 écrit seulement « (plongeon) » |
 | 04FT13 (p. 99) | « < 60 mg/dl ou < 3,3 mmol/ml ou < 0,6 g/l » | « mmol/ml » est probablement « mmol/l ». La carte cite 60 mg/dl et 0,6 g/l, et « 3,3 mmol » sans unité de volume |
 

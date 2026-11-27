@@ -1,0 +1,36 @@
+code: 08PR13
+titre: Pendaison, strangulation
+page: 313
+date: 12-2022
+pse: 2
+themes: [environnement, trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 08PR13-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime pendue : que fais-je ?
+    verso: |
+      • **Soutenir** la victime, en me faisant aider ;
+      • **desserrer et enlever rapidement** ce qui serre le cou ;
+      • **allonger au sol** en limitant les mouvements du **rachis cervical** ;
+      • **bilan** en **stabilisant le rachis**.
+
+  - id: 08PR13-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Pendaison : que faire des objets (corde nouée…) ?
+    verso: |
+      **Ne pas les détruire, jeter ou déplacer** plus que nécessaire.
+      <i>Ils peuvent servir de preuve aux forces de l'ordre.</i>
+
+  - id: 08PR13-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pendaison sans détresse vitale : que fais-je ?
+    verso: |
+      **Compléter le bilan** en **stabilisant la tête**, **avis médical**, **immobilisation** du rachis si nécessaire, **surveiller**, **forces de l'ordre** si nécessaire.

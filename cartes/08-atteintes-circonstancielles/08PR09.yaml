@@ -1,0 +1,85 @@
+code: 08PR09
+titre: Intoxications
+page: 303
+date: 07-2026
+pse: 2
+themes: [environnement, detresse]
+commentaire: "Passages surlignés : surveillance de la ventilation, naloxone en arrêt cardiaque (maj)."
+cartes:
+  - id: 08PR09-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Intoxication par ingestion : que fais-je ?
+    verso: |
+      • **2e et 3e regards**, gestes adaptés ;
+      • 4e regard : **circonstances**, **toxique**, **dose**, **heure** ; **emballages** et flacons ;
+      • **ne pas faire vomir ni boire** ;
+      • **bilan**, **surveiller**.
+
+  - id: 08PR09-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Quels signes caractéristiques d'une intoxication aux **opiacés ou opioïdes** ?
+    verso: |
+      **Dépression respiratoire**, **troubles de la conscience** et **myosis**.
+
+  - id: 08PR09-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Intoxication aux opiacés avec FR < 12/min ou perte de connaissance : que fais-je ?
+    verso: |
+      • **Oxygène** ;
+      • **retirer les patchs** ;
+      • **avis médical** ;
+      • **naloxone intranasale** (1 pulvérisation dans une narine) si disponible, **14 ans et plus** ;
+      • **surveiller la ventilation** en permanence.
+
+  - id: 08PR09-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Naloxone intranasale : l'état ne s'améliore pas ou les signes réapparaissent. Que fais-je ?
+    verso: |
+      **Renouveler** l'administration **au bout de 2 à 3 minutes**.
+
+  - id: 08PR09-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Intoxication aux opiacés : la FR tombe sous 6/min. Que fais-je ?
+    verso: |
+      Une **ventilation artificielle**.
+
+  - id: 08PR09-006
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Intoxication aux opiacés en **arrêt cardiaque** : quand donner la naloxone ?
+    verso: |
+      **Après avoir débuté la réanimation.**
+
+  - id: 08PR09-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Naloxone intranasale : pourquoi pas avant 14 ans ?
+    verso: |
+      Sa **sécurité** et son **efficacité** chez les moins de 14 ans **n'ont pas été établies**.
+
+  - id: 08PR09-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Projection d'un toxique sur la peau, **sans brûlure** : que fais-je ?
+    verso: |
+      Appliquer la **procédure de l'entreprise** (ou de la fiche de données de sécurité), ou celle communiquée par les **services de secours** lors du bilan. Avec brûlure : conduite **brûlure chimique**.

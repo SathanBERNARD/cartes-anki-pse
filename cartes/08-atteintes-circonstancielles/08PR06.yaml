@@ -1,0 +1,72 @@
+code: 08PR06
+titre: Affections liées à la chaleur
+page: 291
+date: 07-2026
+pse: 2
+themes: [environnement]
+commentaire: "Passages surlignés : refroidissement passif, simple, avancé ; position d'attente (maj)."
+cartes:
+  - id: 08PR06-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Affection liée à la chaleur : quel refroidissement **dans tous les cas** ?
+    verso: |
+      Un **refroidissement passif**.
+
+  - id: 08PR06-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Affection liée à la chaleur : quel type de refroidissement pour une **insolation**, et pour un **coup de chaleur** ?
+    verso: |
+      • **Insolation** : refroidissement **actif simple**, selon les moyens ;
+      • **coup de chaleur** : refroidissement **actif avancé** (tout mettre en œuvre pour l'obtenir).
+
+  - id: 08PR06-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Coup de chaleur : jusqu'à quand poursuivre le refroidissement actif ?
+    verso: |
+      Jusqu'à la **disparition des signes neurologiques** et une **température < 39 °C** ; si elle ne peut pas être mesurée, **pendant 15 minutes**.
+
+  - id: 08PR06-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Coup de chaleur : que fais-je en plus du refroidissement ?
+    verso: |
+      **Surveiller** les signes de détresse vitale et la **température**, et **transmettre le bilan sans délai**.
+
+  - id: 08PR06-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Affection liée à la chaleur sans détresse vitale : que fais-je ?
+    verso: |
+      **Position d'attente**, et **réhydrater** : eau, ou mieux un liquide avec **glucides et sels minéraux** (jus de fruits), **sauf vomissements**.
+
+  - id: 08PR06-006
+    type: basique
+    niveau: approfondi
+    tags: [prio::vitale]
+    recto: |
+      Coup de chaleur, victime sortie du bain froid : que faire avant de la mettre debout ?
+    verso: |
+      Un **bilan complet**.
+      <i>Elle peut présenter une hypotension, aggravée en position debout, jusqu'au désamorçage cardiaque.</i>
+
+  - id: 08PR06-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      **Crampe** liée à la chaleur : que fais-je ?
+    verso: |
+      Éventuellement de la **glace**, des **étirements doux**, des **massages** ; **ne pas reprendre l'activité** avant l'arrêt complet des signes.

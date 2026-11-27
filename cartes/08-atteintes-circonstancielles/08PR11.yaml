@@ -1,0 +1,125 @@
+code: 08PR11
+titre: Piqûres et morsures
+page: 307
+date: 07-2026
+pse: 2
+themes: [environnement, plaie]
+commentaire: "Passages surlignés : méduses (eau de mer, sable, chaud), tique (maj). Rattachement : LOGI09 (cases PSE2)."
+cartes:
+  - id: 08PR11-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Piqûre ou morsure : quand transmettre un bilan **en urgence** ?
+    verso: |
+      Si la victime présente une **détresse vitale**, ou a **déjà fait une réaction allergique grave** dans ces circonstances (œdème de Quincke, choc allergique).
+
+  - id: 08PR11-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Piqûre d'abeille : que fais-je ?
+    verso: |
+      • **Retirer le dard** au plus vite (pince à écharde), **sans écraser la poche à venin** ;
+      • **bilan en urgence** si piqûre **bouche ou gorge**, ou victime **allergique** ;
+      • **retirer bagues, bracelets** (main) ;
+      • **froid** ;
+      • aider la victime **allergique** à **s'injecter son traitement**.
+
+  - id: 08PR11-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Piqûre de guêpe **dans la bouche** : que fais-je en plus de l'alerte ?
+    verso: |
+      Faire **sucer de la glace**.
+
+  - id: 08PR11-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Piqûre de **méduse** : que fais-je ?
+    verso: |
+      1. **Rincer à l'eau de mer** ;
+      2. **enlever les filaments**, main gantée ;
+      3. si la douleur persiste : **sable**, puis **racler sans frotter** avec une carte rigide ;
+      4. **appliquer du chaud** jusqu'à disparition de la douleur.
+
+  - id: 08PR11-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Piqûre de méduse : pourquoi rincer à l'eau de mer plutôt qu'à l'eau douce ?
+    verso: |
+      L'**eau douce peut activer** les cellules urticantes (**nématocystes**).
+
+  - id: 08PR11-006
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Morsure de serpent : que ne faut-il **jamais** faire ?
+    verso: |
+      **Aspirer** le venin (bouche ou appareil), ou **injecter du sérum antivenimeux**.
+
+  - id: 08PR11-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Morsure de serpent : que fais-je ?
+    verso: |
+      • **Allonger**, **calmer**, **rassurer** ;
+      • **ne pas mobiliser** le membre ;
+      • **retirer bagues, bracelets** ;
+      • **laver sans frotter** ;
+      • **pansement** ;
+      • **bilan**, **surveiller**.
+
+  - id: 08PR11-008
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Morsure de **tique** : que fais-je ?
+    verso: |
+      • **Retirer immédiatement** l'animal (**tire-tique** ou **pince à épiler**) ;
+      • **chercher d'autres tiques** ;
+      • conseiller de **consulter vite** si **rougeur** ou **éruption**.
+
+  - id: 08PR11-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Piqûre de **vive** ou de **rascasse** : que fais-je ?
+    verso: |
+      Placer la zone dans l'**eau chaude** pendant **au moins 30 minutes** ; avis médical si nécessaire.
+
+  - id: 08PR11-010
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Méduse : quelle chaleur appliquer ?
+    verso: |
+      **Compresses chaudes** ou eau **aussi chaude que possible (40 à 45 °C)**, en restant tolérable ; à défaut, du **froid**.
+
+  - id: 08PR11-011
+    type: basique
+    niveau: approfondi
+    recto: |
+      Piqûre d'insecte : quand conseiller de consulter un médecin ?
+    verso: |
+      Si la **douleur** ou le **gonflement persiste**, ou si la **rougeur s'étend**.
+
+  - id: 08PR11-012
+    type: basique
+    niveau: approfondi
+    recto: |
+      Morsure de serpent exotique ou importé : à qui demander la conduite à tenir ?
+    verso: |
+      Au **centre antipoison** ou au **SAMU** (la conduite de la fiche vise les serpents européens).

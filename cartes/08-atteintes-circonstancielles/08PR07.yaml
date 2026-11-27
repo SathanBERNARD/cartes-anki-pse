@@ -1,0 +1,78 @@
+code: 08PR07
+titre: Hypothermie
+page: 296
+date: 12-2022
+pse: 2
+themes: [environnement, arret-cardiaque]
+commentaire: "Aucun passage surligné. La fiche renvoie à « Techniques de réchauffement d'une victime », absente du sommaire (voir questions-redaction.md)."
+cartes:
+  - id: 08PR07-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime en hypothermie : comment la soustraire au froid ?
+    verso: |
+      • **À l'abri du vent** ;
+      • dans un **endroit chaud** (refuge, habitation, véhicule, ambulance) ;
+      • **ôter les vêtements**, surtout mouillés, en la mobilisant **délicatement** (les couper si besoin).
+      <i>Risque d'arrêt cardiaque brutal à la mobilisation.</i>
+
+  - id: 08PR07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime hypotherme : combien de temps rechercher les signes de vie, et que faire en cas de doute ?
+    verso: |
+      **Au moins 1 minute** ; en cas de **doute**, **débuter la RCP**.
+
+  - id: 08PR07-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      RCP d'une victime hypotherme sous 30 °C : combien de chocs au maximum ?
+    verso: |
+      **3 défibrillations** tant que la victime n'est pas réchauffée.
+      <i>Un cœur hypotherme peut ne pas réagir à la défibrillation.</i>
+
+  - id: 08PR07-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Hypothermie **modérée ou sévère** : que fais-je ?
+    verso: |
+      • **Allonger**, mobiliser **avec précaution**, sans à-coups ;
+      • **oxygène** ;
+      • **bilan** et **évacuation rapide** ;
+      • **réchauffer** ;
+      • **surveiller** (arrêt cardiaque facile).
+
+  - id: 08PR07-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime consciente en hypothermie : réchauffement passif ou actif ?
+    verso: |
+      • **Légère** (frissons intenses) : réchauffement **passif** ;
+      • **modérée ou sévère** (sans frisson) : réchauffement **actif**.
+
+  - id: 08PR07-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      RCP d'une victime hypotherme : quelles difficultés et précautions ?
+    verso: |
+      • **Rigidité du thorax** : compressions et insufflations plus difficiles ;
+      • **mesurer la température** (thermomètre hypotherme) dès que la RCP est en cours ;
+      • RCP débutée seulement si l'équipe est **en sécurité**.
+
+  - id: 08PR07-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hypothermie **légère** : puis-je mobiliser la victime ?
+    verso: |
+      **Oui**, si je n'ai **pas de moyen de réchauffement**, en attendant des secours complémentaires.

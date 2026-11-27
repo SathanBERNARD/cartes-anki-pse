@@ -1,0 +1,59 @@
+code: 08AC09
+titre: Piqûres et morsures
+page: 305
+date: 09-2019
+pse: 2
+themes: [environnement, plaie]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 08AC09-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Piqûre dans la **bouche ou la gorge** : quel danger ?
+    verso: |
+      Une **détresse respiratoire** : le **gonflement** peut **obstruer les voies aériennes**.
+
+  - id: 08AC09-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      **Morsure humaine** : comment la considérer ?
+    verso: |
+      **Systématiquement comme une plaie grave** : le **risque infectieux** est important.
+
+  - id: 08AC09-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime mordue par un animal susceptible d'avoir la **rage** (animal malade, non capturé, région endémique) : que lui dire ?
+    verso: |
+      Elle doit **obligatoirement** suivre un **traitement médical particulier** : la **consultation médicale est indispensable**.
+
+  - id: 08AC09-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Piqûres et morsures : quels risques ?
+    verso: |
+      • **Hémorragie externe** ;
+      • **infection** (tétanos, rage) ;
+      • **venin** : réactions locales ou **détresses vitales** (réaction allergique grave, venin de serpent exotique) ;
+      • séquelles **fonctionnelles** et **esthétiques**.
+
+  - id: 08AC09-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Comment reconnaître une morsure de serpent ?
+    verso: |
+      **Une ou deux plaies punctiformes**, distantes de **quelques millimètres**.
+
+  - id: 08AC09-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Morsure de chien : quelle obligation ?
+    verso: |
+      La **déclaration en mairie**, quelle que soit la race. L'animal doit être mis en **observation chez un vétérinaire**.

@@ -1,0 +1,60 @@
+code: 08PR08
+titre: Gelures
+page: 300
+date: 06-2018
+pse: complementaire
+themes: [environnement]
+commentaire: "Fiche sans pastille (complémentaire). Aucun passage surligné."
+cartes:
+  - id: 08PR08-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gelures : que fais-je ?
+    verso: |
+      • Mettre à l'abri, **prévenir l'hypothermie** ;
+      • **retirer** gants, bagues, chaussures, **desserrer** les manches ;
+      • **ôter les vêtements mouillés**, **sécher sans frictionner** les zones gelées ;
+      • **bilan** ;
+      • **rhabiller** (vêtements amples, secs, chauds).
+
+  - id: 08PR08-002
+    type: basique
+    niveau: approfondi
+    tags: [prio::vitale]
+    recto: |
+      Gelure : quand ne faut-il **surtout pas** la réchauffer ?
+    verso: |
+      S'il existe le **moindre risque de nouvelle exposition au froid**, ou si l'on est **proche d'une prise en charge médicale**.
+
+  - id: 08PR08-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gelures **mineures** : comment réchauffer les extrémités ?
+    verso: |
+      **Contre la peau du sauveteur** (main, creux de l'aisselle) **pendant 10 minutes**.
+
+  - id: 08PR08-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gelures sévères de moins de 24 h, sans risque de réexposition et sans médecin rapidement : comment réchauffer ?
+    verso: |
+      **Immersion** dans l'eau **entre 37 et 39 °C**, **20 à 30 minutes**, ou jusqu'à ce que la zone soit **rouge ou pourpre** et **souple**. **Jamais au-dessus de 39 °C**, **jamais de chaleur sèche**.
+
+  - id: 08PR08-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gelure réchauffée : des cloques apparaissent. Que fais-je ?
+    verso: |
+      **Pansement de gaze stérile** (et gaze entre les doigts), **ne pas toucher aux cloques**, **éviter tout nouveau refroidissement**, **soins médicaux**.
+
+  - id: 08PR08-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gelures en très haute altitude (> 4000 m) : que faire en plus ?
+    verso: |
+      Administrer de l'**oxygène en inhalation**.

@@ -1,0 +1,23 @@
+code: 08AC11
+titre: Pendaison, strangulation
+page: 312
+date: 09-2021
+pse: 2
+themes: [environnement, trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 08AC11-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Pendaison, strangulation : quelles conséquences de la pression sur le cou ?
+    verso: |
+      Les **voies aériennes** et les **vaisseaux du cou** sont comprimés : **air** vers les poumons et **sang** vers le cerveau **interrompus**. Pendaison : **lésion vertébrale** possible, avec atteinte de la **moelle**.
+
+  - id: 08AC11-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime consciente après une strangulation : quels signes rechercher ?
+    verso: |
+      **Voix rauque**, **difficulté à respirer**, **traces de strangulation**.

@@ -1,0 +1,84 @@
+code: 08PR05
+titre: Prise en charge du nouveau-né à la naissance
+page: 283
+date: 12-2022
+pse: 2
+themes: [accouchement, pediatrie]
+commentaire: "Passage surligné : réchauffer pendant la réanimation."
+cartes:
+  - id: 08PR05-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Nouveau-né qui vient de naître : où le poser, et qu'apprécier ?
+    verso: |
+      **Sur le ventre de sa mère**, sur le côté, **peau contre peau**, tête dégagée. Apprécier son **cri** ou sa **respiration**, et son **tonus**.
+
+  - id: 08PR05-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Quand un nouveau-né n'est-il **pas en bonne santé** ?
+    verso: |
+      S'il **ne respire pas**, **ne crie pas**, n'a **pas une respiration normale**, ou est **hypotonique**. Une **pâleur** doit aussi alerter.
+
+  - id: 08PR05-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Nouveau-né en bonne santé : que fais-je ?
+    verso: |
+      • **Clamper le cordon au minimum après 1 minute** de vie ;
+      • **sécher par tamponnement** (serviette tiède) ;
+      • **envelopper** tête et corps, sauf la face ; **bonnet** ;
+      • **couvrir la mère** ;
+      • **surveiller**.
+
+  - id: 08PR05-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Nouveau-né pas en bonne santé : que fais-je ?
+    verso: |
+      **Avis médical en urgence**, et en même temps :
+      • **clamper le cordon dès que possible** ;
+      • sur une **surface plane** couverte d'un linge ;
+      • **libérer les voies aériennes** (tête neutre, aspiration prudente) ;
+      • si inchangé : **40 insufflations à l'air en 1 minute**.
+
+  - id: 08PR05-005
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Nouveau-né : son état reste inchangé après les insufflations. Que fais-je ?
+    verso: |
+      **RCP avec oxygène**, **sans défibrillateur** : **3 compressions pour 1 insufflation**, à **120/min**. **Réchauffer** pendant la réanimation, **réévaluer toutes les minutes**.
+
+  - id: 08PR05-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Insufflations chez le nouveau-né : le thorax ne se soulève pas après les 5 premières. Que vérifier ?
+    verso: |
+      La **liberté des voies aériennes** et l'**étanchéité du masque**.
+
+  - id: 08PR05-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Nouveau-né, fréquence cardiaque mesurée : que faire selon sa valeur ?
+    verso: |
+      • **< 60/min** : **RCP** avec oxygène, sans DAE ;
+      • **60 à 100/min** : **insufflations à l'air**, sans compressions, FC réévaluée chaque minute ;
+      • **> 100/min** : **surveiller étroitement**.
+
+  - id: 08PR05-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Transport d'un nouveau-né : comment l'installer ?
+    verso: |
+      Dans un **système fermé et fixé** (**incubateur**, **lit-auto**).

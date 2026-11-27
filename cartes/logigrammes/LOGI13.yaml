@@ -1,0 +1,31 @@
+code: LOGI13
+titre: Prendre en charge une atteinte circonstancielle
+page: 16
+date: 07-2026
+pse: 1
+themes: [environnement]
+commentaire: >
+  Page de synthèse : chaque encadré résume une fiche du chapitre 08, déjà en cartes.
+  On ne garde que la règle générale (encadré rouge) et un exemple de placement par
+  regard. Nombreux écarts avec le référentiel (pastilles PSE1/PSE2/OPT, séchage du noyé,
+  naloxone) : voir DIVERGENCES.md. L'en-tête porte deux fois « 2ème regard » (le
+  deuxième est sans doute le 3e).
+cartes:
+  - id: LOGI13-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Atteinte circonstancielle (noyade, électrisation, chaleur…) (logigramme 13) : comment l'intégrer à ma prise en charge ?
+    verso: |
+      **Appliquer la procédure générale**, et **intégrer la variation propre à la situation au bon regard**.
+
+  - id: LOGI13-002
+    type: basique
+    niveau: essentiel
+    pse: 2
+    refs: [08PR01]
+    recto: |
+      Accident électrique (logigramme 13) : que fais-je au **1er regard**, et que recherche-t-on au **4e** ?
+    verso: |
+      • **1er regard** : **sécuriser la zone** ; occupants d'un véhicule exposé : **ne pas en sortir** ;
+      • **4e regard** : **lésions** de **contraction musculaire** ou de **projection**.
