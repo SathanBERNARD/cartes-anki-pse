@@ -1,0 +1,44 @@
+code: LOGI07
+titre: Limiter l'aggravation d'une détresse vitale
+page: 10
+date: 07-2026
+pse: 1
+themes: [detresse, oxygene]
+commentaire: >
+  Les cases « Apprécier / Mesurer » reprennent 05AC07, 05AC08 et 05AC09 : pas de
+  carte en double. Une carte d'orientation par détresse, une pour l'oxygène.
+cartes:
+  - id: LOGI07-001
+    type: basique
+    niveau: essentiel
+    refs: [05PR08, 05PR09, 05PR10]
+    tags: [prio::vitale]
+    recto: |
+      Limiter l'aggravation d'une détresse vitale (logigramme 07) : quelle position et quelles actions pour chaque détresse ?
+    verso: |
+      • **Respiratoire** : position **assise ou demi-assise**, **desserrer les vêtements**, **inhalation d'oxygène** ;
+      • **circulatoire** : position **allongée**, **réchauffer** ;
+      • **neurologique** : position **allongée**.
+      Puis **poursuivre le bilan**, protéger, surveiller conscience et respiration.
+
+  - id: LOGI07-002
+    type: basique
+    niveau: essentiel
+    refs: [05FT01]
+    tags: [prio::vitale]
+    recto: |
+      Inhalation d'oxygène (logigramme 07) : quand démarrer à 15 l/min, puis comment ajuster le débit ?
+    verso: |
+      **15 l/min au MHC** si : détresse vitale avec **SpO2 impossible**, **SpO2 < 94 %**, **SpO2 < 89 %** chez l'insuffisant respiratoire chronique même avec 1 à 2 l/min de plus que son débit habituel, **intoxication au CO**, **accident de plongée**.
+      Puis **diminuer** tant que l'objectif est atteint (94-98 %, IRC 89-94 %) et **augmenter** s'il ne l'est pas.
+
+  - id: LOGI07-003
+    type: basique
+    niveau: approfondi
+    refs: [05FT01]
+    recto: |
+      Inhalation d'oxygène (logigramme 07) : quel dispositif pour quelle plage de débit ?
+    verso: |
+      • **15 à 9 l/min** : **masque haute concentration** ;
+      • **9 à 6 l/min** : **masque simple** ;
+      • **6 à 1 l/min** : **lunettes**.

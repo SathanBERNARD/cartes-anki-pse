@@ -1,0 +1,94 @@
+code: LOGI04
+titre: Libérer les voies aériennes
+page: 7
+date: 07-2026
+pse: 1
+themes: [voies-aeriennes]
+commentaire: >
+  Une carte par embranchement. Les cases « 1 à 5 claques / compressions » et
+  « LVA chez un non traumatisé » reprennent 05PR03 et 04FT04 : pas de carte en
+  double. Retrait du casque : le logigramme simplifie 04FT03 (voir DIVERGENCES.md).
+cartes:
+  - id: LOGI04-001
+    type: basique
+    niveau: essentiel
+    refs: [05PR03]
+    tags: [prio::vitale]
+    recto: |
+      Obstruction des voies aériennes par corps étranger (logigramme 04) : quelle question me poser, et si oui ?
+    verso: |
+      **Tousse ?** oui → **encourager la toux**, **positions d'attente**, puis **poursuivre l'intervention**.
+
+  - id: LOGI04-002
+    type: basique
+    niveau: essentiel
+    refs: [05PR03]
+    tags: [prio::vitale]
+    recto: |
+      Obstruction (logigramme 04), la victime **ne tousse pas** ou sa toux est **inefficace** : quelle question me poser, et où mène chaque réponse ?
+    verso: |
+      **Perte de connaissance ?**
+      • oui → **réanimer** ;
+      • non → **1 à 5 claques dans le dos** et **1 à 5 compressions**, en alternance, puis réévaluer la toux.
+
+  - id: LOGI04-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Libérer les voies aériennes (logigramme 04), **œdème de Quincke** : quelle question me poser, et si non ?
+    verso: |
+      **Demande son traitement ?** oui → **aide à la prise de médicaments** ; non → **détresse respiratoire**.
+
+  - id: LOGI04-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Œdème de Quincke (logigramme 04), aide à la prise de médicaments faite : « amélioration ? » Où mène chaque réponse ?
+    verso: |
+      • oui → **positions d'attente** ;
+      • non dans les **5 minutes**, ou **récidive** → **nouvelle aide à la prise de médicaments** ;
+      • non → **détresse respiratoire**.
+
+  - id: LOGI04-005
+    type: basique
+    niveau: essentiel
+    refs: [04FT01, 04FT02]
+    recto: |
+      Libérer les voies aériennes (logigramme 04), **victime sur le ventre** : quelle technique ?
+    verso: |
+      • **Isolé** ou **non traumatique** → **retournement à un secouriste** ;
+      • **traumatique** → **retournement à deux secouristes**.
+      Pour pouvoir examiner et pratiquer les gestes.
+
+  - id: LOGI04-006
+    type: basique
+    niveau: essentiel
+    refs: [04FT03]
+    recto: |
+      Libérer les voies aériennes (logigramme 04), **victime casquée** : quelle technique ?
+    verso: |
+      • **Isolé** → **retrait du casque à 1** ;
+      • **en équipe** → **retrait du casque à 2**.
+      Référentiel : à un secouriste, seulement si la victime a perdu connaissance et sans renfort immédiat.
+
+  - id: LOGI04-007
+    type: basique
+    niveau: essentiel
+    refs: [04FT04, 04FT05, 04FT06]
+    tags: [prio::vitale]
+    recto: |
+      Libérer les voies aériennes (logigramme 04), **perte de connaissance** : quelles questions me poser, et quelle LVA pour chaque réponse ?
+    verso: |
+      **Assise ?** oui → **LVA chez une victime assise**.
+      Sinon, **traumatisme du rachis ?**
+      • oui → **LVA par élévation du menton** ;
+      • non → **LVA chez un non traumatisé** (bascule prudente ; position neutre chez le nourrisson).
+
+  - id: LOGI04-008
+    type: basique
+    niveau: essentiel
+    refs: [05FT15]
+    recto: |
+      Libérer les voies aériennes (logigramme 04), après la LVA : quelle question me poser, et si oui ?
+    verso: |
+      **Voies aériennes encombrées ?** oui → **aspiration de mucosités**. Puis **poursuivre l'intervention**.

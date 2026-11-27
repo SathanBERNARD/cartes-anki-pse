@@ -4,6 +4,8 @@ La préface des logigrammes l'indique : **les Références techniques nationales
 
 | Logigramme | Fiche(s) | Ce que dit le logigramme | Ce que dit le référentiel | Cartes concernées |
 |---|---|---|---|---|
+| LOGI 05 (p. 8), fréquences d'insufflation | 05PR04 (p. 139) | Adulte 10, enfant 20, nourrisson 30, nouveau-né 40 insufflations/min | Adulte et enfant **10**, nourrisson **20**, nouveau-né **30** insufflations/min | Pas de carte LOGI sur ces fréquences ; 05PR04-008 suit le référentiel |
+| LOGI 04 (p. 7), retrait du casque | 04FT03 (p. 76) | Isolé → retrait du casque à 1 | À un secouriste : seulement si la victime a perdu connaissance, geste exceptionnel sans renfort immédiat | LOGI04-006 rappelle la règle du référentiel |
 | LOGI 03 (p. 6), encadré « Bouche » | 05PR02 (p. 119), tableau 13 | Si la victime ne supporte pas la position allongée ou en cas de détresse respiratoire : position **assise** | Position **demi-assise** | 05PR02-003 suit le référentiel (demi-assise) |
 
 ## Contenus présents uniquement dans les logigrammes

@@ -1,0 +1,41 @@
+code: LOGI06
+titre: Maintenir les voies aériennes libres
+page: 9
+date: 07-2026
+pse: 1
+themes: [voies-aeriennes]
+commentaire: "Une carte par embranchement. Conforme à 05PR06."
+cartes:
+  - id: LOGI06-001
+    type: basique
+    niveau: essentiel
+    refs: [05PR06]
+    tags: [prio::vitale]
+    recto: |
+      Signes d'une perte de connaissance (logigramme 06) : quelle question me poser, et où mène chaque réponse ?
+    verso: |
+      **Origine de la perte de connaissance ?**
+      • **connue et non traumatique** → **PLS à 1** ;
+      • **inconnue ou traumatique** → **maintenir allongé**, **stabiliser le rachis cervical**, **LVA par élévation du menton**, poursuivre, puis **avis médical**.
+
+  - id: LOGI06-002
+    type: basique
+    niveau: essentiel
+    refs: [05PR06, 05FT17]
+    themes: [trauma]
+    recto: |
+      Perte de connaissance d'origine inconnue ou traumatique (logigramme 06) : selon l'avis médical, que fais-je ?
+    verso: |
+      • **PLS à 2** si le médecin l'indique ;
+      • **maintenir allongé** si le médecin le demande.
+
+  - id: LOGI06-003
+    type: basique
+    niveau: essentiel
+    refs: [05PR06]
+    recto: |
+      Maintenir les voies aériennes libres (logigramme 06), victime installée : quelles questions me poser ensuite ?
+    verso: |
+      • **Voies aériennes encombrées ?** oui → **aspirer les sécrétions** ;
+      • **nécessité d'oxygène ?** oui → **inhalation d'oxygène** ;
+      • puis **protéger** du froid, de la chaleur, des intempéries, et **surveiller** conscience et respiration.

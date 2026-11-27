@@ -1,0 +1,101 @@
+code: LOGI05
+titre: Réanimer une victime
+page: 8
+date: 07-2026
+pse: 1
+themes: [arret-cardiaque]
+commentaire: >
+  Une carte par embranchement. Fréquences d'insufflation : le logigramme indique
+  adulte 10, enfant 20, nourrisson 30, nouveau-né 40 par minute, alors que
+  05PR04 indique adulte et enfant 10, nourrisson 20, nouveau-né 30. Le référentiel
+  fait foi : pas de carte sur ces fréquences ici (voir DIVERGENCES.md).
+  Branches « intoxication aux opiacés » et « nouveau-né » : pastille PSE2.
+cartes:
+  - id: LOGI05-001
+    type: basique
+    niveau: essentiel
+    refs: [05PR04, 05FT10]
+    tags: [prio::vitale]
+    recto: |
+      Réanimer (logigramme 05), signes d'arrêt cardiaque chez un **adulte** : quel cycle, et quoi d'autre ?
+    verso: |
+      **30 compressions** (2 mains) / **2 insufflations**, **oxygène 15 l/min**, **pose du défibrillateur**.
+
+  - id: LOGI05-002
+    type: basique
+    niveau: essentiel
+    refs: [05PR04, 05FT10]
+    themes: [pediatrie]
+    tags: [prio::vitale]
+    recto: |
+      Réanimer (logigramme 05), signes d'arrêt cardiaque chez un **enfant** ou un **nourrisson** : quel cycle, et quoi d'autre ?
+    verso: |
+      **15 compressions** (enfant : **1 main** ; nourrisson : **2 pouces**) / **2 insufflations**, **oxygène 15 l/min**, **pose du défibrillateur** (adapté à l'enfant).
+
+  - id: LOGI05-003
+    type: basique
+    niveau: essentiel
+    pse: 2
+    refs: ["08PR05"]
+    themes: [pediatrie, accouchement]
+    tags: [prio::vitale]
+    recto: |
+      Réanimer (logigramme 05), signes d'arrêt cardiaque chez un **nouveau-né à la naissance** : quel cycle ?
+    verso: |
+      **3 compressions** (**2 pouces**) / **1 insufflation**, et **oxygène 15 l/min**.
+
+  - id: LOGI05-004
+    type: basique
+    niveau: essentiel
+    pse: 2
+    refs: ["08PR09"]
+    tags: [prio::vitale]
+    recto: |
+      Réanimer (logigramme 05), cycles en cours : quelle question me poser, et si oui ?
+    verso: |
+      **Intoxication aux opiacés ou opioïdes ?** oui → **administrer de la naloxone**.
+
+  - id: LOGI05-005
+    type: basique
+    niveau: essentiel
+    refs: [05PR04]
+    tags: [prio::vitale]
+    recto: |
+      Réanimer (logigramme 05) : « signes de récupération ? » Où mène chaque réponse ?
+    verso: |
+      • oui → **évaluer les fonctions vitales** : **surveillance constante** de la conscience et de la ventilation, **garder la victime sur le dos**, **prêt à reprendre la RCP** ;
+      • non → **pouls présent** (si prise de pouls) ? oui → **continuer les insufflations** ; non → **reprendre la réanimation**.
+
+  - id: LOGI05-006
+    type: basique
+    niveau: approfondi
+    pse: 2
+    refs: ["08PR09", 05FT11]
+    recto: |
+      Absence de respiration pouvant précéder la réanimation (logigramme 05), **intoxication aux opiacés** : que fais-je si la respiration est inférieure à 6/min ?
+    verso: |
+      **Ventilation artificielle** (orale ou avec matériel), puis rechercher les **signes de récupération** ; sinon, **signes d'arrêt cardiaque**.
+
+  - id: LOGI05-007
+    type: basique
+    niveau: approfondi
+    pse: 2
+    refs: ["08PR05"]
+    themes: [accouchement, pediatrie]
+    recto: |
+      Nouveau-né à la naissance (logigramme 05) : que fais-je d'abord, et si son état reste inchangé ?
+    verso: |
+      **Aspiration de mucosités si nécessaire** ; état inchangé → **ventilation artificielle**.
+
+  - id: LOGI05-008
+    type: basique
+    niveau: essentiel
+    refs: [05PR04, 05FT14, 05FT15]
+    recto: |
+      Réanimer (logigramme 05) : quels rappels pendant toute la réanimation ?
+    verso: |
+      • **Relayer** le massage **toutes les 2 min**, et un **coach RCP** si possible ;
+      • insufflations inefficaces → **vérifier la LVA** ;
+      • **DAE adapté à l'enfant** ;
+      • **limiter les mouvements** du cou et de la tête si traumatisme du rachis suspecté ;
+      • **aspiration** et **canule** si nécessaire.
