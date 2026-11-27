@@ -1,0 +1,172 @@
+code: 07PR08
+titre: Traumatisme du dos et du cou
+page: 241
+date: 12-2023
+pse: 2
+themes: [trauma]
+commentaire: "Passages surlignés ponctuels. Algorithme de la p. 242 (encadrés A à E) lu en colonnes."
+cartes:
+  - id: 07PR08-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Suspicion de lésion du rachis et détresse vitale : qu'est-ce qui passe en premier ?
+    verso: |
+      La **détresse vitale**. L'**immobilisation de la colonne ne doit jamais passer avant** sa prise en charge. Victime consciente : lui demander de **ne pas bouger**.
+
+  - id: 07PR08-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Suspicion de lésion du rachis, sans détresse vitale : que fais-je ?
+    verso: |
+      • Conseiller de **ne faire aucun mouvement** ;
+      • **stabilisation manuelle** de la tête si possible ;
+      • **retirer le casque** s'il est présent ;
+      • **immobilisation complète** si les critères sont réunis ;
+      • **protéger**, **bilan**, **surveiller** (risque d'aggravation brutale après chaque mobilisation).
+
+  - id: 07PR08-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme du rachis : quels signes d'**atteinte de la moelle épinière** rechercher ?
+    verso: |
+      • **Perte ou diminution de la force** ou de la **motricité** des mains ou des pieds ;
+      • **perte ou diminution de la sensibilité** des membres ;
+      • **fourmillements**, **décharges électriques** ;
+      • **perte des urines ou des selles** ;
+      • **érection** chez l'homme.
+
+  - id: 07PR08-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Traumatisme du rachis : quels signes d'**atteinte du rachis** rechercher ?
+    verso: |
+      • **Douleur spontanée** du rachis ;
+      • **douleur à la mobilisation**, à la marche ;
+      • **raideur de la nuque** ;
+      • **douleur à la palpation** prudente ;
+      • **déformation** évidente.
+
+  - id: 07PR08-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Traumatisme du rachis : quand les réponses de la victime sont-elles **non fiables** ?
+    verso: |
+      • **Détresse vitale** ;
+      • **altération de la conscience** ;
+      • **pas de coopération**, **difficultés de communication** ;
+      • **alcool** ou **drogues** ;
+      • **traumatisme sévère** associé (douleur distrayante).
+
+  - id: 07PR08-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Chute : à partir de quelle hauteur est-elle un traumatisme à **haut risque** pour le rachis ?
+    verso: |
+      • **Sur la tête** : **plus de 1 m** (plongeon) ;
+      • **sur les pieds ou les fesses** : **plus de 3 m**.
+
+  - id: 07PR08-016
+    type: basique
+    niveau: essentiel
+    recto: |
+      Accident de voiture : quels éléments en font un traumatisme à **haut risque** pour le rachis ?
+    verso: |
+      • **Grande vitesse** (> 40 km/h avec arrêt brutal, déformation de l'habitacle) ;
+      • **pas de ceinture** ;
+      • **retournement** du véhicule ;
+      • victime **éjectée**.
+
+  - id: 07PR08-017
+    type: basique
+    niveau: essentiel
+    recto: |
+      Hors chutes et accidents de voiture, quels traumatismes sont à **haut risque** pour le rachis ?
+    verso: |
+      • **Véhicules à moteur de loisirs** (jet-ski, quad, kart) ;
+      • **collision avec un 2 roues** ;
+      • **piéton renversé** ;
+      • **chute de cheval**.
+
+  - id: 07PR08-007
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme à haut risque de lésion du rachis, réponses fiables, pas de signe d'atteinte : faut-il immobiliser ?
+    verso: |
+      **Oui** si la victime a **plus de 65 ans** ou des **antécédents à risque** (fracture ou chirurgie de la colonne, ostéoporose). Sinon, pas d'immobilisation du rachis.
+
+  - id: 07PR08-008
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      **Plaie pénétrante isolée** du thorax, du cou ou de la tête : faut-il immobiliser le rachis ?
+    verso: |
+      **Non** : ne pas perdre de temps à immobiliser, l'**évacuation est prioritaire**.
+
+  - id: 07PR08-009
+    type: basique
+    niveau: essentiel
+    recto: |
+      Suspicion de lésion du rachis : quel moyen d'immobilisation privilégier, et quand utiliser le plan dur ?
+    verso: |
+      **En priorité le MID**, laissé en place jusqu'à l'hôpital (blocs de tête possibles). **Exceptionnellement le plan dur** : pas de MID, pas assez de secouristes pour le transfert, et sans contre-indication.
+
+  - id: 07PR08-010
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime suspecte du rachis allongée au sol : quelle technique de relevage ?
+    verso: |
+      **De préférence le brancard cuillère** ; à défaut, un **relevage en pont** ; sinon, **collier cervical** et **plan dur** par roulement au sol, avant le transfert.
+
+  - id: 07PR08-011
+    type: basique
+    niveau: essentiel
+    recto: |
+      Collier cervical : son usage est-il systématique ?
+    verso: |
+      **Non**, il n'est **plus conseillé de façon systématique**. Il sert lors de l'**extraction** ou du **relevage** si la stabilisation manuelle est **difficile ou aléatoire**. Il est **desserré une fois la victime immobilisée** dans le MID, resserré pour une nouvelle mobilisation.
+
+  - id: 07PR08-012
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime **agitée, non coopérante**, qui refuse l'immobilisation : que fais-je ?
+    verso: |
+      **Ne pas l'immobiliser** : la laisser dans la position la plus confortable en essayant de **maintenir la tête dans l'axe à deux mains**, et demander un **avis médical**.
+
+  - id: 07PR08-013
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime très âgée ou avec une **déformation préexistante** de la colonne : comment l'immobiliser ?
+    verso: |
+      En **respectant sa position et sa déformation**, dans la position la plus confortable, **uniquement avec un MID**.
+
+  - id: 07PR08-014
+    type: basique
+    niveau: approfondi
+    themes: [pediatrie]
+    recto: |
+      Enfant suspect de lésion du rachis dans son siège auto (coque intacte) : que faire ?
+    verso: |
+      Le **laisser dans son siège** si possible, et **parfaire l'immobilisation** avec du **rembourrage**. Au sol : **brancard cuillère**, puis **MID** (ou attelle à dépression pour les petits) ; le plan dur est réservé à l'extraction.
+
+  - id: 07PR08-015
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime suspecte du rachis qui se déplace : quand arrêter le mouvement ?
+    verso: |
+      Si une **douleur** ou des **signes d'atteinte du rachis ou de la moelle** apparaissent : **l'arrêter et l'immobiliser**.

@@ -15,6 +15,7 @@ Pour chaque version, signaler en particulier :
 - Chapitre 04 Bilans : 23 fiches, LOGI 00 complet, LOGI 14.
 - Chapitre 05 Urgences vitales : 37 fiches, LOGI 03 à 07.
 - Chapitre 06 Malaises et affections spécifiques : 17 fiches, LOGI 08 et 12.
+- Chapitre 07 Traumatismes : 36 fiches, LOGI 09 à 11.
 
 ### Modifié
 - **Chapitre test réécrit de zéro** à partir du référentiel et de la ligne éditoriale revue (89 cartes, identifiants renumérotés, jamais publiés) :
@@ -26,6 +27,7 @@ Pour chaque version, signaler en particulier :
   - LOGI 03 relu sur un agrandissement : un pansement compressif inefficace renvoie à la compression manuelle (et non directement à « zone garrottable ? ») ;
   - première carte de LOGI 00 (2e regard → hémorragie).
 - `validate.py` avertit quand une réponse compte plus de 7 passages en gras.
+- Journal `Docs/questions-redaction.md` : incertitudes, interprétations et contenus laissés de côté pendant la rédaction.
 - Aperçu de relecture : recto (question) et verso (réponse) dans deux cadres distincts.
 - README : bandeau « travail en cours », bases d'Anki pour les débutants, passage d'un paquet à l'autre.
 - **Quatre paquets** au lieu de deux : `PSE1-essentiel`, `PSE2-essentiel`, `PSE1-complet`, `PSE2-complet`, avec les mêmes GUID.

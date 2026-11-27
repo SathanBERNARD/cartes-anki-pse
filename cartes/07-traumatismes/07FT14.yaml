@@ -1,0 +1,78 @@
+code: 07FT14
+titre: Immobilisation générale sur un plan dur
+page: 253
+date: 11-2021
+pse: 2
+themes: [trauma, materiel, relevage]
+commentaire: "Aucun passage surligné. Techniques détaillées (roulement, victime sur le ventre, debout) gardées en approfondi."
+cartes:
+  - id: 07FT14-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Plan dur : quand l'utiliser ?
+    verso: |
+      • **Extraction** d'une victime d'un endroit difficile d'accès ;
+      • immobilisation du rachis **en l'absence de MID** (avec immobilisateur de tête) ;
+      • allonger une victime suspecte du rachis **retrouvée debout**.
+
+  - id: 07FT14-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime suspecte du rachis, allongée sur le dos : quelle technique pour la transférer sur un dispositif d'immobilisation ?
+    verso: |
+      Le **brancard cuillère** (technique de référence) ; à défaut, le **pont à quatre porteurs** ; en dernier recours, le **roulement au sol à trois secouristes** sur un plan dur.
+
+  - id: 07FT14-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Roulement au sol sur plan dur : qui commande la manœuvre ?
+    verso: |
+      Le **secouriste à la tête**, qui maintient la tête pendant toute la manœuvre.
+
+  - id: 07FT14-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Roulement au sol sur plan dur : où placer les bras de la victime ?
+    verso: |
+      **Paumes des mains sur les cuisses**. **Jamais** le bras du côté du retournement **au-dessus de la tête**.
+      <i>Ce déplacement entraîne un mouvement de la colonne.</i>
+
+  - id: 07FT14-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime suspecte du rachis, debout : qui commande la bascule sur le plan dur ?
+    verso: |
+      Le **secouriste placé derrière** la victime, qui tient le plan dur.
+
+  - id: 07FT14-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Victime casquée retrouvée debout, suspecte du rachis : quand retirer le casque ?
+    verso: |
+      **Une fois allongée** au sol au moyen du plan dur ; la bascule se fait **casque en place**. Poser ensuite le collier si nécessaire.
+
+  - id: 07FT14-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Immobilisation sur plan dur : à quels critères est-elle correcte ?
+    verso: |
+      • **Aucun mouvement spontané de la tête** ;
+      • **axe tête-cou-tronc** maintenu ;
+      • **pas de glissement** (haut, bas, côté) ;
+      • **respiration sans gêne** malgré les sangles ;
+      • aucun signe d'aggravation.
+
+  - id: 07FT14-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      À l'hôpital, qui retire le matériel d'immobilisation ?
+    verso: |
+      **L'hôpital** : la victime est placée sur son brancard **avec son matériel d'immobilisation**.

@@ -1,0 +1,50 @@
+code: LOGI10
+titre: Prendre en charge une brûlure
+page: 13
+date: 07-2026
+pse: 1
+themes: [brulure]
+commentaire: >
+  Peu de cartes : 07PR01 couvre déjà le détail (conditions du refroidissement,
+  vêtements, points de vigilance du bilan). On garde l'enchaînement des cases et la
+  comparaison simple / grave. Cases du logigramme absentes du référentiel, non reprises :
+  « Allonger sur le côté » (ingestion), « Si œil, maintenir l'œil ouvert » (chimique).
+  Le losange d'entrée (consciente + pas de détresse + plus de 30 min) se lit mal :
+  voir DIVERGENCES.md.
+cartes:
+  - id: LOGI10-001
+    type: basique
+    niveau: essentiel
+    refs: [07PR01]
+    recto: |
+      Brûlure thermique **grave** (logigramme 10) : quel enchaînement des actions ?
+    verso: |
+      **Refroidir** (avec **avis médical**) → **ôter les vêtements** → **protéger la brûlure** → **couvrir** → **poursuivre le bilan**.
+
+  - id: LOGI10-002
+    type: basique
+    niveau: essentiel
+    refs: [07PR01]
+    recto: |
+      Refroidir une brûlure : combien de temps si elle est **simple**, et si elle est **grave** ?
+    verso: |
+      • **Simple** : **jusqu'à disparition de la douleur** ;
+      • **grave** : **au moins 10 minutes**, **idéalement 20**, ou **selon les consignes**.
+
+  - id: LOGI10-003
+    type: basique
+    niveau: essentiel
+    refs: [07PR01]
+    recto: |
+      Brûlure **chimique** par projection (logigramme 10) : quel enchaînement des actions ?
+    verso: |
+      **Se protéger** → **rincer la zone atteinte** → **ôter les vêtements** → **poursuivre le bilan**.
+
+  - id: LOGI10-004
+    type: basique
+    niveau: approfondi
+    refs: [07PR01]
+    recto: |
+      Rinçage d'une brûlure chimique : à quoi veiller ?
+    verso: |
+      Que l'**eau de rinçage** ne coule pas sur les **zones non atteintes** (ni sur le secouriste).

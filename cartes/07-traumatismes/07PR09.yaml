@@ -1,0 +1,29 @@
+code: 07PR09
+titre: Traumatisme du crâne
+page: 262
+date: 07-2026
+pse: 2
+themes: [trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07PR09-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme crânien sans détresse vitale apparente : que fais-je ?
+    verso: |
+      • **Tête en position neutre** ;
+      • **retirer le casque** ;
+      • **oxygène** si nécessaire ;
+      • si besoin, **stabiliser ou restreindre** les mouvements du rachis cervical ;
+      • **protéger** (froid, chaleur, intempéries) ;
+      • **bilan**, et **surveiller attentivement** (aggravation brutale).
+
+  - id: 07PR09-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Traumatisme crânien nécessitant l'immobilisation du rachis : que fais-je ?
+    verso: |
+      **Relever** la victime avec la méthode adaptée, puis **immobiliser le rachis** avec le matériel le plus adapté.

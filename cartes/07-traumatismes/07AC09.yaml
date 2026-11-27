@@ -1,0 +1,87 @@
+code: 07AC09
+titre: Traumatisme du crâne
+page: 260
+date: 06-2018
+pse: 2
+themes: [trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07AC09-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Traumatisme crânien sans choc sur un obstacle (arrêt net de la tête) : des lésions cérébrales sont-elles possibles ?
+    verso: |
+      **Oui** : une **décélération brusque** peut léser le cerveau par son **ébranlement contre la boîte crânienne**.
+
+  - id: 07AC09-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme crânien : quels signes de gravité dès le début du bilan ?
+    verso: |
+      • **Perte de connaissance** qui persiste depuis l'accident ;
+      • **troubles de la conscience** (somnolence, confusion, agitation anormale) ;
+      • **convulsions** ;
+      • **asymétrie pupillaire** nette et fixe.
+
+  - id: 07AC09-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Traumatisme crânien : que peut trouver l'examen ?
+    verso: |
+      • **Perte de mémoire des faits** (perte de connaissance passagère) ;
+      • **déficit moteur** ;
+      • **plaie**, **hématome**, **déformation** du crâne ;
+      • **hématome « en lunettes »** ;
+      • **otorragie** ou **épistaxis** ;
+      • lésions associées, surtout **cervicales**.
+
+  - id: 07AC09-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme crânien, victime d'abord parfaitement consciente : quel piège pendant la surveillance ?
+    verso: |
+      L'**intervalle libre** : **troubles de la conscience** ou **perte de connaissance secondaire**, plusieurs minutes à plusieurs heures après l'accident.
+
+  - id: 07AC09-005
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    tags: [prio::vitale]
+    recto: |
+      Enfant tombé de la table à langer (hauteur supérieure à sa taille) : que faire ?
+    verso: |
+      **Suspecter un traumatisme crânien** et demander un **avis médical immédiat**.
+
+  - id: 07AC09-006
+    type: basique
+    niveau: approfondi
+    themes: [pediatrie]
+    recto: |
+      Traumatisme crânien de l'enfant ou du nourrisson : en quoi les signes diffèrent-ils de l'adulte ?
+    verso: |
+      • **Perte de connaissance moins fréquente** ;
+      • **troubles du comportement** (ne joue plus, prostré), souvent vus par l'entourage ;
+      • **pâleur**.
+
+  - id: 07AC09-007
+    type: basique
+    niveau: approfondi
+    themes: [hemorragie]
+    recto: |
+      Traumatisme crânien avec saignement de l'oreille : faut-il comprimer ?
+    verso: |
+      **Non**, la compression manuelle d'une **otorragie** est **inutile**. Vérifier avec une compresse que le sang vient bien de **l'intérieur de l'oreille**.
+
+  - id: 07AC09-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Hématome « en lunettes » après un traumatisme crânien : que peut-il signifier ?
+    verso: |
+      Une **fracture des os de la base du crâne**.

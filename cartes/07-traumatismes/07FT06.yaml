@@ -1,0 +1,43 @@
+code: 07FT06
+titre: Immobilisation d'un membre supérieur au moyen d'écharpes
+page: 227
+date: 09-2014
+pse: 1
+themes: [trauma, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT06-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Écharpes : quelle immobilisation pour quel traumatisme du membre supérieur ?
+    verso: |
+      • **Main, poignet, avant-bras** : **écharpe simple** ;
+      • **bras** : **écharpe simple + contre-écharpe** ;
+      • **épaule** (clavicule, omoplate) : **écharpe oblique**.
+
+  - id: 07FT06-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Immobilisation par écharpes : quand l'utiliser ?
+    verso: |
+      Quand la victime doit être **mobilisée** et qu'il n'y a **pas de moyen plus approprié** (attelle modulable ou à dépression).
+      <i>Une immobilisation qui bloque les articulations au-dessus et au-dessous du traumatisme limite les mouvements, la douleur et les complications.</i>
+
+  - id: 07FT06-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme de l'épaule avec **bras écarté du corps** : que faire, et que ne jamais faire ?
+    verso: |
+      Placer un **rembourrage** (tissu roulé) **entre le bras et le tronc** pour **respecter la déformation**. **Ne jamais tenter de rapprocher le coude du corps.**
+
+  - id: 07FT06-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Écharpe simple : où placer la main, et quelle longueur de base pour l'écharpe ?
+    verso: |
+      La main **légèrement au-dessus du niveau du coude**. Base du triangle : **1,2 m au minimum**.

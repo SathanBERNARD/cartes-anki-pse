@@ -1,0 +1,40 @@
+code: 07FT11
+titre: Maintien de la tête en position neutre
+page: 246
+date: 12-2023
+pse: 1
+themes: [trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT11-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Maintien de la tête en position neutre : quand le réaliser, et jusqu'à quand ?
+    verso: |
+      Dès qu'un **traumatisme de la tête, de la nuque ou du dos** est suspecté, **au moins jusqu'à l'immobilisation du rachis cervical**, en général jusqu'à l'**immobilisation complète**.
+      Il peut être interrompu si la victime, consignée de ne pas bouger, est **allongée à plat dos, calme et coopérante**.
+
+  - id: 07FT11-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Maintien de la tête d'une victime allongée sur le dos : comment le réaliser ?
+    verso: |
+      • **Prévenir** la victime et lui demander de ne pas bouger ;
+      • **à genoux dans l'axe**, **coudes en appui** ;
+      • **mains de chaque côté de la tête** ;
+      • si nécessaire, la **replacer délicatement dans l'axe**, **sans traction**, jusqu'à ce qu'elle **regarde droit devant**.
+
+  - id: 07FT11-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      En ramenant la tête en position neutre : quand interrompre la manœuvre ?
+    verso: |
+      • **Résistance** au déplacement ;
+      • **douleur cervicale** déclenchée ou aggravée ;
+      • **sensations anormales** dans les membres (fourmillements, décharges électriques).
+      Alors, **maintenir la tête dans la position où elle se trouve** en attendant le renfort médical.

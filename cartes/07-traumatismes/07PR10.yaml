@@ -1,0 +1,38 @@
+code: 07PR10
+titre: Traumatisme du bassin
+page: 264
+date: 07-2026
+pse: 2
+themes: [trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07PR10-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme du bassin : que fais-je ?
+    verso: |
+      • **Allongée strictement**, si possible ;
+      • **dénuder le bassin** (en préservant l'intimité) et chercher des lésions, du sang sur les sous-vêtements ;
+      • **contention pelvienne** si signes de **détresse circulatoire** ;
+      • **protéger** au plus vite ;
+      • **bilan** pour avis médical ;
+      • **MID** selon les consignes, **surveiller**.
+
+  - id: 07PR10-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme du bassin avec détresse circulatoire : quand poser la contention pelvienne ?
+    verso: |
+      **Après avis médical**, ou **si l'avis médical ne peut pas être obtenu**.
+
+  - id: 07PR10-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Traumatisme du bassin : quand examiner le bas du dos et les fesses ?
+    verso: |
+      Au cours de la **mobilisation** de la victime (**PLS**, **relevage**, **immobilisation**).

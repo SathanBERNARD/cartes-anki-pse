@@ -1,0 +1,68 @@
+code: LOGI11
+titre: Prendre en charge un traumatisme
+page: 14
+date: 07-2026
+pse: 1
+themes: [trauma]
+commentaire: >
+  Les cases du rachis et du bassin (pastille PSE2) reprennent 07PR08 et 07PR10. Partie
+  membres : peu de cartes, car 07PR07 couvre déjà le détail. Non repris (absent du
+  référentiel ou divergent, voir DIVERGENCES.md) : choix attelle à dépression / modulable
+  selon la déformation, réalignement « si avis impossible à avoir », froid réservé à
+  l'absence de fracture, MID dans la colonne « Restriction ».
+cartes:
+  - id: LOGI11-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    refs: [07PR08, 07PR07]
+    recto: |
+      Traumatisme (logigramme 11) : quelles deux actions avant tout ?
+    verso: |
+      **Traiter toute détresse vitale avant le traumatisme**, et **conseiller de ne pas bouger**.
+
+  - id: LOGI11-002
+    type: basique
+    niveau: essentiel
+    pse: 2
+    refs: [07PR10, 07FT16]
+    recto: |
+      Traumatisme du **bassin** (logigramme 11) : quel enchaînement ?
+    verso: |
+      **Contrôler le bassin** (dénuder) → **détresse circulatoire ?** Si oui, sur consigne du médecin ou si l'avis est impossible : **ceinture pelvienne** → **immobilisation du rachis**.
+
+  - id: LOGI11-003
+    type: basique
+    niveau: essentiel
+    pse: 2
+    refs: [07PR08]
+    recto: |
+      Traumatisme du dos, du cou ou du crâne (logigramme 11) : dans quel ordre se poser les questions sur l'immobilisation du rachis ?
+    verso: |
+      1. Victime **agitée, non coopérative** ?
+      2. **Réponses fiables** (A) ?
+      3. **Signes d'atteinte du rachis** (B) **ou de la moelle** (C) ?
+      4. **Traumatisme à haut risque** (D) ?
+      5. **Plus de 65 ans** ou **antécédents à risque** (E) ?
+
+  - id: LOGI11-004
+    type: basique
+    niveau: essentiel
+    pse: 2
+    refs: [07PR08]
+    recto: |
+      Pas d'immobilisation du rachis, la victime se déplace seule (logigramme 11) : que surveiller, et pour quelle suite ?
+    verso: |
+      Une **aggravation** : si oui, **immobilisation du rachis** ; sinon, **installation dans un vecteur**.
+
+  - id: LOGI11-005
+    type: basique
+    niveau: essentiel
+    pse: 2
+    refs: [07PR08, 07FT13, 07FT14, 07FT15]
+    recto: |
+      Immobilisation du rachis (logigramme 11) : quels moyens selon que l'accès est difficile ou que la victime est au sol ?
+    verso: |
+      • **Accès difficile** : **plan dur**, **ACT** ;
+      • **victime au sol** : **brancard cuillère**, **plan dur**, **relevage à 4** ;
+      • puis, dans les deux cas : **immobilisation dans le MID**.

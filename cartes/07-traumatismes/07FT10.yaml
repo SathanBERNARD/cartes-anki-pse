@@ -1,0 +1,33 @@
+code: 07FT10
+titre: Immobilisation d'un membre inférieur au moyen d'une attelle à traction
+page: 237
+date: 07-2026
+pse: complementaire
+themes: [trauma, materiel]
+commentaire: "Fiche sans pastille (complémentaire)."
+cartes:
+  - id: 07FT10-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Attelle à traction : pour quels traumatismes, et à quelle condition ?
+    verso: |
+      **Cuisse** et **2/3 supérieurs de la jambe**, sur un membre **réaligné**, **à la demande et en présence d'un médecin**.
+
+  - id: 07FT10-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Attelle à traction : quand ne pas l'utiliser ?
+    verso: |
+      • **Les deux membres inférieurs** atteints (préférer le MID) ;
+      • traumatisme de la **cheville** ou du **pied** ;
+      • traumatisme du **bassin** ou du **bas du dos**.
+
+  - id: 07FT10-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Attelle à traction (Donway) : quelle traction en général ?
+    verso: |
+      Celle prescrite par le médecin, en général **15 kg** (aiguille dans la zone verte).

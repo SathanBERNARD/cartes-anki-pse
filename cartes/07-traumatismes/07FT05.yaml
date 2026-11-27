@@ -1,0 +1,49 @@
+code: 07FT05
+titre: Application de froid
+page: 226
+date: 09-2014
+pse: 1
+themes: [trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT05-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Application de froid : chez qui, et pourquoi ?
+    verso: |
+      Victime **consciente** avec un **traumatisme de membre ou d'articulation sans plaie**, ou une **piqûre d'insecte**.
+      <i>Pourquoi : atténuer la douleur et limiter le gonflement.</i>
+
+  - id: 07FT05-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Application de froid : quand est-elle **proscrite** ?
+    verso: |
+      Sur une **plaie**, ou chez une victime qui a **perdu connaissance**.
+
+  - id: 07FT05-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Application de froid : combien de temps, et comment ?
+    verso: |
+      **Le plus tôt possible**, au-delà de la zone douloureuse, **20 minutes au maximum** (moitié moins en cas d'inconfort). Poche d'eau et de glace **sans air**, **enveloppée dans un linge**, ou compresse chimique froide enveloppée.
+
+  - id: 07FT05-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Application de froid : quels signes imposent de l'arrêter immédiatement ?
+    verso: |
+      **Rougeur ou pâleur intense**, **petites cloques**, ou peau **« cartonnée »** au toucher (**gelure**).
+
+  - id: 07FT05-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Poche de glace : pourquoi chasser l'air avant de la fermer ?
+    verso: |
+      L'air est un **excellent isolant** : le chasser **améliore l'efficacité** du froid.

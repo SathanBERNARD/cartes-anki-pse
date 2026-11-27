@@ -1,0 +1,60 @@
+code: 07FT13
+titre: Pose de l’attelle cervico-thoracique
+page: 250
+date: 11-2021
+pse: 2
+themes: [trauma, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT13-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Attelle cervico-thoracique (ACT) : à quoi sert-elle ?
+    verso: |
+      À immobiliser **tête, nuque et dos** d'une victime suspecte du rachis, le plus souvent **assise**, pour son **dégagement** ou son **extraction**. Elle est posée **après un collier cervical**.
+
+  - id: 07FT13-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      ACT : peut-on transporter la victime avec ?
+    verso: |
+      **Non**. Elle est **retirée une fois la victime posée sur le MID**, avant le transport.
+      <i>Sangles serrées, elle limite les mouvements du thorax et peut aggraver une détresse respiratoire.</i>
+
+  - id: 07FT13-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pose de l'ACT : combien de secouristes, et quels rôles ?
+    verso: |
+      **Trois** : un **maintient la tête** à deux mains pendant toute la manœuvre (de préférence derrière), **deux** installent l'ACT de part et d'autre.
+
+  - id: 07FT13-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pose de l'ACT : dans quel ordre attacher les sangles thoraciques ?
+    verso: |
+      Celle **du milieu**, puis l'**inférieure**, puis la **supérieure**.
+
+  - id: 07FT13-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pose de l'ACT : quelles adaptations des sangles selon la victime ?
+    verso: |
+      • **Femme enceinte** (derniers mois) : sangle thoracique **inférieure non serrée** sur l'abdomen ;
+      • **traumatisme du thorax** : sangle **supérieure pas trop serrée** ;
+      • **suspicion de fracture du fémur** : **pas de sangle** sur cette cuisse ;
+      • sangles de cuisses **croisées** seulement sans traumatisme du bassin.
+
+  - id: 07FT13-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pose de l'ACT : que contrôler avant et à la fin ?
+    verso: |
+      La **motricité** et la **sensibilité** de l'extrémité de **chaque membre** (avant, si ce n'a pas été fait au 4e regard).

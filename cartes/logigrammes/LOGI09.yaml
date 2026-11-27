@@ -1,0 +1,109 @@
+code: LOGI09
+titre: Prendre en charge une plaie
+page: 12
+date: 07-2026
+pse: 1
+themes: [plaie]
+commentaire: >
+  Une carte par embranchement, flèches relues sur un agrandissement : thorax, dent et
+  amputation mènent à « Poursuivre bilan » ; abdomen, liquide sous pression, autre
+  localisation et morsures mènent au « Pansement stérile humidifié », puis au bilan.
+  Les cases PSE2 (piqûres, morsures) sont détaillées dans 08PR11 : une seule carte
+  d'orientation ici. La dent est déjà couverte par 07PR02. Écarts avec le référentiel :
+  DIVERGENCES.md.
+cartes:
+  - id: LOGI09-001
+    type: basique
+    niveau: essentiel
+    refs: [07PR02]
+    recto: |
+      Plaie (logigramme 09) : quelle est ma première action, et quelle question me pose-t-elle ?
+    verso: |
+      **Observer la plaie**, et juger sa **gravité** : **simple** ou **grave**.
+
+  - id: LOGI09-002
+    type: basique
+    niveau: essentiel
+    refs: [07PR02]
+    recto: |
+      Plaie **simple** (logigramme 09) : quelles étapes ?
+    verso: |
+      **Nettoyer** la plaie → **sécher le tour** → **pansement** → **avis médical** si pas à jour du vaccin antitétanique ou si infection.
+
+  - id: LOGI09-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    refs: [07PR02, 05PR01]
+    recto: |
+      Plaie **grave** (logigramme 09) : quelle question d'abord, et que faire ensuite ?
+    verso: |
+      **Hémorragie ?** Si oui, **l'arrêter**. Sinon : **ne pas retirer le corps étranger**, puis **position d'attente**.
+
+  - id: LOGI09-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    refs: [07PR02, 07PR05]
+    recto: |
+      Plaie grave du **thorax** (logigramme 09) : que fais-je de la plaie ?
+    verso: |
+      La **laisser à l'air libre** ; si disponible, un **dispositif non occlusif**. Pas de pansement humidifié : **poursuivre le bilan**.
+
+  - id: LOGI09-005
+    type: basique
+    niveau: essentiel
+    refs: [07PR03]
+    recto: |
+      **Amputation ou arrachement** (logigramme 09) : quelles deux actions ?
+    verso: |
+      **Pansement compressif**, **même en l'absence de saignement**, puis **conditionner la partie amputée**.
+
+  - id: LOGI09-006
+    type: basique
+    niveau: essentiel
+    refs: [07PR04]
+    recto: |
+      Plaie grave de l'**abdomen** (logigramme 09) : que fais-je ?
+    verso: |
+      **Ne pas toucher les viscères**, puis **pansement stérile humidifié**.
+
+  - id: LOGI09-007
+    type: basique
+    niveau: essentiel
+    refs: [07PR02]
+    recto: |
+      Plaie grave **hors thorax, dent, amputation et abdomen** (logigramme 09) : quel pansement ?
+    verso: |
+      Un **pansement stérile humidifié**, puis **poursuivre le bilan**.
+
+  - id: LOGI09-008
+    type: basique
+    niveau: approfondi
+    refs: [07PR02]
+    recto: |
+      Plaie par **liquide sous pression** (logigramme 09) : de quoi me renseigner ?
+    verso: |
+      La **nature du produit** et la **pression d'injection**.
+
+  - id: LOGI09-009
+    type: basique
+    niveau: approfondi
+    pse: 2
+    themes: [environnement]
+    refs: [08PR11]
+    recto: |
+      **Morsure animale ou humaine** (logigramme 09) : que fais-je ?
+    verso: |
+      Un **lavage** à l'eau ou au sérum physiologique, puis **pansement stérile humidifié** (conduite de la plaie grave).
+
+  - id: LOGI09-010
+    type: basique
+    niveau: approfondi
+    pse: 2
+    themes: [environnement]
+    refs: [08PR11]
+    recto: |
+      Contact de la peau avec la **salive d'un animal errant** : que fais-je ?
+    verso: |
+      Demander un **avis médical**.

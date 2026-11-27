@@ -1,0 +1,39 @@
+code: 07FT08
+titre: Immobilisation d'un membre au moyen d'une attelle à dépression
+page: 231
+date: 09-2014
+pse: 1
+themes: [trauma, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT08-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Attelle à dépression : pour quels traumatismes ?
+    verso: |
+      **Coude, avant-bras, poignet** ; **genou, jambe, cheville** ; et **épaule avec coude éloigné du corps** (avec une attelle membre inférieur ou un MID enfant).
+
+  - id: 07FT08-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Attelle à dépression au membre inférieur : combien de secouristes, et quelles grandes étapes ?
+    verso: |
+      **Trois au minimum** :
+      • deux **maintiennent** le membre aux **articulations sus- et sous-jacentes** ;
+      • le troisième **prépare** l'attelle (billes réparties, valve ouverte) ;
+      • on **soulève** le membre avec une **traction douce**, l'attelle est **glissée** en englobant les articulations ;
+      • **gouttière**, puis **vide** jusqu'à **rigidité**, valve fermée.
+
+  - id: 07FT08-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Attelle posée : que dois-je vérifier ?
+    verso: |
+      • Le segment et les **articulations sus- et sous-jacentes** sont **immobilisés** ;
+      • l'attelle est **correctement fixée** ;
+      • la **douleur diminue** ;
+      • **aucun signe de compression** : **circulation en aval correcte** (état de l'**extrémité** du membre).

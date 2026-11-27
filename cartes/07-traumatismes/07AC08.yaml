@@ -1,0 +1,60 @@
+code: 07AC08
+titre: Traumatisme du dos et du cou
+page: 239
+date: 07-2026
+pse: 2
+themes: [trauma]
+commentaire: "Passages surlignés : critères de lésion du rachis, définitions (maj)."
+cartes:
+  - id: 07AC08-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme du dos ou du cou : pourquoi est-il grave ?
+    verso: |
+      Par l'atteinte possible de la **moelle épinière** : **comprimée** (vertèbre fracturée ou luxée, œdème, hématome) ou **sectionnée** (lésions **irréversibles**).
+      <i>Environ 15 % des traumatismes vertébraux s'accompagnent d'une lésion médullaire.</i>
+
+  - id: 07AC08-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Lors du bilan, quelles victimes sont considérées comme ayant une lésion du rachis ?
+    verso: |
+      Toute victime :
+      • dont les **réponses ne sont pas fiables** ;
+      • avec des **signes d'atteinte du rachis** ;
+      • avec des **signes d'atteinte de la moelle épinière** ;
+      • après un **traumatisme à haut risque** ;
+      • de **65 ans et plus**, ou avec des **antécédents à risque**.
+
+  - id: 07AC08-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Rachis : quelle différence entre **stabilisation**, **restriction des mouvements** et **immobilisation** ?
+    verso: |
+      • **Stabilisation** : maintien **manuel** en position neutre (tête tenue à deux mains, consigne de ne pas bouger) ;
+      • **restriction** : par un **dispositif cervical** (collier, blocs de tête) ;
+      • **immobilisation** : de tout mouvement, par une **combinaison de moyens** (blocs, collier, plan dur, MID).
+
+  - id: 07AC08-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Suspicion de lésion du rachis : dans quels cas puis-je mobiliser la victime ?
+    verso: |
+      Seulement pour un **dégagement d'urgence**, une **PLS** si elle a perdu connaissance, ou son **immobilisation**.
+      <i>But : ne pas aggraver une lésion instable, et éviter une immobilisation excessive aux effets secondaires graves.</i>
+
+  - id: 07AC08-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Traumatisme du rachis : quels mécanismes indirects ?
+    verso: |
+      **Chute sur la tête** (plongeon), **chute de grande hauteur** sur les talons ou les fesses, **flexion-extension brusque** du cou, **chute de sa hauteur** chez la personne âgée ou à antécédents.

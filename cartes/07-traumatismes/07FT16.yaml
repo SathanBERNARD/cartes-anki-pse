@@ -1,0 +1,55 @@
+code: 07FT16
+titre: Contention pelvienne
+page: 265
+date: 12-2023
+pse: 2
+themes: [trauma, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT16-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Ceinture pelvienne : à quel niveau la centrer ?
+    verso: |
+      Au niveau des **grands trochanters** sur les côtés ; en avant, elle passe sur la **symphyse pubienne**.
+
+  - id: 07FT16-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Ceinture pelvienne : peut-on en improviser une avec un drap ?
+    verso: |
+      **Non recommandé** : utiliser une **ceinture pelvienne adaptée à la taille** de la victime.
+
+  - id: 07FT16-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Ceinture pelvienne : en combien de temps la poser, et quand la retirer ?
+    verso: |
+      En **3 à 5 minutes au plus**. Elle **reste en place** et part avec la victime **à l'hôpital**.
+
+  - id: 07FT16-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Ceinture pelvienne : comment agit-elle ?
+    verso: |
+      Par **compression circonférentielle** : elle **rapproche les ailes iliaques** (fragments rapprochés et immobilisés) et **diminue le saignement** (immobilisation, augmentation de la pression intra-abdominale).
+
+  - id: 07FT16-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Contention pelvienne en attente d'avis médical : que peut-on anticiper ?
+    verso: |
+      La **préinstaller sous la victime**.
+
+  - id: 07FT16-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pose de la ceinture pelvienne, victime sur le dos : comment la glisser en place ?
+    verso: |
+      **Sous les genoux**, puis **relever légèrement** la victime (pont à plusieurs) pour la glisser **sous les fesses**, centrée sur les **grands trochanters**.

@@ -1,0 +1,69 @@
+code: 07FT12
+titre: Pose d’un collier cervical
+page: 248
+date: 12-2023
+pse: 1
+themes: [trauma, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT12-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Collier cervical : quand le poser ?
+    verso: |
+      Chez l'adulte comme chez l'enfant suspect d'un traumatisme du rachis, **avant une mobilisation**, si la **stabilisation manuelle** est **difficile ou aléatoire**. Il se pose **après avoir mis la tête en position neutre** (victime sur le ventre : **après son retournement**).
+
+  - id: 07FT12-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Collier cervical : quand ne pas l'utiliser ?
+    verso: |
+      • Possible **obstruction des voies aériennes** ;
+      • **impossibilité de mettre la tête en position neutre** (déformation préexistante du rachis cervical).
+
+  - id: 07FT12-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Collier cervical : comment choisir sa taille ?
+    verso: |
+      Sa hauteur doit être égale à la **distance entre le menton et le haut du sternum**.
+
+  - id: 07FT12-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Collier cervical posé : que vérifier aussitôt ?
+    verso: |
+      La **liberté des voies aériennes**, et que le collier **ne gêne pas la respiration**.
+
+  - id: 07FT12-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Collier cervical bien positionné : quels points d'appui ?
+    verso: |
+      **Sternum** et **menton** en avant ; **haut du dos** et **base de la tête** en arrière ; **clavicules** et **angles de la mandibule** sur les côtés.
+
+  - id: 07FT12-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Collier cervical : quelles complications possibles ?
+    verso: |
+      • **Obstruction des voies aériennes**, difficulté à les libérer ;
+      • **compression des vaisseaux du cou** (aggravation d'un traumatisme crânien) ;
+      • complications locales par compression ;
+      • **aggravation d'une détresse respiratoire**, surtout associé à l'ACT.
+
+  - id: 07FT12-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Collier cervical en place : le maintien de la tête reste-t-il utile ?
+    verso: |
+      **Oui** : le collier **n'empêche pas le maintien de la tête** par un secouriste lors des mobilisations. Il **ne limite pas totalement les rotations et la latéralité** de la nuque.

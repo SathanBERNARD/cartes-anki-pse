@@ -1,0 +1,54 @@
+code: 07AC10
+titre: Traumatisme du bassin
+page: 263
+date: 12-2023
+pse: 2
+themes: [trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07AC10-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Traumatisme du bassin : pourquoi est-il grave ?
+    verso: |
+      Par la **perte de sang** due aux fractures (**hémorragie interne importante**), et une possible **atteinte de la vessie** ou des voies urinaires.
+      <i>Mortalité de l'ordre de 8 à 15 %.</i>
+
+  - id: 07AC10-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime traumatisée qui a perdu connaissance, avec des signes de détresse circulatoire : quel traumatisme suspecter systématiquement ?
+    verso: |
+      Un **traumatisme du bassin**.
+
+  - id: 07AC10-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Traumatisme du bassin : quels signes rechercher ?
+    verso: |
+      • **Douleur** du bassin ou du bas de l'abdomen ;
+      • **impossibilité de bouger les membres inférieurs** à cause de la douleur ;
+      • **sang dans les urines** ou sur les sous-vêtements ;
+      • **hématome du pubis** ;
+      • lésion des **organes urogénitaux externes**.
+
+  - id: 07AC10-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Traumatisme du bassin : quels mécanismes ?
+    verso: |
+      **Haute cinétique** (accident de la route, chute de grande hauteur) : choc **direct**, ou **transmis** par les membres inférieurs (chute sur la hanche, sur les talons). Plus rarement, **faible énergie** chez la **personne âgée**.
+
+  - id: 07AC10-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Traumatisme du bassin : pourquoi peut-il passer inaperçu ?
+    verso: |
+      Des **lésions associées** peuvent le **masquer** (présentes dans **deux cas sur trois** : thorax, crâne, membres).

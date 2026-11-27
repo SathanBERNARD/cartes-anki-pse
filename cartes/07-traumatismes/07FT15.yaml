@@ -1,0 +1,78 @@
+code: 07FT15
+titre: Immobilisation générale sur un matelas à dépression
+page: 258
+date: 06-2018
+pse: 2
+themes: [trauma, materiel]
+commentaire: "Seule la note de bas de page sur la couverture est surlignée."
+cartes:
+  - id: 07FT15-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Matelas immobilisateur à dépression (MID) : quelles indications ?
+    verso: |
+      Suspicion de traumatisme de la **colonne**, du **bassin** ou de la **cuisse**, en particulier en cas de **lésions multiples**. Il permet aussi la **position adaptée à la détresse** (demi-assise pour une détresse respiratoire).
+
+  - id: 07FT15-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime immobilisée dans le MID : à l'hôpital, comment la transférer ?
+    verso: |
+      **Avec le MID**, qui reste en place pour le transfert sur le brancard de l'hôpital.
+
+  - id: 07FT15-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Mise en forme du MID autour de la tête : quelle erreur éviter ?
+    verso: |
+      Que le matelas **appuie sur le sommet du crâne**.
+      <i>À l'aspiration de l'air, la rétraction entraînerait une flexion de la tête.</i>
+
+  - id: 07FT15-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime dans le MID : que surveiller en permanence ?
+    verso: |
+      La **rigidité du matelas** (piqûre, déchirure). Le MID peut aussi **masquer un saignement**.
+
+  - id: 07FT15-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      MID : comment y installer la victime ?
+    verso: |
+      Avec un **brancard cuillère**, un **pont à quatre porteurs**, ou **exceptionnellement un plan dur**. Le dispositif de portage est ensuite **systématiquement retiré**.
+
+  - id: 07FT15-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      MID rigidifié : comment déplacer la victime ?
+    verso: |
+      Ensemble victime-matelas posé et **arrimé sur un brancard ou un plan dur**. Pour quelques mètres, le MID seul, **soutenu sur les côtés** pour qu'il ne se plie pas.
+
+  - id: 07FT15-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Immobilisation dans le MID : à quels critères est-elle correcte ?
+    verso: |
+      • **Aucun mouvement** possible ;
+      • **pas de glissement** (haut, bas, côté) ;
+      • sangles **sans gêne respiratoire** ;
+      • **pas de contact avec le haut du crâne**.
+
+  - id: 07FT15-008
+    type: basique
+    niveau: approfondi
+    maj: true
+    themes: [environnement]
+    recto: |
+      Couverture de survie : la face ou la couleur choisie change-t-elle quelque chose ?
+    verso: |
+      **Peu** : la face ou la couleur ont **peu d'incidence** sur la déperdition de chaleur.

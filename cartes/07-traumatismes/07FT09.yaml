@@ -1,0 +1,31 @@
+code: 07FT09
+titre: Immobilisation d'un membre au moyen d'une attelle modulable
+page: 234
+date: 09-2014
+pse: 1
+themes: [trauma, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT09-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Attelle modulable : quelle règle pour sa longueur et sa position ?
+    verso: |
+      Elle doit **englober les articulations sus- et sous-jacentes** au traumatisme ; le membre est **maintenu** à ces articulations jusqu'à la pose, éventuellement après réalignement.
+
+  - id: 07FT09-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Attelle de Kramer : pour quels traumatismes, et quelle précaution ?
+    verso: |
+      De préférence **avant-bras, poignet, main** ; au membre inférieur **sous le genou** seulement faute de mieux, **par deux**, de part et d'autre. Elle nécessite un **habillage** (pas de contact direct avec le métal) et un **rembourrage** des espaces libres.
+
+  - id: 07FT09-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Attelle modulable : combien de secouristes au membre supérieur et au membre inférieur ?
+    verso: |
+      **Deux au minimum** au membre supérieur (sous le coude), **trois au minimum** au membre inférieur (sous le genou), avec une **traction douce** à la cheville maintenue pendant la pose.

@@ -1,0 +1,32 @@
+code: 07FT07
+titre: Réalignement de membre
+page: 229
+date: 09-2014
+pse: 2
+themes: [trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 07FT07-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Réalignement d'un membre par le secouriste : à quelles conditions ?
+    verso: |
+      **Sur avis médical**, en l'absence de médecin, pour une **fracture fermée** de l'**avant-bras** ou de la **jambe**, en présence de **signes de complications vasculaires ou neurologiques** (membre **froid, pâle, insensible**) ou si la **déformation empêche l'immobilisation**.
+
+  - id: 07FT07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Réalignement en cours : quand l'interrompre immédiatement ?
+    verso: |
+      S'il existe une **résistance** au réalignement, ou si la **douleur devient intolérable** : interrompre et demander un **nouvel avis médical**.
+
+  - id: 07FT07-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Réalignement d'une fracture fermée de la jambe : comment faire ?
+    verso: |
+      Un aide **bloque le genou** à deux mains ; je saisis la **cheville** à deux mains et ramène la jambe **dans l'axe** par une **traction douce**, **relâchée seulement après l'immobilisation**.
