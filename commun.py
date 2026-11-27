@@ -70,6 +70,8 @@ def en_html(texte):
     if texte is None:
         return ""
     texte = str(texte).strip()
+    # « < 60 » : un chevron qui n'ouvre pas une balise est échappé
+    texte = re.sub(r"<(?![a-zA-Z/!])", "&lt;", texte)
     texte = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", texte)
     return texte.replace("\n", "<br>")
 
