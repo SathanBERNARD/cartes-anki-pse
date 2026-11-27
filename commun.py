@@ -200,7 +200,7 @@ def charger(dossier=CARTES, fichier_ids=IDS_PUBLIES):
             continue
 
         for k, v in attendu.items():
-            if str(data[k]) != str(v):
+            if str(data[k]).replace("’", "'") != str(v).replace("’", "'"):
                 err(f"{k} = « {data[k]} » ne correspond pas à la source (« {v} »)")
         if data["pse"] not in PSE_VALEURS:
             err(f"pse doit valoir 1, 2 ou complementaire (et non « {data['pse']} »)")

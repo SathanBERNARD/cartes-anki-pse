@@ -1,0 +1,117 @@
+code: 01AC03
+titre: Attitude et comportement du secouriste
+page: 14
+date: 11-2021
+pse: 1
+themes: [psychologie]
+commentaire: >
+  Aucun passage surligné. Rattachement au déroulé : l'abord relationnel
+  accompagne tout le bilan (voir 01PR01).
+cartes:
+  - id: 01AC03-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Événement critique : qu'est-ce qu'une victime **primaire** et une victime **secondaire** ?
+    verso: |
+      • **Primaire** : directement exposée à l'événement, comme **sujet** (avoir subi), **acteur** (avoir provoqué) ou **témoin** (avoir vu) ;
+      • **secondaire** : un **proche** (parent, ami, collègue) non confronté directement, qui découvre ce qui est arrivé et ressent un stress intense.
+
+  - id: 01AC03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Après un événement soudain et menaçant, la victime a une **respiration et un pouls accélérés**, **tremble**, est **pâle**, décrit une « boule dans la gorge » ou un « nœud à l'estomac » : à quoi dois-je penser ?
+    verso: |
+      À une **réaction de stress**.
+      <i>Cette réaction psychologique et physiologique urgente est un moyen de défense qui favorise l'adaptation de la personne pour fuir la situation ou s'en défendre.</i>
+
+  - id: 01AC03-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Réaction de stress : quels signes physiques peut-on observer ?
+    verso: |
+      • Augmentation de la **fréquence respiratoire**, de la **fréquence cardiaque** et de la **pression artérielle** ;
+      • **frissons**, **tremblements**, **pâleur** ;
+      • sensation de faiblesse, « boule dans la gorge », striction thoracique, « nœud à l'estomac », maux de tête, nausées, envie impérieuse d'uriner ;
+      • lenteur ou imprécision des gestes, altération de la voix.
+
+  - id: 01AC03-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Réaction de stress : quand devient-elle incapacitante, et que se passe-t-il alors ?
+    verso: |
+      Quand le stress est **trop intense**, **trop prolongé** ou **chronique**, notamment quand la personne perçoit le danger comme plus élevé que ses capacités à faire face.
+      Elle perd sa **capacité à s'adapter** et présente des **réactions inhabituelles** traduisant un **état de crise**.
+
+  - id: 01AC03-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Impact psychologique : sur quelles fonctions ses effets sont-ils observables ?
+    verso: |
+      • **Cognitives** : altération de la capacité à penser efficacement ;
+      • **émotionnelles** : peur, tristesse, impuissance, colère… ;
+      • **comportementales** : agressivité, prostration, stupeur, fuite panique…
+
+  - id: 01AC03-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Impact psychologique important : vers quelle prise en charge orienter la victime ?
+    verso: |
+      Vers une **prise en charge psychologique spécialisée** : aux **urgences hospitalières**, ou sur les lieux par la **CUMP** (Cellule d'Urgence Médico-Psychologique) en cas d'événement à nombreuses victimes.
+      <i>Plus l'impact psychologique est important, plus le risque de blessure psychologique est élevé.</i>
+
+  - id: 01AC03-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Secouriste en intervention : quelle attitude dois-je adopter ?
+    verso: |
+      • **Calme** et **humilité** ;
+      • **humanité** : courtois, attentif et posé, pour gagner la confiance de la victime et de son entourage ;
+      • **respect** des personnes, des lieux et de la vie privée ;
+      • **organisation, rigueur et professionnalisme**, avec une tenue propre et correcte.
+      <i>Pourquoi : la dégradation d'une situation ne tient souvent qu'à une parole ou un comportement, et l'intervention peut être vécue comme une intrusion.</i>
+
+  - id: 01AC03-008
+    type: basique
+    niveau: essentiel
+    recto: |
+      Secret professionnel : à qui puis-je divulguer les informations recueillies sur une victime ?
+    verso: |
+      **Uniquement aux personnes contribuant à sa prise en charge.** Comme les personnels de santé, les secouristes sont tenus par le secret professionnel.
+
+  - id: 01AC03-009
+    type: basique
+    niveau: essentiel
+    recto: |
+      Abord relationnel : à quoi dois-je être attentif dans ma communication avec la victime ?
+    verso: |
+      Je m'adresse **toujours directement à la victime**, quel que soit son âge, et je veille :
+      • à la **juste distance** ;
+      • à me **placer à son niveau** en la **regardant dans les yeux** ;
+      • à mon **attitude verbale** : vocabulaire et ton adaptés, phrases courtes, claires et respectueuses ;
+      • au **toucher**, qui manifeste soutien et réconfort.
+
+  - id: 01AC03-010
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    recto: |
+      Abord relationnel : vouvoiement ou tutoiement ? Nom ou prénom ?
+    verso: |
+      • Adulte : **vouvoiement**, en l'appelant par **son nom** ;
+      • enfant : **tutoiement**, en l'appelant par **son prénom**.
+
+  - id: 01AC03-011
+    type: basique
+    niveau: approfondi
+    recto: |
+      Abord relationnel : pourquoi l'empathie est-elle une compétence professionnelle ?
+    verso: |
+      Parce que la **qualité de la relation** influence l'**ensemble de la prise en charge**, de l'adhésion de la victime jusqu'à son rétablissement. Le secouriste est apprécié autant sur ses gestes techniques que sur sa relation d'aide.
+      <i>Les victimes sont dans un moment de vulnérabilité : c'est au secouriste de s'adapter à elles et à leurs besoins.</i>

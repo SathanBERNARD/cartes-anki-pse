@@ -1,0 +1,52 @@
+code: 01FT05
+titre: La focalisation/défocalisation attentionnelle
+page: 32
+date: 12-2023
+pse: 1
+themes: [psychologie]
+commentaire: >
+  Aucun passage surligné. Les exemples de phrases ne sont pas à réciter.
+cartes:
+  - id: 01FT05-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Focalisation / défocalisation attentionnelle : à quoi servent ces techniques ?
+    verso: |
+      À **réguler le stress** : plus la victime dégage son attention des facteurs de pression, plus elle **réduit sa vulnérabilité émotionnelle**.
+
+  - id: 01FT05-002
+    type: basique
+    niveau: essentiel
+    themes: [bilan]
+    recto: |
+      Focalisation attentionnelle : comment l'utiliser pendant le bilan ?
+    verso: |
+      • Les **questions du bilan** (date de naissance, coordonnées, antécédents, traitements, chercher ses papiers) sont déjà des tâches attentionnelles ;
+      • **impliquer la victime** dans le bilan : compter ses mouvements respiratoires, maintenir un pansement ou une poche de froid, surveiller sa fréquence cardiaque ;
+      • la faire **parler d'un sujet extérieur** à l'intervention.
+
+  - id: 01FT05-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Tâches d'ancrage sans lien avec le bilan : que dois-je préciser avant de les proposer ?
+    verso: |
+      Que ces exercices visent à la **stabilisation émotionnelle**. Ils sont **adaptés à la capacité de la personne et au contexte**.
+
+  - id: 01FT05-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Tâches d'ancrage : donnez un exemple d'implication physique et un exemple d'implication mentale.
+    verso: |
+      • **Physique** : serrer les poings 5 secondes puis relâcher ; contracter les bras alternativement ; se concentrer sur le souffle ;
+      • **mentale** : répéter une phrase qui ancre dans le présent (date, « je suis avec un secouriste, je suis en sécurité ») ; nommer des objets visibles ; compter à rebours.
+
+  - id: 01FT05-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Défocalisation attentionnelle (visualisation) : en quoi consiste-t-elle ?
+    verso: |
+      Proposer à la victime d'**imaginer un lieu de sécurité** qu'elle choisit, et d'**explorer cet endroit avec ses sens** (vue, ouïe, odorat…), pour se détendre pendant que l'équipe travaille.

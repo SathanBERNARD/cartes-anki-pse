@@ -1,0 +1,49 @@
+code: 01FT01
+titre: Évaluation de l'impact psychologique
+page: 25
+date: 11-2021
+pse: 1
+themes: [psychologie, bilan]
+commentaire: >
+  Aucun passage surligné. Tableau « Observer / Se questionner » lu en colonnes.
+  Rattachement au déroulé : partie intégrante du bilan, transmise avec les
+  paramètres vitaux.
+cartes:
+  - id: 01FT01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Bilan : l'évaluation de l'impact psychologique en fait-elle partie, et que fais-je des éléments recueillis ?
+    verso: |
+      **Oui**, au même titre que les détresses vitales. Les éléments sont **recherchés et transmis au même titre que les paramètres vitaux**.
+
+  - id: 01FT01-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Impact psychologique : que risque-t-on si les signes de détresse psychologique ne sont pas pris en compte ?
+    verso: |
+      • **Parasiter le travail des secouristes** (victime non coopérante, opposante ou agressive) ;
+      • **impacter ses paramètres vitaux** et ses ressentis (rythme cardiaque, perception de la douleur) ;
+      • des **répercussions psychologiques** négatives à long terme.
+
+  - id: 01FT01-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Impact psychologique : quels sont les 3 domaines que j'observe chez la victime ?
+    verso: |
+      • Sa **présentation** : visage et regard, comportement et gestuelle, blessures ou marques visibles ;
+      • son **état de conscience** : vigilance, mémoire, langage, jugement et raisonnement ;
+      • son **expression** : contenu du discours, ce qu'elle dit de ses émotions, sa perception de l'environnement.
+
+  - id: 01FT01-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Impact psychologique, état de conscience : quelles questions me poser ?
+    verso: |
+      • Comment **réagit**-elle ? (hypervigilante, hypovigilante, désorientée dans le temps et l'espace ?)
+      • Est-elle capable de **se remémorer les faits** et de retenir de nouvelles informations ?
+      • Comment **s'exprime**-t-elle ?
+      • Est-elle capable de **penser, analyser, émettre un avis** ?

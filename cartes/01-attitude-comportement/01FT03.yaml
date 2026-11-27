@@ -1,0 +1,53 @@
+code: 01FT03
+titre: L'écoute active
+page: 28
+date: 11-2021
+pse: 1
+themes: [psychologie]
+commentaire: >
+  Aucun passage surligné. Les « 4 R » sont nommés par le référentiel
+  (mnémotechnique autorisé).
+cartes:
+  - id: 01FT03-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Écoute active : qu'est-ce que c'est ?
+    verso: |
+      Une technique de communication qui utilise le **questionnement** et la **reformulation** pour s'assurer d'avoir compris le message de l'interlocuteur, et le lui montrer. Attitude **ouverte et bienveillante**, **sans jugement**.
+
+  - id: 01FT03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Écoute active : quels sont les « 4 R » ?
+    verso: |
+      • **Recontextualiser** ;
+      • **reformuler** ;
+      • **renforcer** ;
+      • **résumer**.
+
+  - id: 01FT03-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Écoute active : que recouvre chacun des « 4 R » ?
+    verso: |
+      • **Recontextualiser** : aider à préciser la situation par des **questions ouvertes** ;
+      • **reformuler** : relancer à partir des **mots de la personne** pour vérifier qu'on a compris ;
+      • **renforcer** : approfondir son point de vue et **valoriser** ses actions et qualités ;
+      • **résumer** : **synthétiser** pour confirmer qu'elle a été écoutée et comprise.
+
+  - id: 01FT03-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Écoute active : quelles attitudes dois-je éviter ?
+    verso: |
+      • **Conseiller**, proposer des solutions ;
+      • **juger**, critiquer ;
+      • **rationaliser**, raisonner ;
+      • **menacer**, culpabiliser, faire la morale ;
+      • **rabaisser**, ridiculiser ;
+      • **minimiser**, consoler par des banalités ;
+      • **parler de soi**, comparer.

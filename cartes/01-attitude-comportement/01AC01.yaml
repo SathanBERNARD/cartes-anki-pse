@@ -1,0 +1,75 @@
+code: 01AC01
+titre: Le citoyen de Sécurité Civile
+page: 10
+date: 07-2026
+pse: 1
+themes: [securite]
+commentaire: >
+  Fiche sans enseignement spécifique (« messages à distiller ») : cartes surtout
+  approfondies. Rattachement au déroulé sans objet (posture générale du citoyen).
+  Passages surlignés : « de manière isolée et spontanée », PSC (maj).
+cartes:
+  - id: 01AC01-001
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Citoyen qui porte assistance bénévolement à une personne en péril grave et imminent : quel est son statut juridique ?
+    verso: |
+      Il est **citoyen sauveteur** et bénéficie de la qualité de **collaborateur occasionnel du service public** (loi n° 2020-840 du 3 juillet 2020).
+      <i>La loi protège le citoyen dans toutes ses actions entreprises de manière isolée et spontanée.</i>
+
+  - id: 01AC01-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Citoyen de sécurité civile : que dit le Code de la sécurité intérieure (article L721-1) sur son rôle ?
+    verso: |
+      Toute personne **concourt par son comportement à la sécurité civile**. Selon la situation et ses possibilités, elle veille à **prévenir les services de secours** et à **prendre les premières dispositions** nécessaires.
+
+  - id: 01AC01-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accidents de la vie courante : quelles populations touchent-ils particulièrement ?
+    verso: |
+      Les **enfants de moins de 15 ans** et les **personnes âgées**.
+
+  - id: 01AC01-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Citoyen : comment peut-il anticiper ou limiter l'aggravation de certaines situations ?
+    verso: |
+      • En **allant au-devant des personnes** : personne semblant ne pas se sentir bien, personnes fragiles, personnes âgées en période de grand froid ou de fortes chaleurs, parent ou voisin sans nouvelles…
+      • en adoptant une **attitude empathique** et une posture qui réduit l'**impact psychologique** sur la victime ou les témoins.
+
+  - id: 01AC01-005
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Personne sensibilisée aux gestes qui sauvent (GQS) : vers quelle formation l'inciter ?
+    verso: |
+      Vers une formation **premiers secours citoyen (PSC)**, formation de base du citoyen, ou d'un niveau supérieur.
+
+  - id: 01AC01-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Être « ambassadeur » des messages de sécurité civile auprès de son entourage : qu'est-ce que cela recouvre ?
+    verso: |
+      • **Partager son expérience** de formation et **inciter à se former** aux premiers secours ;
+      • **véhiculer les communications** relatives à la sécurité civile ;
+      • **partager ses compétences** lors de crises auprès des associations agréées de sécurité civile.
+
+  - id: 01AC01-007
+    type: basique
+    niveau: approfondi
+    themes: [psychologie]
+    recto: |
+      Impact psychologique d'une intervention sur le citoyen (victime, témoin ou intervenant) : par quoi passe sa réduction ?
+    verso: |
+      • Sa **préparation**, en se formant régulièrement ;
+      • sa **posture** auprès de la victime : se mettre à sa hauteur, l'écouter, la rassurer, l'accompagner du regard, respecter son intimité ;
+      • l'**échange avec les secours** présents, une fois la victime prise en charge.

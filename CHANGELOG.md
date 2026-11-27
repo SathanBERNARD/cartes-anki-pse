@@ -8,6 +8,9 @@ Pour chaque version, signaler en particulier :
 
 ## [Non publié]
 
+### Ajouté (cartes)
+- Chapitre 01 Attitude et comportement : 11 fiches (89 cartes).
+
 ### Modifié
 - **Chapitre test réécrit de zéro** à partir du référentiel et de la ligne éditoriale revue (89 cartes, identifiants renumérotés, jamais publiés) :
   - cartes « signe → hypothèse » et « hypothèse → action » ;

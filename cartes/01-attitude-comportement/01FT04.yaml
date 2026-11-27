@@ -1,0 +1,60 @@
+code: 01FT04
+titre: La respiration contrôlée
+page: 30
+date: 11-2021
+pse: 1
+themes: [psychologie]
+commentaire: >
+  Aucun passage surligné. Technique applicable à la victime et au secouriste
+  lui-même.
+cartes:
+  - id: 01FT04-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Respiration contrôlée pour détendre : quel rapport entre inspiration et expiration ?
+    verso: |
+      **Prolonger l'expiration** : au moins **3 temps d'expiration pour 1 temps d'inspiration** (jusqu'à 3, 4 ou 5 fois plus longue).
+      <i>À l'inverse, une inspiration longue suivie d'une expiration brève (3 pour 1) a un effet dynamisant.</i>
+
+  - id: 01FT04-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Respiration contrôlée : chez qui puis-je l'utiliser ?
+    verso: |
+      Chez la **victime** en situation de stress (respiration rapide, superficielle, « souffle coupé »), et **pour moi-même**, pour réguler mon niveau de stress.
+
+  - id: 01FT04-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Respiration contrôlée : quels sont les deux types de respiration ?
+    verso: |
+      • **Complète** : mobilise les trois étages, **ventre, thorax, épaules** ;
+      • **abdominale** : **gonfler le ventre** pour inspirer et le **rentrer** pour expirer, sans mobiliser thorax ni épaules.
+
+  - id: 01FT04-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Respiration contrôlée : combien de temps, et sur quel rythme en pratique ?
+    verso: |
+      Sur **3 à 5 minutes**. Par exemple : inspirer sur **2 temps** (complète) ou **3 temps** (abdominale), expirer lentement sur **6 temps**.
+
+  - id: 01FT04-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Respiration contrôlée : pourquoi veiller à des volumes inspiratoire et expiratoire identiques ?
+    verso: |
+      Parce qu'une **expiration forcée entraîne une inspiration profonde réflexe**, dynamisante : l'effet inverse de celui recherché.
+      En cas de difficulté, demander à la personne de se concentrer **uniquement sur l'expiration**.
+
+  - id: 01FT04-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Respiration contrôlée : y a-t-il une contre-indication ?
+    verso: |
+      Oui : **la pathologie de la victime** peut contre-indiquer la respiration contrôlée, ou l'une des deux techniques (complète ou abdominale).

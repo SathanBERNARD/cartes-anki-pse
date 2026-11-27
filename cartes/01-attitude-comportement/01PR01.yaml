@@ -1,0 +1,93 @@
+code: 01PR01
+titre: L'abord relationnel en pratique
+page: 17
+date: 11-2021
+pse: 1
+themes: [psychologie]
+commentaire: >
+  Aucun passage surligné. Les phrases entre guillemets sont des exemples du
+  référentiel : on ne demande pas de les réciter, seulement les actions.
+  Rattachement au déroulé : premier contact avec la victime, puis tout le bilan.
+cartes:
+  - id: 01PR01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Abord relationnel, j'arrive auprès de la victime : que fais-je pour établir le contact ?
+    verso: |
+      • **Me présenter** (en dehors d'une urgence vitale), et l'appeler **par son nom** si je l'obtiens ;
+      • **expliquer** les raisons de ma présence et le but de l'intervention ;
+      • instaurer le dialogue par une **question ouverte** (« Pouvez-vous me dire ce qu'il se passe ? »).
+
+  - id: 01PR01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Abord relationnel en équipe : qui dialogue avec la victime ?
+    verso: |
+      Un **interlocuteur principal**, de préférence celui vers lequel elle se tourne le plus naturellement. On **n'en change que si la communication n'est plus efficace**.
+
+  - id: 01PR01-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Abord relationnel : puis-je appeler la victime par son prénom ?
+    verso: |
+      Seulement **après avoir obtenu sa permission** (« Me permettez-vous de vous appeler par votre prénom ? »).
+
+  - id: 01PR01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Abord relationnel, pendant la prise en charge : que fais-je avec la victime ?
+    verso: |
+      • **Poser le cadre** : expliquer comment l'intervention va se dérouler ;
+      • **informer et expliquer** chaque geste avant de le réaliser ;
+      • **reconnaître** le caractère déstabilisant de ce qu'elle vit ;
+      • **reformuler** pour m'assurer d'avoir compris ;
+      • **l'impliquer** dans sa prise en charge (alliance) ;
+      • **être honnête** avec elle.
+
+  - id: 01PR01-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Abord relationnel : une problématique est repérée mais la victime ne l'exprime pas (suspicion de violence subie, intention suicidaire) : que fais-je ?
+    verso: |
+      Je la **questionne directement**, par exemple : « Avez-vous subi des violences ? », « Souffrez-vous au point de vouloir vous faire du mal ou mourir ? ».
+
+  - id: 01PR01-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Abord relationnel : comment favoriser l'alliance avec la victime ?
+    verso: |
+      • **Solliciter son accord** et lui adresser des paroles encourageantes et positives ;
+      • lui demander **ce qui peut la soulager**, ou ce qui a marché la dernière fois ;
+      • lui demander si elle souhaite **appeler une personne** qui la soutient.
+
+  - id: 01PR01-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Abord relationnel : puis-je rassurer la victime par une promesse ?
+    verso: |
+      **Ne pas mentir** et **ne pas faire de promesses**, sauf si je suis certain de pouvoir les tenir. J'aborde la réalité de la situation **avec tact**.
+
+  - id: 01PR01-008
+    type: basique
+    niveau: essentiel
+    recto: |
+      Abord relationnel, je passe le relais : que fais-je ?
+    verso: |
+      • **Préparer le passage de relais** : expliquer la suite (prise en charge, orientation, hospitalisation) ;
+      • **présenter la victime** à l'équipe qui prend le relais ;
+      • **saluer** la victime avec des paroles encourageantes et positives.
+
+  - id: 01PR01-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Abord relationnel : à quoi sert-il ?
+    verso: |
+      À assurer une **écoute**, établir le **contact** et le **dialogue**. Il favorise souvent l'**apaisement émotionnel** et permet de **rechercher les éléments essentiels du bilan** avant d'agir.

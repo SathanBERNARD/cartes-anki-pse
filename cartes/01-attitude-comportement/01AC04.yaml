@@ -1,0 +1,137 @@
+code: 01AC04
+titre: Préservation du potentiel mental du secouriste
+page: 21
+date: 11-2021
+pse: 1
+themes: [psychologie]
+commentaire: >
+  Aucun passage surligné. Rattachement au déroulé : avant, pendant et après
+  l'intervention (préparation, régulation, récupération).
+cartes:
+  - id: 01AC04-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Un équipier a des **gestes fébriles et incohérents**, **se met à distance**, agit **mécaniquement** ou reste **incapable d'agir** : à quoi dois-je penser ?
+    verso: |
+      À une **réaction de stress de forte intensité** : ses capacités d'adaptation se dégradent.
+      Formes : **agitation désordonnée**, **fuite**, **action automatique**, **sidération**.
+
+  - id: 01AC04-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Équipier présentant des manifestations inhabituelles pendant l'intervention : que fais-je ?
+    verso: |
+      J'**informe le chef d'équipe**.
+      <i>Pourquoi : cela permet d'ajuster la mission.</i>
+
+  - id: 01AC04-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Réaction de stress d'intensité modérée chez le secouriste : est-elle utile ?
+    verso: |
+      **Oui** : elle lui permet de **mobiliser ses ressources**. Elle **focalise l'attention**, **mobilise l'énergie** et **incite à l'action**.
+
+  - id: 01AC04-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Secouriste après un stress de forte intensité : quels symptômes peuvent apparaître ?
+    verso: |
+      • **Répétition** de l'événement : souvenirs envahissants (flashbacks), cauchemars ;
+      • **évitement** de ce qui rappelle l'événement ;
+      • **hypervigilance**, malgré l'absence de danger ;
+      • façon de penser plus **négative**.
+
+  - id: 01AC04-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Trouble de stress aigu ou trouble de stress post-traumatique : quelle différence ?
+    verso: |
+      • **Trouble de stress aigu** : les symptômes durent **jusqu'à un mois** après l'exposition ;
+      • **trouble de stress post-traumatique** : ils **persistent au-delà** d'un mois (pathologique).
+
+  - id: 01AC04-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Qu'est-ce que le traumatisme vicariant ?
+    verso: |
+      Un psychotraumatisme du secouriste **exposé de manière répétée et chronique aux horreurs vécues par les victimes**. Il risque de développer la **conviction d'un monde dangereux**, la peur d'être mis en danger, et des symptômes de stress aigu ou post-traumatique.
+
+  - id: 01AC04-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Épuisement professionnel (burn-out) du secouriste : comment se traduit-il ?
+    verso: |
+      • **Épuisement émotionnel** : sentiment d'être vidé ;
+      • **déshumanisation** : attitudes négatives envers les victimes, cynisme ;
+      • **diminution du sentiment d'accomplissement** personnel.
+
+  - id: 01AC04-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Fatigue ou usure de compassion : qu'est-ce que c'est ?
+    verso: |
+      Le secouriste exposé de manière répétée à la souffrance intense devient **hypersensible à l'état émotionnel des victimes**. Il se sent **impuissant**, souvent triste, cynique ou en colère, et peut **remettre en question son engagement**. Des symptômes dépressifs et somatiques peuvent apparaître.
+
+  - id: 01AC04-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Secouriste efficient : quelles sont les 3 compétences indissociables ?
+    verso: |
+      • La **condition physique** pour réaliser la mission ;
+      • la **technique** pour répondre aux besoins ;
+      • le **mental** pour se réguler et s'adapter.
+
+  - id: 01AC04-010
+    type: basique
+    niveau: essentiel
+    recto: |
+      Potentiel mental du secouriste : comment l'augmenter avant, pendant et après l'action ?
+    verso: |
+      • **Avant** : se **former et s'entraîner**, se **préparer à la réalité du terrain** et connaître les risques psychologiques ;
+      • **pendant** : appliquer les **mesures de protection** et les **techniques de gestion du stress** (respiration contrôlée) ;
+      • **après** : **récupérer** en soignant son **hygiène de vie**.
+
+  - id: 01AC04-011
+    type: basique
+    niveau: approfondi
+    recto: |
+      Quelles situations d'intervention sont dites « critiques » pour le secouriste ?
+    verso: |
+      • Situations impliquant des **proches** ;
+      • **enfants** en détresse ou décédés ;
+      • contextes **violents** (morts violentes, cadavres mutilés, homicides…) ;
+      • **événements exceptionnels** (nombreuses victimes, attentats, catastrophes) ;
+      • situations d'**impuissance**, d'échec, de responsabilité ou de **danger pour soi**.
+
+  - id: 01AC04-012
+    type: basique
+    niveau: approfondi
+    recto: |
+      Équipe : quels signes d'impact psychologique dois-je repérer chez mes équipiers ?
+    verso: |
+      • **Manifestations émotionnelles intenses** ;
+      • **perte de capacité ou de réflexe** ;
+      • **réactions inhabituelles** ou non adaptées ;
+      • **réactions physiques** inattendues, comme un malaise ;
+      • **tension inhabituelle** dans l'équipe (isolement, silence, agitation, colère, abattement).
+
+  - id: 01AC04-013
+    type: basique
+    niveau: approfondi
+    recto: |
+      Après une intervention éprouvante : que peut-il être nécessaire de faire ?
+    verso: |
+      • Organiser un **temps de répit**, avec échange entre les équipiers, après un confort de base (propreté, hydratation) ;
+      • **rester vigilant** envers les personnels submergés, surexcités ou qui s'isolent ;
+      • participer au **débriefing technique** ;
+      • suivre les **recommandations de l'autorité d'emploi** ;
+      • recourir à des **équipes spécialisées** (psychologues, médecins, infirmiers formés).

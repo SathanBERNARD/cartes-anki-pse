@@ -1,0 +1,61 @@
+code: 01FT02
+titre: Stabiliser l'état psycho-physiologique d'une victime
+page: 26
+date: 11-2021
+pse: 1
+themes: [psychologie]
+commentaire: >
+  Aucun passage surligné. Rattachement au déroulé : tout au long de
+  l'intervention, jusqu'au passage de relais.
+cartes:
+  - id: 01FT02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Stabilisation psycho-physiologique : chez quelles victimes l'appliquer ?
+    verso: |
+      Les victimes **conscientes** et **non sous emprise d'alcool ou de produits stupéfiants**.
+
+  - id: 01FT02-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Stabilisation psycho-physiologique : en quoi consiste-t-elle ?
+    verso: |
+      À **focaliser positivement l'attention de la victime sur le secouriste**, pour **réduire sa réaction de stress** et **augmenter son sentiment de contrôle**.
+
+  - id: 01FT02-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Stabilisation psycho-physiologique : quelles actions mener auprès de la victime ?
+    verso: |
+      • Lui demander de **focaliser son attention sur moi** : voix, toucher, regard ;
+      • convenir d'un **code de communication** (signe de la main, du pouce, clignement d'œil) ;
+      • guider sa **respiration** ;
+      • l'encourager à **défocaliser son attention** vers un sujet agréable ;
+      • **expliquer et normaliser** les réactions de son corps.
+
+  - id: 01FT02-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Stabilisation : des éléments visuels négatifs (blessure importante, sang) captent l'attention de la victime. Que fais-je ?
+    verso: |
+      Je les **masque à sa vue**, ou je lui propose de **fermer les yeux** en restant concentrée sur ma voix.
+
+  - id: 01FT02-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Code de communication avec la victime : dans quels cas est-il utile ?
+    verso: |
+      En cas de **bruits importants**, ou si la victime **ne peut pas parler** (traumatisme de la face, masque à oxygène, difficultés respiratoires…).
+
+  - id: 01FT02-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Stabilisation : jusqu'à quand la maintenir ?
+    verso: |
+      **À chaque phase de l'intervention**, notamment lors du passage dans l'ambulance ou vers l'hôpital, en préparant la fin de l'intervention. Suggérer à la victime de garder un certain contrôle et de pouvoir réactiver ses sensations de calme.

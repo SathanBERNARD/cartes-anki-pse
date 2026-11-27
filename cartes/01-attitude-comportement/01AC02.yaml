@@ -1,0 +1,176 @@
+code: 01AC02
+titre: Enjeux et principes
+page: 12
+date: 07-2026
+pse: 1
+themes: [securite]
+commentaire: >
+  Tableau « Rôles et missions » lu en colonnes Seul / En équipe.
+  Passages surlignés : définition du secouriste, notes 1 à 7 (maj).
+  Rattachement au déroulé : 002 (rôles et missions dans l'ordre de l'intervention).
+cartes:
+  - id: 01AC02-001
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Secouriste : comment le référentiel le définit-il ?
+    verso: |
+      Le **premier acteur opérationnel**, **formé et entraîné** à la prise en charge de personnes victimes d'un accident, d'un malaise, d'une aggravation brutale d'une maladie ou de toute situation qui interrompt leur quotidien de manière **soudaine et inattendue**, et susceptible de **déborder les capacités** individuelles ou collectives à faire face.
+
+  - id: 01AC02-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Secouriste en intervention : quels sont mes rôles, de l'arrivée sur les lieux jusqu'à l'arrivée des renforts ?
+    verso: |
+      • **Protéger** ;
+      • **accéder à la victime** ;
+      • **examiner** (bilan) ;
+      • **alerter ou faire alerter** ;
+      • **secourir** ;
+      • **surveiller** ;
+      • **aider les renforts**.
+
+  - id: 01AC02-003
+    type: basique
+    niveau: essentiel
+    themes: [securite]
+    recto: |
+      Arrivée sur les lieux, rôle « protéger » : que dois-je faire ?
+    verso: |
+      **Rechercher un danger** pour moi, la victime ou les tiers : c'est **primordial**.
+      Une **action immédiate** doit mettre tout le monde en sécurité ou compléter un dispositif existant.
+
+  - id: 01AC02-004
+    type: basique
+    niveau: essentiel
+    themes: [bilan]
+    recto: |
+      Rôle « examiner » : quel est le but du bilan ?
+    verso: |
+      **Déceler une détresse vitale et/ou psychique**, pour déterminer une **prise en charge adaptée**.
+
+  - id: 01AC02-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Rôle « alerter » : quand alerter les secours publics, et comment en équipe ?
+    verso: |
+      • Seul ou via un témoin : **le plus précocement possible** ;
+      • en équipe : dans le **respect des procédures internes** (terminaux de transmission, téléphone).
+      <i>Le téléphone portable offre de nombreux avantages : haut-parleur, échange entre la victime et le médecin…</i>
+
+  - id: 01AC02-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Rôle « surveiller » : que surveille le secouriste ?
+    verso: |
+      Une surveillance **constante**, sur le plan **physique** et **psychologique** :
+      • une éventuelle **évolution** de l'état de la victime ;
+      • l'**efficacité des moyens** mis en œuvre.
+
+  - id: 01AC02-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Arrivée des renforts : que fais-je ?
+    verso: |
+      Je **transmets les éléments de l'intervention** et je **propose mon aide** pour la suite, **dans la limite de mes compétences**.
+
+  - id: 01AC02-008
+    type: basique
+    niveau: approfondi
+    themes: [materiel]
+    recto: |
+      Secouriste en équipe : que fait-il à la prise de poste, et après une intervention ?
+    verso: |
+      • **Prise de poste** : il **vérifie le matériel**, prend connaissance des **notes internes** et fait du lien avec l'équipe ;
+      • **après l'intervention** : il veille au **reconditionnement du matériel**, contribue au **débriefing** (aspects technique et psychologique) et **transmet les documents** pour archivage.
+
+  - id: 01AC02-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Rôle « accéder à la victime » : quelle limite le secouriste doit-il respecter ?
+    verso: |
+      Il accède à la victime **dans la limite de ses qualifications et de son entraînement**. Certains accès demandent une manœuvre de sauvetage spécialisée (aquatique, secours routier…).
+
+  - id: 01AC02-010
+    type: basique
+    niveau: essentiel
+    recto: |
+      Secouriste : quels sont les 5 principes de base de son action ?
+    verso: |
+      • **Respecter les règles d'hygiène et de sécurité** ;
+      • **ne pas nuire** aux victimes ;
+      • **mettre en œuvre les techniques et utiliser le matériel** ;
+      • **s'adapter** à la situation ;
+      • **aider les autres équipes** de secours.
+
+  - id: 01AC02-011
+    type: basique
+    niveau: essentiel
+    recto: |
+      Principe « ne pas nuire » : en l'absence de risque vital, que faire d'une victime que je n'ai ni le personnel ni le matériel pour déplacer ?
+    verso: |
+      Il est souvent judicieux de la **laisser dans la position où elle se trouve** plutôt que d'essayer de la déplacer.
+
+  - id: 01AC02-012
+    type: basique
+    niveau: approfondi
+    maj: true
+    themes: [hygiene, securite]
+    recto: |
+      Principe « respecter les règles d'hygiène et de sécurité » : que doit faire le secouriste ?
+    verso: |
+      • Porter des **équipements de protection individuelle** (gilet de signalisation, casque, gants…) ;
+      • accorder de l'importance à sa **condition physique** ;
+      • adopter les **règles liées aux véhicules** (ceinture, vitesse…) ;
+      • adopter les règles de **gestes et postures** ou de manutention ;
+      • **protéger l'environnement** de l'intervention (balisage, périmètre, déchets…) ;
+      • **travailler en étroite collaboration** avec ses équipiers et responsables.
+
+  - id: 01AC02-013
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [relevage]
+    recto: |
+      Manutention : quels principes de sécurité physique et d'économie d'effort dois-je appliquer ?
+    verso: |
+      • Travailler avec les **cuisses et non le dos** ;
+      • rester **proche de la charge** ;
+      • respecter la **courbure naturelle du dos** ;
+      • **stabilité des appuis** ;
+      • **solidité des prises**.
+      Et **solliciter au maximum la victime** pour réaliser une action, en l'accompagnant, lorsque c'est possible.
+
+  - id: 01AC02-014
+    type: basique
+    niveau: approfondi
+    recto: |
+      Principe « s'adapter à la situation », sans matériel spécifique : que puis-je utiliser ?
+    verso: |
+      En l'absence de matériel spécifique : utiliser des **morceaux de vêtements** pour réaliser un tampon compressif, ou une **chaise d'ameublement** pour déplacer une victime.
+
+  - id: 01AC02-015
+    type: basique
+    niveau: approfondi
+    themes: [relevage]
+    recto: |
+      Principe « aider les autres équipes » : dans quel cas le secouriste est-il mis à disposition du responsable de l'intervention ?
+    verso: |
+      Lors de certaines techniques, notamment de **relevage ou de brancardage**, qui requièrent **plus de trois équipiers**.
+
+  - id: 01AC02-016
+    type: basique
+    niveau: approfondi
+    recto: |
+      Secouriste : pourquoi participer régulièrement à la formation continue ?
+    verso: |
+      C'est un **devoir** pour maintenir ses connaissances et compétences à jour. Elle permet :
+      • un **retour d'expérience** ;
+      • de mieux **coordonner son action** avec ses équipiers ;
+      • d'apprendre les **nouveaux matériels**, **techniques et procédures**.

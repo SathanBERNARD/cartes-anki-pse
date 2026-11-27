@@ -1,0 +1,92 @@
+code: 01PR02
+titre: Intervenir auprès d'un enfant
+page: 19
+date: 11-2021
+pse: 1
+themes: [psychologie, pediatrie]
+commentaire: >
+  Aucun passage surligné. Rattachement au déroulé : abord relationnel, tout au
+  long de l'intervention.
+cartes:
+  - id: 01PR02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Enfant conscient pris en charge : qui s'en occupe ?
+    verso: |
+      **Un seul et même secouriste**, qui assure une **continuité** auprès de l'enfant.
+
+  - id: 01PR02-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Enfant conscient : comment adapter ma communication ?
+    verso: |
+      • Me placer **à sa hauteur**, avec une voix posée et une tonalité grave ;
+      • lui **parler directement**, quel que soit son âge, même un bébé, avec des **mots simples et honnêtes** ;
+      • utiliser son **imagination** (outils présentés comme des petits robots, références de dessins animés ou de contes).
+
+  - id: 01PR02-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Enfant conscient : que fais-je, en plus de lui parler ?
+    verso: |
+      • **Impliquer les parents** au maximum, si possible l'installer **dans leurs bras** ;
+      • lui demander sa **participation** (« Dis-moi dans quelle position tu te sens le mieux ») ;
+      • **évaluer sa douleur** ;
+      • **couvrir au plus vite** une plaie, une déformation ou tout ce qui l'angoisse ;
+      • utiliser une **peluche**, ou de préférence son doudou ou sa tétine.
+
+  - id: 01PR02-004
+    type: basique
+    niveau: essentiel
+    themes: [bilan]
+    recto: |
+      Enfant : comment évaluer sa douleur selon son âge ?
+    verso: |
+      • **Au-delà de 5 ans** : **échelles d'auto-évaluation** adaptées à l'âge et à la compréhension ;
+      • **en dessous de 5 ans** : appréciation des **modifications physiques et comportementales** (pleurs, crispations, agitation…).
+
+  - id: 01PR02-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Enfant : à quoi sert la peluche du matériel secouriste ?
+    verso: |
+      • **Créer un lien** plus rapidement et servir de **médiateur** ;
+      • **prévenir des gestes** en les montrant d'abord sur elle ;
+      • permettre à l'enfant de **montrer où il a mal** ;
+      • **détourner son attention** pendant les gestes, et de sa douleur ou de ses angoisses.
+
+  - id: 01PR02-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Enfant, tout au long de l'intervention : que dois-je **éviter** ?
+    verso: |
+      • **Mentir** (« ça ne fait pas mal ») ;
+      • l'**obliger à parler** ;
+      • **banaliser ou dramatiser** ;
+      • **encourager les attitudes héroïques** (« sois courageux ») ;
+      • **menacer**.
+
+  - id: 01PR02-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Enfant : que dire ou faire à la place de « ça ne fait pas mal », « sois courageux » ou d'une menace ?
+    verso: |
+      • Annoncer : « **il est possible que tu sentes quelque chose. Dis-le-moi** » ;
+      • l'**autoriser à exprimer ses émotions** (« tu peux pleurer si tu en as besoin ») ;
+      • le **valoriser** et l'**encourager** dans ses comportements adaptés ;
+      • le **rassurer sur la fin de la situation de danger**.
+
+  - id: 01PR02-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Enfant exposé à un événement grave : pourquoi l'impact psychologique est-il double ?
+    verso: |
+      • Le stress affecte ses capacités de **compréhension et d'expression** : il ne peut pas toujours mettre des mots sur l'événement, et se **mure** souvent **dans le silence** ;
+      • aux côtés de ses parents, il peut être confronté à **leurs vulnérabilités** et perdre ce qui fait sa **sécurité**. Il peut aussi paraître **faussement calme** pour protéger son parent.
