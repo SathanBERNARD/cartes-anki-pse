@@ -1,0 +1,42 @@
+code: 05FT13
+titre: Administration d'oxygène par insufflation
+page: 148
+date: 12-2022
+pse: 1
+themes: [arret-cardiaque, oxygene]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 05FT13-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Ventilation à l'insufflateur manuel avec une source d'oxygène : quel débit ?
+    verso: |
+      **15 l/min**, puis ajusté à la SpO2 dès qu'elle est mesurable de façon fiable. **Sans SpO2 fiable, ne pas réduire le débit.**
+
+  - id: 05FT13-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Insufflateur manuel : l'oxygène n'arrive plus. Dois-je arrêter la ventilation ?
+    verso: |
+      **En aucun cas** : l'insufflateur permet une ventilation **à l'air** grâce à ses valves. Et l'oxygène **ne doit pas retarder la RCP**.
+
+  - id: 05FT13-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Oxygène par insufflation : comment le mettre en place, et comment vérifier ?
+    verso: |
+      **Ouvrir la bouteille**, **connecter le tuyau** au débitmètre puis au **ballon réserve**, **régler 15 l/min**, insuffler.
+      Le **ballon réserve ne doit jamais être complètement aplati**.
+
+  - id: 05FT13-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Ballon réserve sur l'insufflateur : quelle concentration d'oxygène permet-il ?
+    verso: |
+      Proche de **85 %** à **15 l/min**.

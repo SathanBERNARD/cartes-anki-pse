@@ -1,0 +1,97 @@
+code: 05FT11
+titre: Ventilation artificielle par un insufflateur manuel
+page: 143
+date: 06-2018
+pse: 1
+themes: [arret-cardiaque, voies-aeriennes, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 05FT11-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Ventilation artificielle : chez quelles victimes est-elle nécessaire ?
+    verso: |
+      Après **libération des voies aériennes**, chez une victime :
+      • en **arrêt respiratoire** ;
+      • avec une **respiration agonique**, fréquence **≤ 6 mouvements/min**.
+
+  - id: 05FT11-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Insufflateur manuel : comment tenir le masque avec la technique de la **pince C-E** ?
+    verso: |
+      • **Pouce** sur le masque au-dessus du **nez**, **index** sur la base au-dessus de la **lèvre inférieure** : ils forment le **C** ;
+      • **3 autres doigts en crochet sous le menton**, qui le **tirent vers le haut** : ils forment le **E** ;
+      • **pression vers le bas** avec pouce et index, **vers le haut** avec les autres doigts.
+      <i>Cette pince assure l'étanchéité du masque tout en maintenant les voies aériennes libres.</i>
+
+  - id: 05FT11-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Insufflateur manuel : comment insuffler ?
+    verso: |
+      **Comprimer le ballon progressivement**, **environ 1 seconde**, **jusqu'au début du soulèvement du thorax**, puis **relâcher dès que la poitrine se soulève**, en maintenant le masque.
+
+  - id: 05FT11-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Masque d'insufflation : comment le poser sur le visage ?
+    verso: |
+      **Sommet du triangle sur la racine du nez**, puis **rabattre la base vers le menton**, sans appuyer sur les yeux.
+
+  - id: 05FT11-005
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Ventilation artificielle : la victime **vomit**. Que fais-je ?
+    verso: |
+      • **Interrompre immédiatement** la ventilation ;
+      • **tourner la victime sur le côté** ;
+      • **dégager aux doigts** les débris solides volumineux ;
+      • **aspirer** les liquides si possible ;
+      • la **remettre sur le dos** et **reprendre** la ventilation.
+
+  - id: 05FT11-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Insufflateur manuel à deux secouristes : qui fait quoi, et pourquoi ?
+    verso: |
+      • **Secouriste 1** : tient le **masque à deux mains** (pince C-E symétrique) et la **bascule de la tête** ;
+      • **secouriste 2** : **comprime le ballon** d'une main.
+      <i>Cette technique améliore l'étanchéité du masque.</i>
+
+  - id: 05FT11-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Ventilation artificielle : quel risque si l'insufflation est trop rapide ou trop volumineuse ?
+    verso: |
+      Un **passage de l'air dans l'estomac**, puis une **régurgitation** qui encombre les voies aériennes et compromet la réanimation (plus fréquent chez l'**enfant** et le **nouveau-né**).
+
+  - id: 05FT11-008
+    type: basique
+    niveau: approfondi
+    themes: [pediatrie]
+    recto: |
+      Insufflateurs manuels : quels volumes de ballon selon le poids ?
+    verso: |
+      • **Adulte** (> 25 kg) : **1 400 à 2 000 ml** ;
+      • **pédiatrique** (2,5 à 25 kg) : **400 à 500 ml** ;
+      • **prématuré** (< 2,5 kg) : **200 à 250 ml**, réservé au prématuré, **inefficace** pour le nouveau-né à terme ou le nourrisson.
+
+  - id: 05FT11-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Ventilation artificielle : comment juger de son efficacité ?
+    verso: |
+      Un **début de soulèvement de la poitrine** à chaque insufflation et **pas de fuite d'air** au masque.

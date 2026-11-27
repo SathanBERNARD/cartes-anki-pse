@@ -1,0 +1,112 @@
+code: 05PR04
+titre: Arrêt cardiaque en équipe
+page: 138
+date: 07-2026
+pse: 1
+themes: [arret-cardiaque]
+commentaire: >
+  Fiche à date surlignée : toutes les cartes « maj::2026 ». Tableau des fréquences
+  d'insufflation recopié. Rattachement : LOGI05.
+cartes:
+  - id: 05PR04-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Arrêt cardiaque, **en équipe avec matériel** : que fais-je ?
+    verso: |
+      • **Retirer délicatement** tout corps étranger visible et facilement accessible dans la bouche ;
+      • **débuter immédiatement la RCP** ;
+      • le plus tôt possible, sans interrompre le massage : **mettre en œuvre le DAE** et **administrer de l'oxygène** par insufflation ;
+      • **poursuivre la RCP** jusqu'à une demande d'interruption du DAE ou le relais médicalisé.
+
+  - id: 05PR04-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    themes: [pediatrie]
+    recto: |
+      RCP : quel rythme compressions / insufflations chez l'adulte, et chez l'enfant et le nourrisson ?
+    verso: |
+      • **Adulte** : **30 compressions / 2 insufflations** ;
+      • **enfant et nourrisson** : **15 compressions / 2 insufflations**.
+
+  - id: 05PR04-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Le DAE vient de délivrer, ou non, un choc : que fais-je ?
+    verso: |
+      **Reprendre la RCP immédiatement**, **sans attendre ses instructions vocales**.
+
+  - id: 05PR04-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      RCP : la poitrine ne se soulève pas après 2 insufflations. Que fais-je ?
+    verso: |
+      • **Envisager une obstruction** des voies aériennes ;
+      • **vérifier la bouche** après chaque cycle de compressions ;
+      • **retirer prudemment** le corps étranger s'il est accessible.
+
+  - id: 05PR04-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Arrêt cardiaque, **2 secouristes** : comment s'organiser avec et sans DAE ? Et à 3 ?
+    verso: |
+      • **Sans DAE** : l'un **masse**, l'autre **va chercher un DAE** et **demande un renfort médical** ;
+      • **avec DAE** : l'un **masse**, l'autre **met en œuvre le DAE**, puis demande le renfort **après la première analyse** ;
+      • **à 3 ou plus** : **alerte, RCP et DAE simultanément**.
+
+  - id: 05PR04-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      RCP à plusieurs intervenants formés : quand se relayer ?
+    verso: |
+      **Lors des analyses du DAE**, ou **toutes les 2 minutes environ**. Un intervenant peut jouer le rôle de **« coach »** (guider, encourager, corriger).
+
+  - id: 05PR04-007
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Réanimation : la victime montre des **signes de vie** (respire efficacement, bouge, ouvre les yeux). Que fais-je ?
+    verso: |
+      • **Cesser** compressions et ventilation ;
+      • la garder **strictement allongée** ;
+      • **bilan en repartant du 2e regard** ;
+      • **surveiller en permanence** conscience et respiration ;
+      • la **protéger** du froid, du chaud, des intempéries ;
+      • **me tenir prêt à reprendre la RCP**.
+      <i>Pourquoi : le risque de récidive de l'arrêt cardiaque est majeur.</i>
+
+  - id: 05PR04-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Contrôle du pouls à partir de 3 secouristes : un pouls est perçu mais la ventilation est absente ou anormale (≤ 6/min). Que fais-je ?
+    verso: |
+      • **Interrompre les compressions** ;
+      • **poursuivre les insufflations** : **10/min** (adulte, enfant), **20/min** (nourrisson), **30/min** (nouveau-né) ;
+      • **contrôler le pouls en permanence** et être prêt à reprendre les compressions.
+
+  - id: 05PR04-009
+    type: basique
+    niveau: essentiel
+    themes: [psychologie]
+    recto: |
+      Arrêt cardiaque : un témoin a commencé la réanimation avant notre arrivée. Que fais-je pour lui ?
+    verso: |
+      L'équipe **prend le relais**. Sans retarder l'action, un équipier **évalue son état émotionnel**, le **rassure sur la qualité de son intervention** et **valorise son action**.
+
+  - id: 05PR04-010
+    type: basique
+    niveau: approfondi
+    recto: |
+      RCP en équipe : aspiration des sécrétions, canule oropharyngée, port de gants… peuvent-ils retarder la RCP ?
+    verso: |
+      **Non** : aucune action ne doit **retarder, empêcher ou interrompre la RCP**. La canule se met en place si la ventilation est **inefficace** par difficulté à maintenir les voies aériennes libres.

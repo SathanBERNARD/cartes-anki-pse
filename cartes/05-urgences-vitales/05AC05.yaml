@@ -1,0 +1,122 @@
+code: 05AC05
+titre: Arrêt cardiaque
+page: 135
+date: 07-2026
+pse: 1
+themes: [arret-cardiaque]
+commentaire: >
+  Passages surlignés : définition, « arrêt cardiaque » (p. 137) (maj).
+  Tableau 14 contrôlé sur le rendu image. Rattachement : LOGI00-005, LOGI05.
+cartes:
+  - id: 05AC05-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      La victime **ne répond pas**, **ne réagit pas**, et **ne respire pas** ou a une **respiration agonique** : de quoi s'agit-il ?
+    verso: |
+      D'un **arrêt cardiaque**.
+      <i>Parfois accompagné d'une courte période de mouvements saccadés ressemblant à des convulsions.</i>
+
+  - id: 05AC05-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Qu'est-ce qu'une respiration **agonique** ?
+    verso: |
+      Des mouvements ventilatoires **inefficaces**, **bruyants**, **anarchiques** et **lents** : **moins de 1 mouvement en 10 secondes** (**≤ 6 mouvements/min**).
+
+  - id: 05AC05-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Arrêt cardiaque : comment le référentiel le définit-il ?
+    verso: |
+      Le cœur **ne fonctionne plus**, ou fonctionne de façon **anarchique**, et **ne permet plus d'assurer l'oxygénation du cerveau**.
+
+  - id: 05AC05-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime qui a perdu connaissance, **pouls absent ou douteux**, **même avec des mouvements ventilatoires** : que fais-je ?
+    verso: |
+      **Débuter ou poursuivre une RCP**.
+      <i>Pourquoi : une RCP précoce peut entraîner une reprise de mouvements ventilatoires grâce au massage, sans reprise de circulation.</i>
+
+  - id: 05AC05-005
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Arrêt cardiaque : quels sont les maillons de la chaîne de survie ?
+    verso: |
+      • **Reconnaître** les signes annonciateurs ou l'arrêt cardiaque ;
+      • **alerter précocement** les secours médicalisés ;
+      • **RCP précoce** ;
+      • **défibrillation précoce**.
+      Puis une prise en charge médicale précoce.
+
+  - id: 05AC05-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Défibrillateur automatisé externe : combien de chances de survie chaque minute gagnée apporte-t-elle ?
+    verso: |
+      Environ **10 %** de chances de survie en plus. La chaîne de survie peut faire passer le taux de survie **de 4 à 40 %**.
+
+  - id: 05AC05-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Arrêt cardiaque chez l'adulte : quels signes peuvent l'annoncer ?
+    verso: |
+      Une **douleur serrant la poitrine**, **permanente**, **angoissante**, pouvant irradier dans le **cou** et les **bras**, parfois avec une **difficulté à respirer** et des **sueurs**.
+
+  - id: 05AC05-008
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    recto: |
+      Arrêt cardiaque : quelle origine le plus souvent chez l'adulte, et chez l'enfant et le nourrisson ?
+    verso: |
+      • **Adulte** : le plus souvent **cardiaque** ;
+      • **enfant et nourrisson** : le plus souvent **respiratoire** (manque d'oxygène) : étouffement, strangulation, obstruction complète des voies aériennes, noyade.
+
+  - id: 05AC05-009
+    type: basique
+    niveau: essentiel
+    recto: |
+      Arrêt cardiaque : dans quels cas de décès certain ne pas réaliser la réanimation ?
+    verso: |
+      **Tête séparée du tronc**, victime **déchiquetée**, **démembrée** ou en état de **raideur cadavérique**.
+
+  - id: 05AC05-010
+    type: basique
+    niveau: approfondi
+    recto: |
+      Arrêt cardiaque : en combien de temps apparaissent les lésions cérébrales sans geste de secours ?
+    verso: |
+      En **quelques secondes** chez l'enfant ou le nourrisson, en **quelques minutes** chez l'adulte. Les chances de survie deviennent quasiment nulles en **environ 8 minutes** chez l'adulte.
+
+  - id: 05AC05-011
+    type: basique
+    niveau: approfondi
+    recto: |
+      Arrêt cardiaque : avec prise de pouls, victime sans conscience, **qui ne respire pas** mais dont le **pouls est perçu** : que faire ?
+    verso: |
+      Des **insufflations**.
+      <i>Cette situation se rencontre lors d'un arrêt ventilatoire initial, le plus souvent d'origine toxique (overdose) : les insufflations évitent l'arrêt cardiaque.</i>
+
+  - id: 05AC05-012
+    type: basique
+    niveau: approfondi
+    recto: |
+      Arrêt cardiaque d'origine respiratoire chez l'adulte : quelles causes ?
+    verso: |
+      • **Obstruction complète** des voies aériennes après échec des manœuvres ;
+      • **traumatisme** du crâne, du rachis ou du thorax ;
+      • **noyade**, **électricité**, **pendaison**.
+      Il peut aussi suivre une **hémorragie** importante.

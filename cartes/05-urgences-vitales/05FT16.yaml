@@ -1,0 +1,149 @@
+code: 05FT16
+titre: Utilisation d'un défibrillateur automatisé externe
+page: 153
+date: 07-2026
+pse: 1
+themes: [arret-cardiaque, materiel]
+commentaire: >
+  Passages surlignés : RCP pendant la pose des électrodes, « à même la peau »,
+  positions des électrodes selon le poids (25 kg), position antéro-postérieure,
+  soutien-gorge (maj).
+cartes:
+  - id: 05FT16-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      DAE : quelles sont les 5 étapes de sa mise en œuvre ?
+    verso: |
+      • **Mise en marche** ;
+      • **connexion des électrodes** ;
+      • **analyse** du rythme ;
+      • **délivrance du choc** si indiqué ;
+      • **arrêt** de l'appareil (seulement à la demande du médecin des services de secours).
+
+  - id: 05FT16-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      DAE : où coller les électrodes chez l'adulte et l'enfant de **plus de 25 kg** ?
+    verso: |
+      **À même la peau** (position antéro-latérale) :
+      • l'une **juste sous la clavicule droite**, contre le **bord droit du sternum** ;
+      • l'autre sur le **côté gauche**, **5 à 10 cm sous l'aisselle**.
+
+  - id: 05FT16-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [pediatrie]
+    tags: [prio::vitale]
+    recto: |
+      DAE : où coller les électrodes chez le nourrisson et l'enfant de **moins de 25 kg** ?
+    verso: |
+      • L'une **devant, au milieu du thorax** ;
+      • l'autre **dans le dos, entre les omoplates**.
+      Sans électrodes pédiatriques : **utiliser les électrodes adultes**.
+
+  - id: 05FT16-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      DAE : que fais-je pendant la pose des électrodes ?
+    verso: |
+      Je **continue la RCP**.
+
+  - id: 05FT16-005
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      DAE, analyse du rythme puis choc indiqué : que fais-je ?
+    verso: |
+      • Pendant l'analyse, si l'appareil le demande : **arrêter la RCP** et **ne plus toucher la victime** ;
+      • choc indiqué : **respecter les indications**, **m'écarter**, **appuyer sur le bouton** si demandé ;
+      • **reprendre la RCP immédiatement** après le choc.
+
+  - id: 05FT16-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      DAE : poitrine **humide** ou très **velue**, que fais-je avant de coller les électrodes ?
+    verso: |
+      • Humide : **sécher la poitrine** ;
+      • très velue : **raser** l'endroit des électrodes.
+
+  - id: 05FT16-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      DAE : la victime porte un **stimulateur ou défibrillateur implanté** (bosse et cicatrice sous la clavicule droite). Où coller l'électrode ?
+    verso: |
+      À **un travers de main** du boîtier implanté.
+
+  - id: 05FT16-008
+    type: basique
+    niveau: essentiel
+    recto: |
+      DAE : la victime porte un **timbre médicamenteux** (patch) à l'endroit de l'électrode. Que fais-je ?
+    verso: |
+      **Retirer le timbre** et **essuyer la zone** avant de coller l'électrode.
+      <i>Pourquoi : sinon le choc peut être inefficace ou brûler la victime.</i>
+
+  - id: 05FT16-009
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      DAE : victime sur une **surface mouillée**, **métallique**, ou en présence de **gaz inflammable ou explosif** : que fais-je ?
+    verso: |
+      • **Surface mouillée** : la dégager sur une **surface sèche** ;
+      • **surface métallique ou conductrice** : la dégager ou **glisser un isolant** dessous ;
+      • **gaz inflammable ou explosif** : la **dégager en urgence** du milieu, puis poursuivre en lieu sûr.
+
+  - id: 05FT16-010
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      DAE : la victime porte un soutien-gorge. Que fais-je ?
+    verso: |
+      Il peut être **simplement déplacé** pour placer les électrodes.
+
+  - id: 05FT16-011
+    type: basique
+    niveau: approfondi
+    recto: |
+      DAE : le défibrillateur demande de connecter les électrodes alors qu'elles sont posées. Que fais-je ?
+    verso: |
+      • **Poursuivre la RCP** ;
+      • **vérifier les connexions** ;
+      • **appuyer fermement** sur les électrodes ;
+      • si besoin, **nettoyer, raser, sécher** la peau et **remplacer** les électrodes.
+
+  - id: 05FT16-012
+    type: basique
+    niveau: approfondi
+    recto: |
+      DAE : que vérifier avant chaque utilisation ?
+    verso: |
+      • **Batterie** insérée ;
+      • **aucun témoin d'alerte** ;
+      • **pas de dommage** externe ;
+      • **électrodes non périmées** (deux paires, jamais pliées) ;
+      • **accessoires** présents (ciseaux, de quoi sécher, rasoir).
+
+  - id: 05FT16-013
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      DAE, position **antéro-postérieure** (adulte et enfant > 25 kg) : quand, et où placer les électrodes ?
+    verso: |
+      Si la position antéro-latérale est **impossible**, ou **sur indication médicale** (chocs successifs inefficaces) :
+      • **antérieure** : côté gauche de la poitrine, entre la ligne médiane et le mamelon ;
+      • **postérieure** : à gauche de la colonne, juste sous l'omoplate.

@@ -1,0 +1,69 @@
+code: 05FT12
+titre: Ventilation artificielle par une méthode orale
+page: 146
+date: 12-2023
+pse: 1
+themes: [arret-cardiaque, voies-aeriennes]
+commentaire: "Passage surligné : écran facial ou masque de poche (maj)."
+cartes:
+  - id: 05FT12-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Bouche-à-bouche chez l'adulte ou l'enfant : comment le réaliser ?
+    verso: |
+      • **Basculer la tête en arrière** ;
+      • **pincer le nez** en maintenant la bascule ;
+      • **ouvrir légèrement la bouche**, menton élevé ;
+      • inspirer sans excès, **bouche largement ouverte autour de la sienne** en appuyant fermement ;
+      • **insuffler environ 1 seconde** jusqu'au début du soulèvement de la poitrine ;
+      • me redresser, vérifier l'affaissement, et **insuffler une seconde fois**.
+
+  - id: 05FT12-002
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    tags: [prio::vitale]
+    recto: |
+      Bouche-à-bouche chez le **nourrisson** ou le **nouveau-né** : qu'est-ce qui change ?
+    verso: |
+      • Tête en **position neutre**, menton élevé ;
+      • **englober avec ma bouche à la fois sa bouche et son nez**.
+
+  - id: 05FT12-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Ventilation orale : combien de temps au maximum pour les 2 insufflations ?
+    verso: |
+      **5 secondes au maximum**.
+      <i>Pourquoi : pour ne pas retarder la reprise des compressions thoraciques.</i>
+
+  - id: 05FT12-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Bouche-à-bouche : la poitrine ne se soulève pas. Que vérifier ?
+    verso: |
+      • La **position de la tête** et le **menton élevé** ;
+      • l'**étanchéité** (pas de fuite d'air) ;
+      • la présence d'un **corps étranger** dans la bouche, à retirer avec les doigts si nécessaire.
+
+  - id: 05FT12-005
+    type: basique
+    niveau: approfondi
+    maj: true
+    recto: |
+      Ventilation orale : avec quoi le secouriste peut-il se protéger ?
+    verso: |
+      Un **écran facial** ou un **masque de poche**.
+
+  - id: 05FT12-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Bouche-à-bouche : pourquoi l'air expiré du sauveteur suffit-il ?
+    verso: |
+      Sa **part résiduelle d'oxygène** est **suffisante** pour assurer l'efficacité de la technique.

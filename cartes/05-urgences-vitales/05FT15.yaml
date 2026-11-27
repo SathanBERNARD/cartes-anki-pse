@@ -1,0 +1,84 @@
+code: 05FT15
+titre: Aspiration de mucosité
+page: 151
+date: 12-2022
+pse: 1
+themes: [voies-aeriennes, materiel]
+commentaire: "Aucun passage surligné. Tableau 15 (sondes, dépressions) non détaillé en cartes."
+cartes:
+  - id: 05FT15-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime qui a perdu connaissance : **gargouillements** pendant la respiration ou la ventilation, ou **vomissures, salive, sang** qui sortent par la bouche ou le nez. Que faire ?
+    verso: |
+      Une **aspiration des sécrétions** : ses voies aériennes sont **encombrées**.
+
+  - id: 05FT15-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Aspiration de mucosités : quand la réaliser ?
+    verso: |
+      • Après une **LVA**, et si nécessaire après la mise en **PLS** (perte de connaissance non traumatique) ;
+      • **pendant les compressions thoraciques**, pour ne pas les interrompre ;
+      • lors de la prise en charge d'un **nouveau-né** qui n'est pas en bonne santé.
+
+  - id: 05FT15-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Aspiration : quelle durée maximale pour chaque manœuvre ?
+    verso: |
+      **10 secondes chez l'adulte**, **5 secondes** dans les autres cas.
+      <i>Pourquoi : limiter le manque d'oxygène (hypoxie).</i>
+
+  - id: 05FT15-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Puis-je aspirer le fond de la gorge d'une victime **consciente** ?
+    verso: |
+      **Non, c'est proscrit** : cela provoque le plus souvent un **vomissement**.
+
+  - id: 05FT15-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Aspiration de mucosités : comment la réaliser ?
+    verso: |
+      • Me **protéger** (gants, masque, lunettes) ;
+      • raccorder la **sonde stérile**, mettre en marche et régler l'aspiration ;
+      • **ouvrir la bouche**, introduire la sonde **doucement**, **perpendiculaire au visage**, jusqu'à ce qu'elle bute ;
+      • aspirer en **retirant progressivement** la sonde avec des **mouvements de rotation** ;
+      • retirer avec les doigts ce qui ne peut pas être aspiré.
+
+  - id: 05FT15-006
+    type: basique
+    niveau: essentiel
+    themes: [accouchement, pediatrie]
+    recto: |
+      Aspiration du **nouveau-né** à la naissance : dans quel ordre, et à quelle profondeur ?
+    verso: |
+      • **D'abord la bouche**, sans enfoncer la sonde de **plus de 5 cm** ;
+      • **puis chaque narine**, perpendiculairement, sans dépasser **1 cm**.
+      <i>Pourquoi : le nouveau-né respire par le nez ; aspirer les narines d'abord pourrait lui faire inhaler les sécrétions de la bouche.</i>
+
+  - id: 05FT15-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Aspiration : où placer le matériel, et comment éviter de blesser les muqueuses ?
+    verso: |
+      Le matériel monté et prêt est **systématiquement placé à côté de la tête** de toute victime qui a perdu connaissance.
+      Éviter l'**effet ventouse** en **ouvrant ponctuellement la prise d'air**. Une canule oropharyngée n'empêche pas l'aspiration.
+
+  - id: 05FT15-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Aspiration : comment savoir qu'elle est efficace ?
+    verso: |
+      La respiration spontanée ou les insufflations sont devenues **silencieuses**.

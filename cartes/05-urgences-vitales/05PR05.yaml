@@ -1,0 +1,68 @@
+code: 05PR05
+titre: Arrêt cardiaque en sauveteur isolé
+page: 140
+date: 07-2026
+pse: 1
+themes: [arret-cardiaque]
+commentaire: "Fiche à date surlignée : toutes les cartes « maj::2026 »."
+cartes:
+  - id: 05PR05-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Arrêt cardiaque, je suis **seul**, **sans matériel**, **personne autour** : que fais-je ?
+    verso: |
+      • **Alerter** : avec un portable, **activer le haut-parleur** et **débuter la RCP en même temps** ; sans téléphone ni réseau, **quitter la victime pour alerter** puis revenir ;
+      • si un **DAE est proche**, le mettre en œuvre le plus tôt possible ;
+      • **RCP** : **30/2** (adulte), **15/2** (enfant, nourrisson).
+
+  - id: 05PR05-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Arrêt cardiaque, sauveteur isolé : **un tiers est présent**. Que lui demander ?
+    verso: |
+      **D'alerter les secours** et de **ramener et installer un DAE**, pendant que je **débute immédiatement la RCP**.
+
+  - id: 05PR05-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Sauveteur seul : puis-je quitter la victime pour aller chercher le DAE ?
+    verso: |
+      Oui **s'il est à proximité**, facilement accessible, et que je peux le récupérer **sans quitter la victime plus de 10 secondes**. Sinon, je fais la **RCP** jusqu'à ce qu'on me l'apporte.
+
+  - id: 05PR05-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      RCP : les insufflations sont impossibles (répulsion, maladie contagieuse, vomissements, traumatisme de la face…). Que fais-je ?
+    verso: |
+      **Uniquement des compressions thoraciques en continu**, à **100 à 120 par minute**.
+
+  - id: 05PR05-005
+    type: basique
+    niveau: approfondi
+    themes: [hygiene]
+    recto: |
+      Arrêt cardiaque en période d'épidémie (transmission respiratoire) : comment adapter ma conduite ?
+    verso: |
+      • **Me protéger** si possible avec un masque ;
+      • apprécier la respiration en **regardant le ventre et la poitrine** (sans me pencher sur le visage) ;
+      • **couvrir la bouche et le nez** de la victime (tissu, masque) ;
+      • **compressions seules** ;
+      • **au pied de la victime** lors du choc ;
+      • **me laver les mains** dès que possible.
+
+  - id: 05PR05-006
+    type: basique
+    niveau: approfondi
+    themes: [pediatrie]
+    recto: |
+      Arrêt cardiaque en période d'épidémie : dans quels cas le bouche-à-bouche est-il laissé à l'appréciation du sauveteur ?
+    verso: |
+      • Le sauveteur **vit sous le même toit** que la victime ;
+      • la victime est un **enfant** ou un **nourrisson**.

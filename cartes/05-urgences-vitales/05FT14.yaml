@@ -1,0 +1,52 @@
+code: 05FT14
+titre: Mise en place d'une canule oropharyngée
+page: 149
+date: 06-2018
+pse: 1
+themes: [arret-cardiaque, voies-aeriennes, materiel]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 05FT14-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Canule oropharyngée : quand la mettre en place ?
+    verso: |
+      Victime en **arrêt cardiaque**, quand j'ai des **difficultés à maintenir ses voies aériennes libres** pour la ventilation au masque (victime **obèse**, **cou court**, **RCP prolongée**).
+
+  - id: 05FT14-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Canule oropharyngée chez une victime qui **n'est pas** en arrêt cardiaque : quel risque ?
+    verso: |
+      Des **vomissements** et l'**inhalation de vomissures**, qui compromettent la survie.
+
+  - id: 05FT14-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Canule oropharyngée : comment choisir la taille ?
+    verso: |
+      Une taille égale à la **distance entre les incisives et l'angle de la mandibule**.
+
+  - id: 05FT14-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Canule oropharyngée chez l'**adulte** : comment l'introduire ? Et chez l'enfant ?
+    verso: |
+      • **Adulte** : **concavité vers le nez** jusqu'au **palais**, puis **rotation de 180°** en l'enfonçant jusqu'à ce que la **collerette touche les lèvres** ;
+      • **enfant, nourrisson, nouveau-né** : **concavité vers le menton**, enfoncée directement, sans rotation.
+      Ne pas entraîner la langue en arrière.
+
+  - id: 05FT14-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Canule oropharyngée : comment savoir qu'elle est bien posée ?
+    verso: |
+      • La **collerette** arrive au contact des lèvres et **y reste sans forcer** ;
+      • la **ventilation artificielle est facilitée**.
+      <i>Une mise en force peut blesser la bouche ; la canule nasopharyngée est réservée à un usage médical ou paramédical.</i>

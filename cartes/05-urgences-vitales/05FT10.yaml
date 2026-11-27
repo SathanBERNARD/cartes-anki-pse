@@ -1,0 +1,112 @@
+code: 05FT10
+titre: Compressions thoraciques
+page: 141
+date: 07-2026
+pse: 1
+themes: [arret-cardiaque]
+commentaire: >
+  Passages surlignés : indication, plan dur, position des mains chez l'adulte et
+  des pouces chez le nourrisson (maj).
+cartes:
+  - id: 05FT10-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Compressions thoraciques : quand sont-elles nécessaires ?
+    verso: |
+      • **Arrêt cardiaque** ;
+      • victime qui a **perdu connaissance après une obstruction** des voies aériennes ;
+      • **nouveau-né** en **détresse à la naissance**.
+
+  - id: 05FT10-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Compressions thoraciques : quelles règles communes à tous les âges ?
+    verso: |
+      • Victime **sur le dos**, de préférence sur un **plan dur** (sans retarder la RCP) ;
+      • **appuyer verticalement**, **pas sur les côtes** ;
+      • **100 à 120 compressions par minute** ;
+      • temps de **compression = temps de relâchement** ;
+      • laisser le **thorax reprendre sa forme** sans décoller les mains.
+
+  - id: 05FT10-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Compressions thoraciques chez l'**adulte** : position des mains et profondeur ?
+    verso: |
+      • **Talon d'une main au centre de la poitrine**, sur la **moitié inférieure du sternum**, l'autre main dessus, **doigts entrecroisés** et relevés ;
+      • **bras tendus**, **coudes verrouillés** ;
+      • profondeur **environ 5 cm**, **sans dépasser 6 cm**.
+
+  - id: 05FT10-004
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    tags: [prio::vitale]
+    recto: |
+      Compressions thoraciques chez l'**enfant** : position et profondeur ?
+    verso: |
+      **Talon d'une seule main** au centre de la poitrine (moitié inférieure du sternum), bras tendu, profondeur **un tiers de l'épaisseur du thorax**, soit **environ 5 cm**.
+      <i>Enfant grand ou sauveteur petit : la technique de l'adulte peut être utilisée.</i>
+
+  - id: 05FT10-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [pediatrie]
+    tags: [prio::vitale]
+    recto: |
+      Compressions thoraciques chez le **nourrisson** ou le **nouveau-né** : position et profondeur ?
+    verso: |
+      **Mains autour du thorax**, **pulpe des deux pouces l'un sur l'autre** sur la **moitié inférieure du sternum**, profondeur **un tiers de l'épaisseur**, soit **environ 4 cm**.
+
+  - id: 05FT10-006
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Pendant les compressions, la victime a une **respiration agonique** : dois-je arrêter ?
+    verso: |
+      **Non** : la respiration agonique **ne doit pas faire interrompre** les compressions.
+
+  - id: 05FT10-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Compressions thoraciques à plusieurs sauveteurs : quand relayer celui qui comprime ?
+    verso: |
+      **Toutes les 2 minutes**, en interrompant le moins possible ; avec un DAE, **pendant l'analyse**.
+
+  - id: 05FT10-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Compressions thoraciques : quel débit cardiaque assurent-elles, et pourquoi le temps de relâchement compte-t-il ?
+    verso: |
+      Environ **20 à 30 % du débit cardiaque normal** chez l'adulte, suffisant pour oxygéner cerveau et cœur en attendant le choc.
+      Un relâchement égal à la compression permet au thorax de reprendre sa forme et au **cœur de se remplir de sang**.
+
+  - id: 05FT10-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Compressions thoraciques : comment savoir qu'elles sont efficaces ?
+    verso: |
+      • **Reprise normale de la respiration** ;
+      • **recoloration** de la victime ;
+      • **pouls perçu** à chaque compression (de préférence **fémoral**).
+
+  - id: 05FT10-010
+    type: basique
+    niveau: approfondi
+    recto: |
+      Compressions thoraciques : quels risques, et doivent-ils réduire leur vigueur ?
+    verso: |
+      Mauvaise position, compression trop forte ou non verticale : **fractures de côtes**, **contusion pulmonaire**. Ces risques **ne doivent pas diminuer la vigueur** des compressions.
