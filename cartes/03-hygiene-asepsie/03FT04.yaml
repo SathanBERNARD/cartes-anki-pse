@@ -1,0 +1,40 @@
+code: 03FT04
+titre: Retrait des gants à usage unique
+page: 52
+date: 07-2026
+pse: 1
+themes: [hygiene]
+commentaire: "Passage surligné : « des gants à usage unique » (dans la justification, maj)."
+cartes:
+  - id: 03FT04-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Gants à usage unique : quand les retirer selon la technique ?
+    verso: |
+      • À la **fin de chaque action de secours** ;
+      • **chaque fois qu'ils sont souillés**.
+      <i>Pourquoi une technique : les gants peuvent contaminer les mains du secouriste au retrait, ou une autre personne.</i>
+
+  - id: 03FT04-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Gants à usage unique : comment les retirer ?
+    verso: |
+      • Saisir un gant **au poignet**, sans toucher la peau, et le retirer **en le retournant** ;
+      • **rouler le gant retiré dans la paume** de l'autre main ;
+      • glisser un ou deux doigts **à l'intérieur de l'autre gant**, sans toucher sa face externe ;
+      • le retirer **en le retournant** ;
+      • jeter les gants **directement dans l'emballage DASRI**.
+
+  - id: 03FT04-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Retrait des gants : comment savoir que c'est bien fait ?
+    verso: |
+      • Les mains nues **n'ont pas touché les faces externes** des gants ;
+      • les gants sont placés **directement dans l'emballage DASRI**.

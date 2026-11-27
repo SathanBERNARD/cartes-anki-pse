@@ -1,0 +1,32 @@
+code: 03PR03
+titre: Précautions particulières contre le risque infectieux
+page: 61
+date: 09-2014
+pse: 1
+themes: [hygiene]
+commentaire: Aucun passage surligné.
+cartes:
+  - id: 03PR03-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Précautions particulières contre le risque infectieux : que peuvent-elles imposer au secouriste ?
+    verso: |
+      • **Gants** à usage unique **dès l'entrée** dans la pièce ou le véhicule ;
+      • **masque FFP2** avant d'entrer ;
+      • **surblouse et charlotte** en cas de contact avec la victime ou des surfaces contaminées ;
+      • **se laver les mains avant de sortir**, puis **ne plus toucher l'environnement** de la victime.
+
+  - id: 03PR03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Précautions particulières : que peuvent-elles imposer pour la victime et le transport ?
+    verso: |
+      • **Masque** pour la victime (chirurgical, ou de protection respiratoire **sans soupape**) ;
+      • **isoler** la victime et **limiter ses déplacements** ;
+      • l'**envelopper dans un drap** à usage unique ;
+      • **matériel à usage unique** au maximum ;
+      • **transporter chaque victime individuellement** ;
+      • **désinfecter** véhicule et matériel **dès la fin du transport**.
+      <i>Pourquoi le masque pour la victime : il évite ou limite la dissémination des particules infectieuses.</i>

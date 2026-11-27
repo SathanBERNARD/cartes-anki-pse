@@ -1,0 +1,50 @@
+code: 03FT02
+titre: Lavage des mains
+page: 50
+date: 09-2014
+pse: 1
+themes: [hygiene]
+commentaire: Aucun passage surligné.
+cartes:
+  - id: 03FT02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Lavage des mains : quand le réaliser ?
+    verso: |
+      • En **début et fin de journée** (prise et sortie de service) ;
+      • **avant un soin** et **entre deux victimes** ;
+      • avant ou après un geste de la vie courante (se moucher, manger, toilettes) ;
+      • au **retrait des gants** ;
+      • en présence de **poudre** sur les mains ;
+      • chaque fois que les mains sont **visiblement souillées**.
+
+  - id: 03FT02-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Lavage des mains : comment le réaliser ?
+    verso: |
+      • Mouiller, prendre une dose de **savon liquide** ;
+      • savonner **30 secondes** en insistant sur la **pulpe des doigts**, les **espaces interdigitaux**, le **pourtour des ongles** et les bords des mains, sans oublier dos, paumes et poignets ;
+      • **rincer abondamment** sans toucher le robinet ;
+      • **sécher par tamponnement** avec des essuie-mains à usage unique ;
+      • **fermer le robinet avec le dernier essuie-mains**, et le jeter sans toucher la poubelle.
+
+  - id: 03FT02-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Lavage simple des mains : à quoi sert-il ?
+    verso: |
+      Il **élimine les souillures**, **réduit la flore transitoire** (bactéries, virus, champignons) et **diminue le risque de transmission**.
+
+  - id: 03FT02-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Lavage des mains : comment vérifier qu'il est bien fait ?
+    verso: |
+      • Mains **visuellement propres**, ongles **sans dépôts sombres** ;
+      • **plus de traces de savon** ;
+      • mains et avant-bras **secs**.

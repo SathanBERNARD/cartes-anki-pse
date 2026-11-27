@@ -1,0 +1,44 @@
+code: 03FT03
+titre: Friction des mains
+page: 51
+date: 09-2014
+pse: 1
+themes: [hygiene]
+commentaire: Aucun passage surligné.
+cartes:
+  - id: 03FT03-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Friction des mains au gel hydroalcoolique : quand la réaliser ?
+    verso: |
+      • Quand le **lavage à l'eau et au savon est impossible** (pas d'accès à l'eau) ;
+      • **en complément**, quand un degré d'asepsie plus élevé est requis.
+
+  - id: 03FT03-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Friction hydroalcoolique : à quelles conditions est-elle aussi efficace que le lavage ? Et sur des gants ?
+    verso: |
+      Sur des mains **visuellement propres** et **non talquées**.
+      La friction **sur des gants est inutile**.
+
+  - id: 03FT03-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Friction hydroalcoolique : comment la réaliser ?
+    verso: |
+      • **Enlever montre, bagues et bijoux** ;
+      • déposer **le creux de la main** de gel ;
+      • frictionner **sans arrêter**, **au moins 30 secondes** et **jusqu'à évaporation complète**, en insistant sur la pulpe des doigts et les paumes, sans oublier espaces interdigitaux, pouces, dos et poignets ;
+      • **ne pas rincer ni essuyer**.
+
+  - id: 03FT03-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Gel hydroalcoolique : quelle précaution d'emploi ?
+    verso: |
+      Il est **inflammable** : **pas près d'une source de chaleur** (flamme de briquet, cigarette).

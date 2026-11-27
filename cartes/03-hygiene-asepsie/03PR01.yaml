@@ -1,0 +1,42 @@
+code: 03PR01
+titre: Accident d'exposition à un risque viral
+page: 44
+date: 09-2014
+pse: 1
+themes: [hygiene]
+commentaire: Aucun passage surligné.
+cartes:
+  - id: 03PR01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Accident d'exposition à un risque viral : que fais-je dès que je le constate ?
+    verso: |
+      **Interrompre l'action de secours** en cours, si possible, et **me faire relayer**.
+
+  - id: 03PR01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      AEV, il s'agit d'une **plaie** (piqûre, coupure) : que fais-je ?
+    verso: |
+      • **Ne pas faire saigner** ;
+      • **nettoyer immédiatement à l'eau courante et au savon**, puis rincer ;
+      • réaliser l'**asepsie** avec un **temps de contact d'au moins 5 minutes** : soluté de Dakin, ou eau de Javel à 9° chlorométrique diluée au 1/5e, ou à défaut un antiseptique à large spectre (produit iodé).
+      ⚠ **Ne pas utiliser de produit de friction des mains.**
+
+  - id: 03PR01-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      AEV, **projection sur les muqueuses** (en particulier l'œil) : que fais-je ?
+    verso: |
+      **Rincer abondamment**, **au moins 5 minutes**, de préférence au **sérum physiologique**, à défaut à l'eau.
+
+  - id: 03PR01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      AEV, les soins immédiats sont faits : que fais-je ensuite ?
+    verso: |
+      **Rendre compte sans délai à mon autorité d'emploi**, pour **poursuivre la procédure de soins** et réaliser les **formalités administratives obligatoires**.

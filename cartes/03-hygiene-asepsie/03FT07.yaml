@@ -1,0 +1,69 @@
+code: 03FT07
+titre: Nettoyage et désinfection d'un véhicule ou d'un local
+page: 57
+date: 09-2014
+pse: 1
+themes: [hygiene]
+commentaire: Aucun passage surligné. Tableau 1 (technique des deux seaux) lu en lignes.
+cartes:
+  - id: 03FT07-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Véhicule sanitaire ou poste de secours : quels sont les 3 protocoles de nettoyage-désinfection, et quand ?
+    verso: |
+      • **Simplifié** : **entre chaque victime** ou à l'issue de chaque transport ;
+      • **quotidien** : **avant la prise de service** d'une nouvelle équipe ou une mission de longue durée ;
+      • **approfondi** : après le transport d'une victime à **risque infectieux particulier connu**, ou de façon **périodique**.
+
+  - id: 03FT07-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Protocole simplifié entre deux victimes : comment le réaliser ?
+    verso: |
+      • **Pulvériser** le détergent-désinfectant sur le matériel en contact avec la victime ou les liquides biologiques (brancard, matelas immobilisateur, plans de travail, poignées…) ;
+      • **étaler** avec une lavette à usage unique propre et sèche ;
+      • **laisser sécher sans rincer** ;
+      • jeter la lavette dans le **sac DASRI**.
+      <i>Il ne nécessite aucun point d'eau.</i>
+
+  - id: 03FT07-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Nettoyage d'un véhicule ou d'un local : que faire avant tout protocole ?
+    verso: |
+      • **Aérer** en ouvrant les portes ;
+      • **me laver les mains** ;
+      • mettre **gants** à usage unique et **lunettes** de protection ;
+      • **dépoussiérer et nettoyer** le sol et l'intérieur.
+
+  - id: 03FT07-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Nettoyage d'un véhicule ou d'un local : que faire à la fin de tout protocole ?
+    verso: |
+      • Matériel usagé dans les **DASRI** ;
+      • **retirer les gants** (sac jaune) ;
+      • **me laver les mains** ;
+      • **noter dans le cahier de traçabilité**.
+
+  - id: 03FT07-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Cellule sanitaire, désinfection approfondie : dans quel ordre procéder ?
+    verso: |
+      En commençant par le **plafond**, en descendant sur les **parois** (sans oublier tiroirs, placards et support de brancard), et en **terminant par le sol**.
+
+  - id: 03FT07-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Technique des deux seaux : à quoi sert chaque seau ?
+    verso: |
+      • **Seau rouge (lavage)** : solution de **détergent-désinfectant** à la dilution prescrite ;
+      • **seau bleu (rinçage)** : **eau propre**, pour **essorer** la frange, vidé dès qu'elle est trouble.
+      Le sol se nettoie **du fond vers l'extérieur**, en faisant des **« S »**.

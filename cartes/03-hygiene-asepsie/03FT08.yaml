@@ -1,0 +1,71 @@
+code: 03FT08
+titre: Équipement en moyens de protection contre les agents infectieux
+page: 62
+date: 07-2026
+pse: 1
+themes: [hygiene, materiel]
+commentaire: >
+  Passages surlignés : liste du matériel, habillage en binôme, mise en place et
+  retrait des moyens de protection (maj).
+cartes:
+  - id: 03FT08-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Moyens de protection contre les agents infectieux : de quoi dépend leur choix ?
+    verso: |
+      • Des **gestes de secours** à entreprendre ;
+      • des **manifestations présentées par la victime** ;
+      • des **consignes de l'autorité d'emploi**.
+
+  - id: 03FT08-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Moyens de protection contre les agents infectieux : lesquels ?
+    verso: |
+      • **Gants** à usage unique ;
+      • **masques** : médicaux, de protection respiratoire, imperméables avec protection oculaire ;
+      • **lunettes** de protection ;
+      • **charlottes** ou cagoules ;
+      • **surblouses**.
+
+  - id: 03FT08-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Moyens de protection : dans quel ordre les mettre en place ?
+    verso: |
+      Après m'être **lavé les mains** :
+      • **charlotte** (tous les cheveux couverts) ;
+      • **masque**, agrafe resserrée sur la racine du nez ;
+      • **surblouse** par l'avant, ouverture dans le dos ;
+      • **lunettes** ;
+      • **gants**.
+      <i>L'habillage et le déshabillage sont facilités en binôme.</i>
+
+  - id: 03FT08-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Moyens de protection : dans quel ordre les retirer ?
+    verso: |
+      • **Gants** d'abord ;
+      • **tablier** plastique s'il y en a un ;
+      • **surblouse**, vers l'avant après avoir détaché les lanières ;
+      • **friction des mains** ;
+      • **charlotte**, puis **lunettes**, puis **protection respiratoire**.
+      Équipements souillés dans les **DASRI**.
+      <i>Pourquoi les gants d'abord : éviter toute contamination des mains du secouriste.</i>
+
+  - id: 03FT08-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Masque médical porté par la victime, masque de protection respiratoire porté par l'intervenant : que protègent-ils ?
+    verso: |
+      • Masque **médical sur la victime** : protège l'intervenant des **projections** (salive, éternuement) ;
+      • masque de **protection respiratoire** : protège l'intervenant d'une **contamination aérienne**.

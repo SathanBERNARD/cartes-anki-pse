@@ -1,0 +1,54 @@
+code: 03AC01
+titre: Accident d'exposition à un risque viral
+page: 43
+date: 09-2014
+pse: 1
+themes: [hygiene]
+commentaire: >
+  Aucun passage surligné. Rattachement au déroulé : à tout moment de
+  l'intervention (protection du secouriste).
+cartes:
+  - id: 03AC01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Accident d'exposition à un risque viral (AEV) : qu'est-ce que c'est ?
+    verso: |
+      Toute **exposition percutanée** (**piqûre** ou **coupure**) ou tout **contact direct** sur une **peau lésée** ou des **muqueuses** (bouche, yeux) avec du **sang** ou un **liquide biologique souillé par du sang**.
+
+  - id: 03AC01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Je me **coupe** ou me **pique** avec un objet souillé de sang, ou du **sang m'est projeté dans les yeux ou la bouche** : à quoi dois-je penser ?
+    verso: |
+      À un **accident d'exposition à un risque viral**.
+      <i>Il doit être suspecté si la coupure ou la piqûre s'est faite avec un objet en contact avec un liquide biologique contaminé par du sang, ou si du sang est projeté sur une muqueuse ou une peau lésée.</i>
+
+  - id: 03AC01-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      AEV : pour quels virus le risque de transmission par le sang est-il prouvé ?
+    verso: |
+      **VIH**, **VHB** et **VHC**.
+      <i>Il y a peu de traitements curatifs pour ces virus.</i>
+
+  - id: 03AC01-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      AEV : quels liquides biologiques sont à risque prouvé ?
+    verso: |
+      • Le **sang** et les liquides biologiques **contenant du sang** ;
+      • les **urines**, les **selles** et la **salive** ne le deviennent que s'ils **contiennent du sang** ;
+      • le **sperme** et les **sécrétions vaginales** présentent un risque intrinsèque.
+
+  - id: 03AC01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      AEV : quel mode d'exposition est le plus risqué ?
+    verso: |
+      Une **effraction cutanée** par un objet **piquant, tranchant ou coupant**, plus qu'un simple contact avec la peau ou les muqueuses.
+      Le risque d'une **projection de sang dans les yeux** ne doit pas être négligé.

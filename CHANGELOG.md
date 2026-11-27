@@ -11,6 +11,7 @@ Pour chaque version, signaler en particulier :
 ### Ajouté (cartes)
 - Chapitre 01 Attitude et comportement : 11 fiches (89 cartes).
 - Chapitre 02 Protection et sécurité : 4 fiches, LOGI 01, 1er regard de LOGI 00.
+- Chapitre 03 Hygiène et asepsie : 13 fiches.
 
 ### Modifié
 - **Chapitre test réécrit de zéro** à partir du référentiel et de la ligne éditoriale revue (89 cartes, identifiants renumérotés, jamais publiés) :

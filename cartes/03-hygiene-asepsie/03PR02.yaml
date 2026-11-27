@@ -1,0 +1,49 @@
+code: 03PR02
+titre: Précautions standards contre le risque infectieux
+page: 47
+date: 09-2014
+pse: 1
+themes: [hygiene]
+commentaire: Aucun passage surligné.
+cartes:
+  - id: 03PR02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Précautions standards, au cours de l'intervention : que dois-je faire pour moi-même ?
+    verso: |
+      • **Tenue adaptée**, confortable et lavable, **changée dès qu'elle est souillée** ;
+      • **nettoyer et désinfecter régulièrement mes mains** ;
+      • **gants à usage unique**, changés régulièrement ;
+      • **masque à usage unique** dans certains cas.
+
+  - id: 03PR02-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Précautions standards : quand porter un masque à usage unique, et avec quoi ?
+    verso: |
+      • Lors de **certains gestes de secours** (brûlés) ;
+      • associé à des **lunettes ou une visière** s'il existe un **risque de projections** (aspiration, vomissements, toux).
+
+  - id: 03PR02-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Précautions standards : que dois-je faire pour la victime et le matériel ?
+    verso: |
+      • **Recouvrir toute plaie** par un pansement ;
+      • brancard : **draps à usage unique** ou lavés après chaque transport ;
+      • couvrir la victime si possible d'une **couverture bactériostatique**, nettoyée ou changée si souillée ;
+      • respecter les procédures **DASRI** et **AEV** ;
+      • **entretenir les surfaces et le matériel** après chaque intervention.
+
+  - id: 03PR02-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Précautions standards dans la vie courante : lesquelles ?
+    verso: |
+      • Se **laver quotidiennement** le corps ;
+      • avoir les **ongles coupés courts** ;
+      • se **laver et désinfecter régulièrement les mains**.

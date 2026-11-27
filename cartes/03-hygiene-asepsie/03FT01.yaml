@@ -1,0 +1,70 @@
+code: 03FT01
+titre: Utilisation des emballages à élimination de déchets
+page: 48
+date: 07-2026
+pse: 1
+themes: [hygiene, materiel]
+commentaire: >
+  Passage surligné : déchets fortement imprégnés de sang, de sécrétions ou
+  d'excrétions avec risque d'écoulement (maj).
+cartes:
+  - id: 03FT01-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      DASRI : quels déchets mettre dans les emballages spéciaux ?
+    verso: |
+      • Les matériels **piquants, coupants et tranchants** : aiguilles, scalpels, lames de rasoir… ;
+      • les déchets **fortement imprégnés de sang, de sécrétions ou d'excrétions avec risque d'écoulement** : compresses, pansements, champs, draps à usage unique…
+
+  - id: 03FT01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Emballages DASRI : comment les reconnaître, et quel emballage pour quel déchet ?
+    verso: |
+      • **Couleur jaune** et **pictogramme** spécifique ;
+      • **sacs souples étanches** pour les déchets mous ;
+      • **collecteurs en plastique rigide** pour les déchets tranchants, coupants et piquants.
+
+  - id: 03FT01-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      DASRI, aiguille utilisée : que dois-je **ne jamais** faire ?
+    verso: |
+      **Ne jamais recapuchonner** l'aiguille, ni la **séparer** de la seringue ou de la tubulure, avant de la mettre dans le collecteur.
+
+  - id: 03FT01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      DASRI : quelles règles générales respecter ?
+    verso: |
+      • Les manipuler **avec des gants** ;
+      • **ne rien laisser sur les lieux** ;
+      • **emballage conforme** et adapté au déchet ;
+      • **jamais aux ordures ménagères** ;
+      • déposer les emballages pleins dans le **lieu prévu**.
+
+  - id: 03FT01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Emballage DASRI : comment le manipuler ?
+    verso: |
+      • L'**ouvrir au préalable** ;
+      • déposer le déchet et **refermer immédiatement** (fermeture provisoire) ;
+      • **ne pas dépasser la limite** de remplissage et **ne pas tasser** ;
+      • **fermer définitivement** quand le remplissage maximum ou la date de péremption est atteint ;
+      • le déposer dans le **container prévu**.
+
+  - id: 03FT01-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      DASRI : pourquoi des règles strictes ?
+    verso: |
+      Ils sont une **source importante de transmission des infections** et d'**accident d'exposition à un risque viral**.

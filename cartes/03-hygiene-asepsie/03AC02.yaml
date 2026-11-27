@@ -1,0 +1,65 @@
+code: 03AC02
+titre: Risque infectieux
+page: 45
+date: 09-2014
+pse: 1
+themes: [hygiene]
+commentaire: Aucun passage surligné.
+cartes:
+  - id: 03AC02-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Risque infectieux : quelles sont les voies de transmission des germes ?
+    verso: |
+      • Par **contact** : la voie la plus importante, les **mains** étant le plus souvent le vecteur ;
+      • par les **gouttelettes** (postillons) : contaminantes sur une courte distance (grippe…) ;
+      • par l'**air** : particules longtemps en suspension (tuberculose, varicelle) ;
+      • par d'**autres voies** : eau, nourriture, matériel insuffisamment désinfecté…
+
+  - id: 03AC02-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Risque infectieux : précautions standards ou particulières, lesquelles et quand ?
+    verso: |
+      • **Précautions standards** : **systématiquement**, par **tous les intervenants**, dès la prise en charge de toute victime ;
+      • **précautions particulières** : **en complément**, selon le **niveau de risque** ou sur consigne des autorités d'emploi.
+      <i>Pourquoi systématiquement : l'intervenant ignore souvent si la victime ou les secouristes présentent une infection en cours.</i>
+
+  - id: 03AC02-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Précautions standards : quel est leur double objectif ?
+    verso: |
+      La **protection du personnel** et la **protection de la victime**.
+
+  - id: 03AC02-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accident d'exposition à un risque viral : comment le prévenir en amont ?
+    verso: |
+      • **Vaccination contre l'hépatite B** ;
+      • **port d'équipements de protection** ;
+      • respect des **précautions standards et particulières** ;
+      • **matériel de sécurité** ;
+      • **formation** spécifique.
+
+  - id: 03AC02-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Hémorragie externe : quelle précaution particulière pour mes gants ?
+    verso: |
+      Mettre des gants à usage unique, voire un **double « gantage »**.
+      <i>En intervention, travailler aussi avec les manches longues, et baisser la visière lors d'une désincarcération.</i>
+
+  - id: 03AC02-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Qu'est-ce qu'un porteur sain ?
+    verso: |
+      Une personne dont l'**infection reste muette**, sans signes cliniques.

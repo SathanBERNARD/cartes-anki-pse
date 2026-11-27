@@ -1,0 +1,35 @@
+code: 03FT05
+titre: Utilisation des détergents et désinfectants
+page: 53
+date: 09-2014
+pse: 1
+themes: [hygiene, materiel]
+commentaire: >
+  Passages surlignés : « réutilisable », « produit » (mots isolés, sans changement
+  de sens) : pas de maj.
+cartes:
+  - id: 03FT05-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Détergents et désinfectants : comment effectuer le traitement des surfaces ?
+    verso: |
+      • **En un temps** avec un détergent-désinfectant, ou **en deux temps** (détergent puis désinfectant) en respectant températures et temps d'application ;
+      • en progressant **des zones les plus propres vers les plus sales**, **du haut vers le bas** ;
+      • avec des **chiffons propres** ou des non-tissés à usage unique : **éponges réutilisables proscrites**.
+
+  - id: 03FT05-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      Détergents et désinfectants : puis-je les utiliser sur la peau ?
+    verso: |
+      **Non.** Leur utilisation nécessite une **protection de l'utilisateur**.
+
+  - id: 03FT05-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pas de désinfectant disponible : que puis-je utiliser ?
+    verso: |
+      De l'**eau de Javel diluée**.

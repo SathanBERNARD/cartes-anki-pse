@@ -1,0 +1,87 @@
+code: 03FT06
+titre: Nettoyage et désinfection du matériel
+page: 54
+date: 09-2014
+pse: 1
+themes: [hygiene, materiel]
+commentaire: Aucun passage surligné.
+cartes:
+  - id: 03FT06-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Matériel de secours réutilisable : quand le nettoyer et le désinfecter ?
+    verso: |
+      • **Systématiquement après la prise en charge d'une victime**, si le matériel a été utilisé ;
+      • de manière **périodique** (en général **hebdomadaire**), lors de la désinfection approfondie du véhicule.
+
+  - id: 03FT06-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Désinfection du matériel : quelle étape la précède toujours ?
+    verso: |
+      Un **nettoyage**, même si le produit utilisé est un détergent-désinfectant.
+
+  - id: 03FT06-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Nettoyage du matériel : serpillères et éponges sont-elles autorisées ?
+    verso: |
+      **Non, interdites** : ce sont des **réservoirs de micro-organismes** potentiellement pathogènes.
+      <i>Textiles réutilisés : lavage en machine à plus de 60 °C avec javellisation au dernier rinçage.</i>
+
+  - id: 03FT06-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Matériel **immergeable** : comment le nettoyer et le désinfecter ?
+    verso: |
+      • **Démonter**, faire **tremper** dans le bac avec la brosse ;
+      • temps de contact de la notice, **au minimum 15 minutes** ;
+      • **brosser** chaque pièce, **rincer abondamment** une à une à l'eau courante ;
+      • **sécher** avec un support absorbant à usage unique ;
+      • **remonter et vérifier le fonctionnement**.
+
+  - id: 03FT06-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Matériel **non immergeable** : comment le nettoyer et le désinfecter ?
+    verso: |
+      • **Démonter** les parties amovibles ;
+      • **pulvériser** le détergent-désinfectant, sans projeter sur les parties électriques sensibles ;
+      • **étaler** avec une lavette à usage unique propre et sèche ;
+      • **laisser sécher sans rincer** ;
+      • **remonter et vérifier le fonctionnement**.
+
+  - id: 03FT06-006
+    type: basique
+    niveau: essentiel
+    themes: [arret-cardiaque]
+    recto: |
+      Désinfection : sur quel matériel ne **jamais** pulvériser de produit ?
+    verso: |
+      Sur le **matériel électrique** : **DAE**, **aspirateur de mucosités**.
+
+  - id: 03FT06-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Désinfectant : contact avec les yeux ou ingestion, que faire ?
+    verso: |
+      • **Yeux** : **laver abondamment** sous l'eau et **consulter un médecin** ;
+      • **ingestion** : **consulter immédiatement un médecin** en lui montrant l'**emballage ou l'étiquette**.
+      Et **ne pas mélanger** les produits entre eux.
+
+  - id: 03FT06-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Nettoyage-désinfection du matériel : que doit indiquer la fiche de suivi ?
+    verso: |
+      • Le **type de matériel** et son **numéro d'identification** ;
+      • le **type** de nettoyage-désinfection ;
+      • la **date** ;
+      • le **nom et la signature** de la personne.
