@@ -1,0 +1,111 @@
+code: 04FT12
+titre: Évaluation de la fonction neurologique
+page: 95
+date: 07-2026
+pse: 1
+themes: [bilan, detresse]
+commentaire: >
+  Aucun passage surligné détecté. FAST est nommé par le référentiel (mnémotechnique
+  autorisé). Tableau 7 (Glasgow) recopié.
+cartes:
+  - id: 04FT12-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Fonction neurologique : quels sont les 3 temps de son évaluation, et à quel regard ?
+    verso: |
+      • **Rechercher une perte de connaissance** : **2e regard** ;
+      • **apprécier** la fonction neurologique : **3e regard** ;
+      • **mesurer** (EVDA, Glasgow, scores de l'AVC) : **4e regard**.
+
+  - id: 04FT12-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Comment rechercher une perte de connaissance ?
+    verso: |
+      • Poser une **question simple** (« Comment ça va ? Vous m'entendez ? ») en la **secouant doucement par les épaules** ;
+      • lui prendre la main et demander un **ordre simple** (« Ouvrez les yeux, serrez-moi la main »).
+
+  - id: 04FT12-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Une victime **ne répond pas** à une question, **n'exécute pas** un ordre simple et **ne réagit pas** aux sollicitations physiques : que conclure ?
+    verso: |
+      Elle a **perdu connaissance**.
+
+  - id: 04FT12-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Apprécier la fonction neurologique : que dois-je rechercher ?
+    verso: |
+      • L'**orientation** dans le **temps** et l'**espace** (nom, date, lieu) ;
+      • une **perte de connaissance initiale ou passagère** (entourage, souvenir de l'événement) ;
+      • la **motricité** et la **sensibilité** des quatre membres ;
+      • la **symétrie** et la **taille des pupilles**.
+
+  - id: 04FT12-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Score EVDA : que signifient E, V, D et A ?
+    verso: |
+      • **E**veillée : ouvre les yeux, répond et bouge **spontanément** ;
+      • réactive à la **V**oix : seulement à la **stimulation verbale** ;
+      • réactive à la **D**ouleur : seulement à la **pression à la base d'un ongle** ;
+      • **A**réactive : **aucune réaction** ni à la voix ni à la douleur.
+
+  - id: 04FT12-006
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Score EVDA, victime sans réaction : quelle stimulation douloureuse utiliser ?
+    verso: |
+      **Uniquement une pression sur la base d'un ongle** : aucune autre méthode de stimulation douloureuse.
+
+  - id: 04FT12-007
+    type: basique
+    niveau: essentiel
+    themes: [malaise]
+    recto: |
+      Score FAST : quels tests réaliser, et quand est-il positif ?
+    verso: |
+      • **F**ace : **sourire** ou montrer les dents (asymétrie ?) ;
+      • **A**rm : yeux fermés, **bras tendus 10 secondes** (faiblesse ?) ;
+      • **S**peech : **répéter une phrase** (anomalie de la parole ?) ;
+      • **T**ime : **positif** si l'un des trois est anormal → suspecter un **AVC** et demander un **avis médical immédiat**.
+
+  - id: 04FT12-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Score de Glasgow : que mesure-t-il, et quelles sont ses bornes ?
+    verso: |
+      Le **niveau de conscience**, à partir de l'**ouverture des yeux**, de la **réponse verbale** et de la **réponse motrice**. De **3** (coma aréactif) à **15** (parfaitement consciente) ; normal : **supérieur à 12**.
+
+  - id: 04FT12-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      Score de Glasgow : quels sont les maximums pour les yeux, la réponse verbale et la réponse motrice ?
+    verso: |
+      • **Y** (yeux) : **4** (spontanée) ;
+      • **V** (verbale) : **5** (normale) ;
+      • **M** (motrice) : **6** (normale).
+
+  - id: 04FT12-010
+    type: basique
+    niveau: essentiel
+    recto: |
+      Fonction neurologique **normale** : quels sont les critères ?
+    verso: |
+      • Répond **correctement et de façon cohérente** ;
+      • **se souvient** des circonstances (si pas de perte de connaissance) ;
+      • **bouge** les quatre membres ;
+      • **sent quand on la touche** ;
+      • **pupilles égales**, qui **se resserrent à la lumière**.

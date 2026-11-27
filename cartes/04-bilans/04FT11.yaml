@@ -1,0 +1,51 @@
+code: 04FT11
+titre: Réaliser un électrocardiogramme
+page: 92
+date: 12-2022
+pse: complementaire
+themes: [bilan, materiel]
+commentaire: >
+  Fiche sans pastille PSE (complémentaire), réservée aux personnes formées et
+  habilitées. Passages surlignés dans le tableau 6 (positions des électrodes) :
+  « antérieure », couleurs JAUNE de C2 (maj). Tableau 6 à contrôler visuellement
+  avant toute carte sur les couleurs : pas de carte sur les couleurs.
+cartes:
+  - id: 04FT11-001
+    type: basique
+    niveau: approfondi
+    recto: |
+      Électrocardiogramme (ECG) par l'équipe secouriste : à quelles conditions ?
+    verso: |
+      • Sur **prescription d'un médecin** (présent sur les lieux ou régulateur) ;
+      • par une personne **formée et habilitée**.
+
+  - id: 04FT11-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      ECG : que faire avant l'enregistrement ?
+    verso: |
+      • Installer la victime **sur le dos** ;
+      • **écarter les appareils électroniques** et objets métalliques ;
+      • vérifier la **connexion des câbles** ;
+      • faire **dénuder la poitrine** en respectant l'intimité ;
+      • demander de **ne pas parler, ne pas bouger, respirer calmement**.
+
+  - id: 04FT11-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      ECG : le tracé est parasité. Que vérifier ?
+    verso: |
+      • Les **câbles** sont bien **connectés** ;
+      • les **électrodes adhèrent** à la peau ;
+      • **tremblements** : rassurer, réchauffer, ou électrodes à la racine des membres ;
+      • **interférences** : victime immobile, **moteur arrêté**, pas de contact métallique, lit électrique débranché.
+
+  - id: 04FT11-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      ECG, victime amputée (électrodes impossibles aux poignets ou chevilles) : où placer les électrodes périphériques ?
+    verso: |
+      À la **racine des membres** : **épaule** pour le membre supérieur, **pli de l'aine** pour le membre inférieur. **Informer le médecin** de ce positionnement.

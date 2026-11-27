@@ -1,0 +1,61 @@
+code: 04FT16
+titre: Mesure de la douleur
+page: 105
+date: 12-2023
+pse: 1
+themes: [bilan]
+commentaire: "Aucun passage surligné. Tableau 10 (EVENDOL) non détaillé en cartes."
+cartes:
+  - id: 04FT16-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Échelle verbale simple (EVS) : comment la coter, et à partir de quelle valeur prendre en charge la douleur ?
+    verso: |
+      De **0 à 4** : 0 nulle, 1 faible, 2 modérée, 3 intense, 4 insupportable.
+      Prise en charge de la douleur si **EVS ≥ 2**.
+
+  - id: 04FT16-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Échelle numérique (EN) ou visuelle analogique (EVA) : quelle cotation, et quel seuil de prise en charge ?
+    verso: |
+      De **0 à 10**. Prise en charge de la douleur si **EN ≥ 4/10** ou **EVA ≥ 4/10**.
+
+  - id: 04FT16-003
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    recto: |
+      Douleur de l'enfant : quelles échelles, pour quel âge, et quel seuil ?
+    verso: |
+      • **Échelle des 6 visages**, enfant de **4 à 10 ans** : prise en charge si **≥ 4** ;
+      • **EVENDOL** (hétéroévaluation), enfant de **0 à 7 ans** : prise en charge si **≥ 4/15**.
+
+  - id: 04FT16-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Mesure de la douleur : quand la réaliser ?
+    verso: |
+      Lors de l'**analyse des plaintes** au **4e regard**, puis **régulièrement pendant la surveillance**, pendant et après les gestes de secours.
+
+  - id: 04FT16-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Plusieurs points douloureux : comment mesurer la douleur ?
+    verso: |
+      En **évaluant chaque point** séparément, après une **explication claire** et en vérifiant la **bonne compréhension** de la victime.
+
+  - id: 04FT16-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Mesure de la douleur : quels critères pour qu'elle soit bien réalisée ?
+    verso: |
+      • Pour **chaque victime** qui a une douleur ;
+      • avec un **outil validé** ;
+      • **répétée** pour suivre l'évolution ;
+      • **renseignée sur la fiche de bilan**.

@@ -1,0 +1,89 @@
+code: 04FT09
+titre: Évaluation de la fonction circulatoire
+page: 86
+date: 12-2022
+pse: 1
+themes: [bilan, detresse]
+commentaire: "Aucun passage surligné. Tableau 5 recopié."
+cartes:
+  - id: 04FT09-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Fonction circulatoire : quels sont les 3 temps de son évaluation, et à quel regard ?
+    verso: |
+      • **Rechercher** le pouls : **2e regard** ;
+      • **apprécier** la circulation : **3e regard** et surveillance ;
+      • **mesurer** (FC, TRC, PA) : **4e regard** et surveillance.
+
+  - id: 04FT09-002
+    type: basique
+    niveau: essentiel
+    themes: [arret-cardiaque]
+    tags: [prio::vitale]
+    recto: |
+      Recherche du pouls pour identifier un arrêt cardiaque : quand la faire, et combien de temps ?
+    verso: |
+      Elle n'est **pas systématique** ; si elle est faite, **en même temps que la recherche de la respiration**, **10 secondes au plus**.
+      <i>Pourquoi : elle ne doit pas retarder la RCP.</i>
+
+  - id: 04FT09-003
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    recto: |
+      Recherche du pouls : quel pouls chez l'adulte et l'enfant, et chez le nourrisson ?
+    verso: |
+      • **Adulte et enfant** : **pouls carotidien** (cou) ;
+      • **nourrisson** : **pouls fémoral** (pli de l'aine).
+
+  - id: 04FT09-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Apprécier la circulation : que dois-je faire ?
+    verso: |
+      • Apprécier **rapidité**, **amplitude** et **régularité** du pouls **environ 15 secondes** (radial, sinon carotidien, sinon fémoral) ;
+      • observer la **coloration** de la peau et des muqueuses ;
+      • apprécier **température et humidité** de la peau.
+
+  - id: 04FT09-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Fréquence cardiaque normale (battements par minute) selon l'âge ?
+    verso: |
+      • **Adulte** : **60 à 100** ;
+      • **enfant** : **70 à 140** ;
+      • **nourrisson** : **100 à 160** ;
+      • **nouveau-né** : **120 à 160**.
+
+  - id: 04FT09-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Temps de recoloration cutanée (TRC) : comment le mesurer, et quelle valeur normale ?
+    verso: |
+      Comprimer **3 secondes** l'extrémité d'un doigt (sans vernis), relâcher et mesurer le temps de recoloration du lit de l'ongle : normalement **moins de 2 secondes**.
+
+  - id: 04FT09-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Circulation **normale** : quels sont les critères ?
+    verso: |
+      • Pouls **perçu toutes les secondes** chez l'adulte (plus rapide chez l'enfant), **facilement perceptible**, **régulier** et symétrique ;
+      • peau **chaude et sèche** ;
+      • peau et muqueuses **colorées** ;
+      • **TRC inférieur à 2 secondes** ;
+      • PA de l'adulte au repos autour de **100 mmHg** (systolique) et **80 mmHg** (diastolique).
+
+  - id: 04FT09-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pouls carotidien : comment le rechercher ?
+    verso: |
+      • Me placer **du côté de la carotide** palpée, **main sur le front** ;
+      • **2 à 3 doigts** posés sur la **ligne médiane du cou**, puis **glissés sur le côté vers moi** ;
+      • **légère pression** pour percevoir les battements.

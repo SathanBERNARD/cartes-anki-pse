@@ -1,0 +1,53 @@
+code: 04PR01
+titre: Premier regard
+page: 66
+date: 12-2022
+pse: 1
+themes: [bilan, securite]
+commentaire: >
+  Aucun passage surligné. Tableau du premier regard lu en colonnes
+  (objectifs / comment faire / actions). Rattachement : LOGI00-002.
+cartes:
+  - id: 04PR01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      1er regard : quelles questions dois-je me poser ?
+    verso: |
+      • **Que s'est-il passé ?** (nature et circonstances) ;
+      • les **informations initiales** sont-elles correctes ?
+      • existe-t-il un **danger** immédiat ou à venir ?
+      • **combien** y a-t-il de **victimes** ?
+      • les **moyens** sont-ils **suffisants** pour le moment ?
+
+  - id: 04PR01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      1er regard : que dois-je transmettre ou demander ?
+    verso: |
+      • La **nature de l'intervention** (accident, maladie, intoxication, violence, accouchement…) et les **circonstances** ;
+      • les éléments **complémentaires ou à corriger** ;
+      • les **mesures de sécurité** prises ;
+      • en cas de **nombreuses victimes** : la situation **sans délai** et leur **nombre approximatif** ;
+      • les **moyens nécessaires**, le plus rapidement possible.
+
+  - id: 04PR01-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      1er regard : quels dangers et quelles personnes rechercher ?
+    verso: |
+      • Les dangers **évidents** : véhicules accidentés, structure instable, situation violente ;
+      • les dangers **moins évidents** : électrique, toxique, impact psychologique… ;
+      • les **personnes exposées** : intervenants, victimes, tiers.
+      Si nécessaire, une **reconnaissance des lieux et des alentours** (victime éjectée, victimes dispersées).
+
+  - id: 04PR01-004
+    type: basique
+    niveau: essentiel
+    themes: [hygiene]
+    recto: |
+      1er regard, risque infectieux : que dois-je appliquer ?
+    verso: |
+      Les **précautions standards** ou **particulières**.

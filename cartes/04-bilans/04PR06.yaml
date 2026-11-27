@@ -1,0 +1,62 @@
+code: 04PR06
+titre: Transmission du bilan
+page: 72
+date: 12-2022
+pse: 1
+themes: [bilan]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 04PR06-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Transmission du bilan : dans quels buts ?
+    verso: |
+      • **Demander un avis médical** ;
+      • **demander du renfort** ;
+      • **définir l'orientation** de la victime ;
+      • **réaliser un relais**.
+
+  - id: 04PR06-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Transmission du bilan, la victime présente une **détresse vitale** : que transmettre ?
+    verso: |
+      **Sans délai**, une **demande de moyen médical en renfort**, en précisant :
+      • la **nature de l'intervention** ;
+      • le **motif** de la demande (détresse constatée) ;
+      • le **sexe et l'âge** de la victime.
+      Puis, dans les meilleurs délais, le **bilan complet**.
+
+  - id: 04PR06-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Transmission du bilan, **pas de détresse vitale** : quand et quoi transmettre ?
+    verso: |
+      **Après** l'interrogatoire, l'examen et la mesure des paramètres, la **totalité du bilan** de façon concise et ordonnée :
+      • le **motif réel** de l'intervention ;
+      • le **sexe et l'âge** ;
+      • la **plainte principale** ;
+      • le **résultat du bilan** et les **gestes entrepris**.
+
+  - id: 04PR06-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Transmission du bilan, la situation nécessite **immédiatement des renforts** : que transmettre ?
+    verso: |
+      • Tout ou partie du bilan, avec la **nature de l'intervention** ;
+      • les **moyens déjà présents** ;
+      • les **moyens supplémentaires** nécessaires ;
+      • les **corrections** des informations de départ.
+
+  - id: 04PR06-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Transmission du bilan : quelles qualités doit-elle avoir ?
+    verso: |
+      **Concise**, **complète**, **structurée**, **logique** et **chronologique**.

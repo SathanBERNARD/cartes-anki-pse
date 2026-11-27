@@ -5,9 +5,9 @@ date: 07-2026
 pse: 1
 themes: [bilan]
 commentaire: >
-  Socle du déroulé, présenté en premier. Commencé avec le chapitre test : seule la
-  branche « Hémorragie » du 2e regard est rédigée. À compléter avec le chapitre 04
-  (regards du bilan).
+  Socle du déroulé, présenté en premier. Une carte par embranchement, dans l'ordre
+  des regards. Les boîtes « Adapter la conduite à tenir » (09 à 13) renvoient aux
+  logigrammes correspondants. LOGI 00 écrit « OPQRST » : voir DIVERGENCES.md.
 cartes:
   - id: LOGI00-002
     type: basique
@@ -22,6 +22,15 @@ cartes:
       • **nombreuses victimes ?** oui → sous-processus **02 « Repérage de nombreuses victimes »** ;
       • non ou traité → **compléter les informations**.
 
+  - id: LOGI00-003
+    type: basique
+    niveau: essentiel
+    refs: [04PR02]
+    recto: |
+      Bilan, **2e regard** : quelle est la première question, et si oui ?
+    verso: |
+      **Échange spontané ?** oui → **identifier la plainte principale** (douleurs, difficultés à respirer, à bouger, nausées, vertiges, fatigue…).
+
   - id: LOGI00-001
     type: basique
     niveau: essentiel
@@ -34,3 +43,70 @@ cartes:
       **Hémorragie ?**
       • oui → sous-processus **03 « Arrêter l'hémorragie »** ;
       • non ou traitée → **voies aériennes libres ?**
+
+  - id: LOGI00-004
+    type: basique
+    niveau: essentiel
+    refs: [04PR02]
+    themes: [voies-aeriennes]
+    tags: [prio::vitale]
+    recto: |
+      Bilan, **2e regard**, pas d'hémorragie ou hémorragie traitée : quelle question me poser, et si non ?
+    verso: |
+      **Voies aériennes libres ?** non → sous-processus **04 « Libérer les voies aériennes »**.
+
+  - id: LOGI00-005
+    type: basique
+    niveau: essentiel
+    refs: [04PR02, 04FT07, 04FT09, 04FT12]
+    themes: [arret-cardiaque]
+    tags: [prio::vitale]
+    recto: |
+      Bilan, **2e regard**, voies aériennes libres ou libérées : que rechercher, et où mène chaque réponse ?
+    verso: |
+      **Rechercher** la **conscience**, puis la **respiration** (avec prise de pouls), puis la **circulation** :
+      • **conscient** → passer au **3e regard** ;
+      • **non conscient, respire** → **06 « Maintenir les voies aériennes libres »** ;
+      • **respiration absente ou anormale**, ou **absence de pouls** → **05 « Réanimer la victime »**.
+
+  - id: LOGI00-006
+    type: basique
+    niveau: essentiel
+    refs: [04PR03]
+    themes: [detresse]
+    tags: [prio::vitale]
+    recto: |
+      Bilan, **3e regard** : qu'est-ce que j'apprécie, et que fais-je si je trouve une détresse ?
+    verso: |
+      **Apprécier** la **respiration**, la **circulation**, puis la fonction **neurologique**.
+      Présence d'une détresse → **07 « Limiter l'aggravation d'une détresse vitale »** (respiratoire, circulatoire, neurologique), puis **poursuivre le bilan**.
+
+  - id: LOGI00-007
+    type: basique
+    niveau: essentiel
+    refs: [04PR04]
+    recto: |
+      Bilan, **4e regard** : qu'est-ce que je mesure, et comment compléter le bilan ?
+    verso: |
+      **Mesurer** la respiration, la circulation et la fonction neurologique (détresse → 07).
+      Puis **compléter le bilan** : **glycémie ou température**, **interrogatoire** (mécanisme, OPQRST, MHTAF), **examen**, **scores et échelles** (FAST, EVS…).
+
+  - id: LOGI00-008
+    type: basique
+    niveau: essentiel
+    refs: [04PR04]
+    recto: |
+      Pour toute intervention (logigramme 00), bilan complété : quelles sont les étapes suivantes ?
+    verso: |
+      • **08 « Mettre en position d'attente »** ;
+      • **adapter la conduite à tenir** : **plaie** (09), **brûlure** (10), **traumatisme** (11), **malaise** (12), **atteinte circonstancielle** (13) ;
+      • **14 « Surveiller »**, puis, sur **ordre d'évacuation**, **transporter la victime sous surveillance**.
+
+  - id: LOGI00-009
+    type: basique
+    niveau: approfondi
+    refs: [04AC01]
+    recto: |
+      Pour toute intervention (logigramme 00) : la logique change-t-elle d'une intervention à l'autre ?
+    verso: |
+      **Non** : pour toute intervention, la logique est **toujours la même** et on retrouve **toujours les mêmes sous-processus**. Quelques variations les complètent, sans en changer le fond.

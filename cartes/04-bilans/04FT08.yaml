@@ -1,0 +1,67 @@
+code: 04FT08
+titre: Mesure de la saturation pulsée en oxygène
+page: 84
+date: 07-2026
+pse: 1
+themes: [bilan, oxygene, materiel]
+commentaire: >
+  Passages surlignés : « indications » (intitulé), « pigmentation de la peau »
+  dans les risques (maj).
+cartes:
+  - id: 04FT08-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      SpO2 : quelle est la valeur normale ?
+    verso: |
+      Entre **94 et 100 %**.
+
+  - id: 04FT08-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Oxymètre de pouls : dans quels cas est-il particulièrement utile ?
+    verso: |
+      • **Détresse vitale** (**sauf arrêt cardiorespiratoire**) ;
+      • **gêne ou plainte respiratoire** ;
+      • **malaise** ou aggravation d'une maladie ;
+      • **traumatisme grave** ou violent, ou **traumatisme thoracique**.
+      <i>La SpO2 permet de décider et de guider l'administration d'oxygène.</i>
+
+  - id: 04FT08-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Intoxication aux **fumées** ou au **monoxyde de carbone** : puis-je me fier à la SpO2 ?
+    verso: |
+      **Non** : elles **faussent la mesure** et donnent **à tort des valeurs rassurantes**.
+
+  - id: 04FT08-004
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Oxymètre de pouls : dans quelles situations le signal peut-il être absent ou non fiable ?
+    verso: |
+      • Victime **agitée**, **tremblements** ;
+      • **refroidissement des extrémités**, **détresse circulatoire**, maladies vasculaires ;
+      • **pigmentation de la peau** ;
+      • **vernis à ongles** ou **doigt sale**.
+
+  - id: 04FT08-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Oxymètre de pouls : quelles valeurs affiche-t-il, et puis-je me fier à la fréquence affichée ?
+    verso: |
+      La **SpO2** et la **fréquence du pouls**. La fréquence donne une tendance mais peut être faussée : **ne pas négliger la mesure manuelle**.
+
+  - id: 04FT08-006
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Mesure de la SpO2 : peut-elle retarder un geste de secours ?
+    verso: |
+      **En aucun cas** elle ne doit retarder les **gestes de secours d'urgence évidents**.

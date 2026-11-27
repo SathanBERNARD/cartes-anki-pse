@@ -1,0 +1,120 @@
+code: 04PR04
+titre: Quatrième regard
+page: 69
+date: 12-2023
+pse: 1
+themes: [bilan]
+commentaire: >
+  Aucun passage surligné sur le contenu. Initiales P-Q-R-S-T et M-H-T-A-F en
+  majuscules dans le référentiel (mnémotechnique autorisé). LOGI 00 écrit
+  « OPQRST » : voir DIVERGENCES.md.
+cartes:
+  - id: 04PR04-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      4e regard : sur quoi porte-t-il ?
+    verso: |
+      • L'**interrogatoire** de la victime ou de son entourage ;
+      • l'**examen** ;
+      • la **mesure des paramètres** physiologiques ;
+      • si besoin, des **scores ou échelles**.
+
+  - id: 04PR04-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      4e regard, interrogatoire : par quoi commencer ?
+    verso: |
+      Par la recherche du **mécanisme** de l'accident, de l'**événement** ou de l'**histoire de la maladie**. Cette recherche est **essentielle**.
+
+  - id: 04PR04-003
+    type: basique
+    niveau: essentiel
+    themes: [trauma]
+    recto: |
+      4e regard, traumatisme : que dois-je préciser sur le mécanisme ?
+    verso: |
+      • Sa **nature** : chute, faux mouvement, accident de la voie publique, victime heurtée ;
+      • son **intensité** : hauteur de chute, décélération ;
+      • les **éléments particuliers** : position dans le véhicule, casque et son état, ceinture.
+
+  - id: 04PR04-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      4e regard, analyse d'une plainte : que signifie P-Q-R-S-T ?
+    verso: |
+      • **P**rovoqué par : facteur déclencheur ou améliorant ;
+      • **Q**ualité : comment la victime la décrit ;
+      • **R**égion : localisation ;
+      • **S**évérité : comment elle la ressent ;
+      • **T**emporalité : depuis quand, à quel moment, première fois ?
+
+  - id: 04PR04-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      4e regard, antécédents : que signifie M-H-T-A-F ?
+    verso: |
+      • Antécédents **M**édicaux (et chirurgicaux) ;
+      • **H**ospitalisations ;
+      • **T**raitements en cours et modifications récentes ;
+      • **A**llergies ;
+      • **F**acteurs de risques (tabac, sédentarité, stress, surpoids…).
+
+  - id: 04PR04-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      4e regard : quels paramètres physiologiques mesurer systématiquement ?
+    verso: |
+      • **Fréquence respiratoire** (FR) ;
+      • **saturation pulsée** (SpO2) ;
+      • **fréquence cardiaque** (FC) ;
+      • **pression artérielle** (PA).
+      Selon le contexte : glycémie capillaire, température, ECG (secouristes habilités).
+
+  - id: 04PR04-007
+    type: basique
+    niveau: essentiel
+    recto: |
+      Signes cliniques et paramètres mesurés par les appareils ne concordent pas : lequel prime ?
+    verso: |
+      La **prise en compte des signes cliniques** prime sur les mesures, compte tenu de la fiabilité des appareils.
+
+  - id: 04PR04-008
+    type: basique
+    niveau: essentiel
+    recto: |
+      4e regard terminé : que fais-je des éléments recueillis ?
+    verso: |
+      Je les **transmets au médecin régulateur**, **sans les interpréter**.
+
+  - id: 04PR04-009
+    type: basique
+    niveau: approfondi
+    recto: |
+      4e regard, atteinte circonstancielle : que dois-je rechercher ?
+    verso: |
+      • L'**événement déclencheur** : noyade, pendaison, plongée, intoxication, chaleur, froid… ;
+      • ses **particularités** : durée d'immersion ou d'exposition, nature du toxique et voie d'administration…
+
+  - id: 04PR04-010
+    type: basique
+    niveau: approfondi
+    recto: |
+      4e regard, examen : que dois-je rechercher sur la victime ?
+    verso: |
+      Des **lésions de la peau** (plaies, brûlures, contusions), d'autres atteintes (taches, rougeurs), des **hématomes**, des **gonflements**, des **écoulements** ou des **déformations**.
+
+  - id: 04PR04-011
+    type: basique
+    niveau: approfondi
+    recto: |
+      4e regard : quels scores ou échelles peuvent compléter le bilan ?
+    verso: |
+      • Mesure de la **douleur** ;
+      • niveau de **conscience** (EVDA/AVPU, Glasgow) ;
+      • superficie **brûlée** (Wallace, Lund et Browder) ;
+      • score de reconnaissance des **AVC**.

@@ -1,0 +1,70 @@
+code: 04PR02
+titre: Deuxième regard
+page: 67
+date: 07-2026
+pse: 1
+themes: [bilan]
+commentaire: >
+  Passages surlignés : appréciation de la conscience, « en la retournant si
+  nécessaire », renvoi aux fiches d'évaluation (maj). Tableau 3 lu en lignes.
+  Rattachement : LOGI00 (2e regard).
+cartes:
+  - id: 04PR02-001
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      2e regard : j'avance vers la victime. Qu'est-ce que j'apprécie ?
+    verso: |
+      • La victime **dans sa globalité** : genre, âge, position ;
+      • sa **conscience** ;
+      • la présence de **menaces vitales** ;
+      • la **plainte principale**.
+
+  - id: 04PR02-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      2e regard : comment apprécier la conscience de la victime ?
+    verso: |
+      En lui demandant **comment elle va**, d'**ouvrir les yeux** ou de **serrer les mains**.
+
+  - id: 04PR02-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      2e regard : quelles menaces vitales rechercher, et quelle action pour chacune ?
+    verso: |
+      • **Hémorragie externe grave** → **arrêter l'hémorragie** ;
+      • **obstruction des voies aériennes** ou liberté menacée → **assurer la liberté des voies aériennes** (retirer un casque ; victime qui a perdu connaissance : sur le dos avant de rechercher sa ventilation) ;
+      • **absence de réaction, sans respiration ou respiration anormale** → **réanimation cardiopulmonaire**.
+
+  - id: 04PR02-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      2e regard, détresse vitale constatée : en plus des actions entreprises, que fais-je ?
+    verso: |
+      **Avis médical** ou **demande de renfort**, en parallèle des actions.
+
+  - id: 04PR02-005
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [trauma]
+    recto: |
+      2e regard, la plainte principale est identifiée : que fais-je ?
+    verso: |
+      • **Installer la victime dans une position adaptée** à son état, **en la retournant si nécessaire** ;
+      • lésion traumatique **évidente ou suspectée du rachis** : **stabiliser le rachis cervical** à titre conservatoire.
+
+  - id: 04PR02-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      2e regard : comment identifier la plainte principale si la victime ne l'exprime pas ?
+    verso: |
+      Par l'**observation** : attitude douloureuse, essoufflement, vigilance altérée, lésions traumatiques évidentes ou suspectées.

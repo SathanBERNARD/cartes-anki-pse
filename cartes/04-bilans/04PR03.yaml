@@ -1,0 +1,41 @@
+code: 04PR03
+titre: Troisième regard
+page: 68
+date: 12-2023
+pse: 1
+themes: [bilan]
+commentaire: "Passage surligné : renvoi à la section « Apprécier » (pas de maj sur le contenu)."
+cartes:
+  - id: 04PR03-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      3e regard : qu'est-ce que j'évalue, et dans quel ordre ?
+    verso: |
+      Les **3 fonctions vitales**, **successivement**, selon le principe « **traiter en priorité ce qui tue en premier** » : en **appréciant** chaque fonction (dires de la victime, constatations), puis en **mesurant** les paramètres s'ils ne ralentissent pas la progression.
+
+  - id: 04PR03-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      3e regard, je découvre une détresse alors que l'examen de la fonction n'est pas terminé : que fais-je ?
+    verso: |
+      Je réalise **immédiatement les gestes de premiers secours appropriés** et je **demande un avis médical**.
+
+  - id: 04PR03-003
+    type: basique
+    niveau: essentiel
+    themes: [trauma]
+    recto: |
+      3e regard, contexte traumatique : jusqu'à quand maintenir la stabilisation du rachis cervical ?
+    verso: |
+      **Tant qu'une décision d'immobilisation** du rachis cervical par un autre moyen **n'est pas confirmée**.
+
+  - id: 04PR03-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      3e regard : pourquoi rester à l'écoute de l'entourage et des témoins ?
+    verso: |
+      Pour **gagner du temps** dans la compréhension de la situation (informations, aide proposée).

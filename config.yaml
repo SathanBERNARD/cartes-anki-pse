@@ -46,7 +46,7 @@ logigrammes:
   "11": { titre: "Prendre en charge un traumatisme", page: 14 }
   "12": { titre: "Prendre en charge un malaise", page: 15 }
   "13": { titre: "Prendre en charge une atteinte circonstancielle", page: 16 }
-  "14": { titre: "Surveiller et transporter la victime sous surveillance", page: 17 }
+  "14": { titre: "Surveiller et transporter la victime sous surveillance", page: 17, apres: 04PR06 }
 
 # Thèmes transversaux autorisés (tag theme::<nom>). En ajouter au besoin.
 themes:

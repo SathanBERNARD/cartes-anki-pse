@@ -1,0 +1,29 @@
+code: 04FT06
+titre: Libération des voies aériennes chez une victime assise
+page: 81
+date: 09-2019
+pse: 1
+themes: [voies-aeriennes, trauma]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 04FT06-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime qui a perdu connaissance, **assise**, **tête penchée en avant** (dans un véhicule) : que fais-je ?
+    verso: |
+      • Rester **à l'extérieur du véhicule** (airbag) ;
+      • saisir la tête à deux mains : une main **en arrière de la tête**, au-dessus de la nuque, l'autre **sous le menton** ;
+      • **ramener la tête en position neutre**, dans l'axe du tronc, avec une **légère traction vers le haut** ;
+      • **apprécier la respiration** ;
+      • si elle respire, **maintenir** jusqu'à la stabilisation de la tête.
+      <i>Pourquoi : tête penchée en avant, la paroi du pharynx s'applique contre la base de la langue et bloque le passage de l'air.</i>
+
+  - id: 04FT06-002
+    type: basique
+    niveau: approfondi
+    recto: |
+      LVA chez une victime assise : à quoi sert la légère traction vers le haut ?
+    verso: |
+      À **délester le rachis cervical** du poids de la tête.

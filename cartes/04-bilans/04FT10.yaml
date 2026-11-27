@@ -1,0 +1,83 @@
+code: 04FT10
+titre: Mesure de la pression artérielle
+page: 89
+date: 12-2023
+pse: 1
+themes: [bilan, materiel]
+commentaire: >
+  Passages surlignés : « immobile », « idéalement à même la peau » et sa note (maj).
+cartes:
+  - id: 04FT10-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Pression artérielle : que représentent les deux valeurs mesurées ?
+    verso: |
+      • **Systolique** (la plus élevée) : force du sang sur les artères lors de la **contraction du cœur** ;
+      • **diastolique** (la plus basse) : lors du **relâchement du cœur**.
+
+  - id: 04FT10-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Mesure automatique de la pression artérielle : comment poser le brassard ?
+    verso: |
+      Sur une victime **immobile**, assise, demi-assise ou allongée, autour du **bras**, **idéalement à même la peau**, le **repère artériel au-dessus du passage de l'artère** (face interne du bras).
+      <i>Un vêtement fin peut être toléré, mais un bourrelet de tissu ou une manche épaisse invalide la mesure.</i>
+
+  - id: 04FT10-003
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pression artérielle : mesure automatique ou manuelle, laquelle préférer ?
+    verso: |
+      La mesure **automatique** est préférable pour le secouriste.
+
+  - id: 04FT10-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Mesure de la pression artérielle **par palpation** : quand l'utiliser, et que mesure-t-elle ?
+    verso: |
+      Dans une **ambiance bruyante**. Elle ne mesure **que la pression systolique** : la valeur lue quand le **pouls radial redevient perceptible** au dégonflage.
+
+  - id: 04FT10-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Mesure manuelle de la pression artérielle : comment gonfler et dégonfler le brassard ?
+    verso: |
+      • Brassard **2 cm au moins au-dessus du pli du coude** ;
+      • gonfler jusqu'à disparition du pouls, puis **30 mmHg de plus** ;
+      • dégonfler doucement, **2 à 3 mmHg/s** ;
+      • par auscultation : **systolique** au **retour** du bruit du pouls, **diastolique** à sa **disparition**.
+
+  - id: 04FT10-006
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    recto: |
+      Pression artérielle de l'enfant : existe-t-il une valeur de référence ?
+    verso: |
+      **Non** : elle varie selon le **sexe**, l'**âge**, la **taille** et le **poids**. Le secouriste **transmet les valeurs** pour demander un **avis médical**.
+
+  - id: 04FT10-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pression artérielle : dans quelles situations choisir le bras approprié pour le brassard ?
+    verso: |
+      • **Contre-indication médicale** ;
+      • **plainte** exprimée par la victime ;
+      • **perfusion** ;
+      • **lésion de membre**.
+
+  - id: 04FT10-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Pression artérielle : que dire à la victime avant la mesure, et que vérifier si le brassard reste en place ?
+    verso: |
+      • La **prévenir** que le gonflement peut être **douloureux** ;
+      • brassard laissé en place : **bien dégonflé**, **pas trop serré**, ne gêne pas la victime.

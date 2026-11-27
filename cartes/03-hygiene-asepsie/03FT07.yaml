@@ -4,7 +4,7 @@ page: 57
 date: 09-2014
 pse: 1
 themes: [hygiene]
-commentaire: Aucun passage surligné. Tableau 1 (technique des deux seaux) lu en lignes.
+commentaire: "Aucun passage surligné. Tableau 1 (technique des deux seaux) lu en lignes."
 cartes:
   - id: 03FT07-001
     type: basique

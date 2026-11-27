@@ -1,0 +1,56 @@
+code: 04FT04
+titre: Libération des voies aériennes chez une victime non traumatisée
+page: 78
+date: 12-2023
+pse: 1
+themes: [voies-aeriennes]
+commentaire: "Passage surligné : « de l'épiglotte » dans la justification (maj)."
+cartes:
+  - id: 04FT04-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime qui a perdu connaissance, **non suspecte** de traumatisme du rachis : comment libérer ses voies aériennes ?
+    verso: |
+      Par **bascule prudente de la tête en arrière** et **élévation du menton**, **avant d'apprécier sa respiration**.
+
+  - id: 04FT04-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Perte de connaissance, victime sur le dos : pourquoi les voies aériennes s'obstruent-elles ?
+    verso: |
+      La **forte diminution du tonus musculaire** entraîne la **chute de la langue et de l'épiglotte en arrière**.
+
+  - id: 04FT04-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      LVA chez l'adulte ou l'enfant non traumatisé : comment la réaliser ?
+    verso: |
+      • **Desserrer** ce qui gêne la respiration ;
+      • **paume d'une main sur le front** ;
+      • **2 ou 3 doigts sous la pointe du menton**, en appui sur l'os ;
+      • **basculer doucement la tête en arrière** en élevant le menton ;
+      • **retirer les corps étrangers visibles** dans la bouche, y compris une prothèse dentaire décrochée (pas celles restées en place).
+
+  - id: 04FT04-004
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    recto: |
+      LVA chez le nouveau-né ou le nourrisson : que change-t-on ?
+    verso: |
+      On ramène seulement la tête **en position neutre**, dans l'alignement du torse, et on **élève le menton** **sans bascule excessive**.
+      <i>Pourquoi : du fait de leur anatomie, une bascule entraînerait une obstruction des voies aériennes.</i>
+
+  - id: 04FT04-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      LVA : comment savoir qu'elle est efficace ?
+    verso: |
+      • La respiration peut **s'effectuer normalement** ;
+      • chez une victime qui ne respire pas, la **ventilation artificielle soulève la poitrine**.

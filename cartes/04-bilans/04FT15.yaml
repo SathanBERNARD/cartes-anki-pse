@@ -1,0 +1,82 @@
+code: 04FT15
+titre: Recherche de lésions
+page: 103
+date: 12-2022
+pse: 1
+themes: [bilan, trauma]
+commentaire: "Aucun passage surligné. Tableau 9 lu par zone (contrôle des colonnes)."
+cartes:
+  - id: 04FT15-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Recherche de lésions : par quoi est-elle orientée, et quand faire un examen « de la tête aux pieds » ?
+    verso: |
+      Elle est d'abord orientée par les **plaintes** de la victime. Un examen exhaustif **de la tête aux pieds** est fait notamment en cas de **traumatisme violent** ou de **troubles de la conscience**.
+
+  - id: 04FT15-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Recherche de lésions : peut-on palper le **bassin** ?
+    verso: |
+      **Non** : **ne pas palper le bassin**.
+      <i>Pourquoi : la palpation peut déplacer d'éventuelles fractures et aggraver un saignement interne.</i>
+
+  - id: 04FT15-003
+    type: basique
+    niveau: essentiel
+    themes: [trauma]
+    recto: |
+      Recherche de lésions sur la tête et le cou d'une victime traumatisée : quelle précaution ?
+    verso: |
+      **Maintenir la tête** pour **ne pas mobiliser la tête et le cou**.
+
+  - id: 04FT15-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Recherche de lésions sur la **tête** : que rechercher ?
+    verso: |
+      • **Plaies**, **brûlures**, **hématomes**, **déformations**, **gonflements** ;
+      • **écoulement par le nez et les oreilles** ;
+      • **asymétrie** de l'expression faciale ou des **pupilles**.
+
+  - id: 04FT15-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Recherche de lésions sur le **thorax** : que rechercher ?
+    verso: |
+      • **Plaies** (**plaie soufflante**), brûlures, hématomes ;
+      • **soulèvement asymétrique** de la poitrine (seule une partie se soulève) ;
+      • **douleur à la palpation**.
+
+  - id: 04FT15-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Recherche de lésions sur les **membres** : comment examiner, et que rechercher ?
+    verso: |
+      • **Comparer** les membres, **palper** de la racine à l'extrémité sans mobiliser ;
+      • **plaies**, **gonflements**, **déformations**, **douleur** ;
+      • **circulation** : coloration, température, **pouls périphériques** ;
+      • **motricité et sensibilité** : bouger doigts et orteils, sentir le toucher.
+
+  - id: 04FT15-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Recherche de lésions sur l'**abdomen** et le **dos** : que rechercher, et comment examiner le dos ?
+    verso: |
+      • **Abdomen** : plaies (parfois avec **sortie de l'intestin**), brûlures, hématomes, douleur à la palpation, **mobilité** à l'inspiration ;
+      • **dos** : glisser les mains sous la victime **sans la mobiliser**, ou profiter du **relevage** pour l'observer.
+
+  - id: 04FT15-008
+    type: basique
+    niveau: approfondi
+    recto: |
+      Taches de sang sur les sous-vêtements : à quoi penser ?
+    verso: |
+      À un **traumatisme des organes génitaux ou urinaires**.

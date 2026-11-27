@@ -1,0 +1,81 @@
+code: 04FT07
+titre: Évaluation de la fonction respiratoire
+page: 82
+date: 12-2022
+pse: 1
+themes: [bilan, detresse]
+commentaire: >
+  Passages surlignés : le mot « respiration » (remplace « ventilation »), sans
+  changement de sens : pas de maj. Tableau 4 recopié.
+cartes:
+  - id: 04FT07-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Fonction respiratoire : quels sont les 3 temps de son évaluation, et à quel regard ?
+    verso: |
+      • **Rechercher** la respiration : **2e regard** ;
+      • **apprécier** la fonction respiratoire : **3e regard** et surveillance ;
+      • **mesurer** (fréquence, SpO2) : **4e regard** et surveillance.
+
+  - id: 04FT07-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime qui a perdu connaissance : comment rechercher la respiration ?
+    verso: |
+      Après avoir **libéré les voies aériennes**, penché sur la victime, oreille et joue au-dessus de sa bouche et de son nez, pendant **10 secondes au plus** :
+      • avec la **joue** : le **flux d'air** expiré ;
+      • avec l'**oreille** : les **bruits** de la respiration ;
+      • avec les **yeux** : le **soulèvement du ventre ou de la poitrine**.
+
+  - id: 04FT07-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Apprécier la respiration d'une victime : que dois-je faire ?
+    verso: |
+      • **Écouter** ses dires et la **facilité** avec laquelle elle parle ou respire ;
+      • **observer** la respiration **environ 15 secondes** : **rapidité**, **amplitude**, **régularité** ;
+      • apprécier la **coloration** de la peau (face, extrémités) et des **lèvres**.
+
+  - id: 04FT07-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Respiration **normale** : quels sont les critères ?
+    verso: |
+      • La victime **ne s'en plaint pas** et **parle facilement**, sans essoufflement ;
+      • respiration **silencieuse**, sans difficulté ;
+      • mouvements **environ toutes les 5 secondes** chez l'adulte (**3 à 4 s** chez l'enfant), symétriques ;
+      • **réguliers**, **sans pause de plus de 6 secondes** ;
+      • peau **colorée et sèche**, muqueuses **rosées**.
+
+  - id: 04FT07-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Fréquence ventilatoire normale (mouvements par minute) selon l'âge ?
+    verso: |
+      • **Adulte** : **12 à 20** ;
+      • **enfant** : **20 à 30** ;
+      • **nourrisson** : **30 à 40** ;
+      • **nouveau-né** : **40 à 60**.
+
+  - id: 04FT07-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Fréquence ventilatoire : comment la mesurer ?
+    verso: |
+      En **comptant les mouvements sur une minute** avec un chronomètre. Un mouvement = **un soulèvement et un abaissement** de la poitrine.
+
+  - id: 04FT07-007
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Détresse, appareil de mesure respiratoire : que dois-je faire en premier ?
+    verso: |
+      Les **gestes de secours** : la mesure avec un appareil **ne doit pas les retarder**.

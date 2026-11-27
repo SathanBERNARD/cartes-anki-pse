@@ -1,0 +1,67 @@
+code: LOGI14
+titre: Surveiller et transporter la victime sous surveillance
+page: 17
+date: 07-2026
+pse: 1
+themes: [bilan]
+commentaire: >
+  Une carte par embranchement. « toutes les 10 min » : le référentiel (04PR05) dit
+  « toutes les 10 à 15 minutes » ; c'est le référentiel qui fait foi (voir
+  DIVERGENCES.md, simplifications).
+cartes:
+  - id: LOGI14-001
+    type: basique
+    niveau: essentiel
+    refs: ["04PR05"]
+    tags: [prio::vitale]
+    recto: |
+      Surveiller (logigramme 14), après le 4e regard : quelle question détermine le rythme des bilans de surveillance ?
+    verso: |
+      **Détresse vitale ?**
+      • oui → **toutes les 5 min** ;
+      • non → toutes les 10 min (référentiel : **10 à 15 min**).
+
+  - id: LOGI14-002
+    type: basique
+    niveau: essentiel
+    refs: ["04PR05"]
+    recto: |
+      Surveiller (logigramme 14) : que contient un bilan de surveillance ?
+    verso: |
+      Les éléments **du 2e au 4e regard**, et l'**efficacité des gestes et du matériel**.
+
+  - id: LOGI14-003
+    type: basique
+    niveau: essentiel
+    refs: ["04PR05"]
+    recto: |
+      Surveiller (logigramme 14), l'état de la victime évolue : que fais-je ?
+    verso: |
+      **Adapter la prise en charge**, puis reprendre la surveillance.
+
+  - id: LOGI14-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Surveiller (logigramme 14) : qu'est-ce qui déclenche le transport, et sinon ?
+    verso: |
+      L'**ordre d'évacuation** : oui → conditionner et transporter ; non → **poursuivre la surveillance**.
+
+  - id: LOGI14-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Ordre d'évacuation reçu (logigramme 14) : quelles sont les étapes jusqu'au transport ?
+    verso: |
+      **Conditionnement** de la victime → **relevage** → **brancardage** → **installation dans un véhicule** → **transport sous surveillance**.
+
+  - id: LOGI14-006
+    type: basique
+    niveau: approfondi
+    refs: [03FT06, 03FT07, 01AC04]
+    recto: |
+      Après le transport (logigramme 14) : quelles sont les dernières étapes ?
+    verso: |
+      • **Nettoyage et désinfection** : matériel, véhicule, locaux ;
+      • **débriefing technique** et **defusing psychologique** de l'équipe ;
+      • **préservation du potentiel opérationnel**.

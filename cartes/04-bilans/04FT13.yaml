@@ -1,0 +1,80 @@
+code: 04FT13
+titre: Mesure de la glycémie capillaire
+page: 99
+date: 07-2026
+pse: 1
+themes: [bilan, malaise, materiel]
+commentaire: >
+  Passages surlignés : mesure même avec un dispositif de mesure en continu ;
+  calibration (maj). Seuil d'administration de sucre recopié tel quel :
+  « < 3,3 mmol/ml » (probable coquille pour mmol/l, voir DIVERGENCES.md).
+cartes:
+  - id: 04FT13-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Glycémie capillaire : chez quelles victimes la mesurer ?
+    verso: |
+      • Signes évoquant un **AVC** ;
+      • **malaise** pouvant être lié à une **hypoglycémie** : malaise chez un **diabétique**, malaise à l'**effort à jeun** ;
+      • **troubles du comportement** (agitation, prostration, agressivité) ;
+      • **perte de connaissance**.
+      Ou à la **demande du médecin régulateur**.
+
+  - id: 04FT13-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Glycémie capillaire : sous quel seuil peut-on décider d'administrer du sucre ?
+    verso: |
+      **< 60 mg/dl**, soit **< 0,6 g/l** (ou < 3,3 mmol).
+
+  - id: 04FT13-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      La victime porte un **capteur de glycémie en continu** : dois-je quand même mesurer la glycémie capillaire ?
+    verso: |
+      **Oui**, il faut **mesurer la glycémie capillaire** même si la victime dispose d'un dispositif de mesure en continu.
+
+  - id: 04FT13-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Glycémie capillaire : la victime (ou son aidant) a l'habitude de la mesurer avec son lecteur. Que fais-je ?
+    verso: |
+      **La laisser faire**, ou **l'aider**.
+
+  - id: 04FT13-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Glycémie capillaire : où piquer ?
+    verso: |
+      Sur la **face latérale de l'extrémité du doigt** (3e phalange du **majeur**, de l'**annulaire** ou de l'**auriculaire**), en **excluant le pouce et l'index**.
+
+  - id: 04FT13-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Glycémie capillaire : comment la réaliser ?
+    verso: |
+      • **Friction** des mains, **gants** ;
+      • **nettoyer le doigt** à l'eau (ou eau et savon) et **sécher** soigneusement ;
+      • **insérer la bandelette** ; attendre que le lecteur soit prêt ;
+      • **piquer**, comprimer le doigt pour obtenir une **grosse goutte** ;
+      • **approcher la bandelette** de la goutte ; **lire le résultat** ;
+      • **comprimer** le point de piqûre ; autopiqueur dans le **collecteur**, bandelette dans les **DASRI** ;
+      • **transmettre le résultat avec son unité**.
+
+  - id: 04FT13-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Glycémie capillaire : quelles précautions sur les bandelettes et l'appareil ?
+    verso: |
+      • Bandelettes **non périmées**, stockées selon les conditions d'**humidité et de température** du fabricant ;
+      • certains appareils nécessitent une **calibration préalable** ;
+      • certains n'affichent **qu'une indication** si la glycémie est très haute ou très basse.

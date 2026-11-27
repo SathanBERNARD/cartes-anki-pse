@@ -1,0 +1,68 @@
+code: 04FT14
+titre: Mesure de la température
+page: 101
+date: 07-2026
+pse: 1
+themes: [bilan, environnement, materiel]
+commentaire: >
+  Passages surlignés : intitulé de la liste des thermomètres, thermomètre
+  hypothermique (maj). Tableau 8 recopié.
+cartes:
+  - id: 04FT14-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime **anormalement chaude ou froide au toucher** lors de l'examen : que dois-je mesurer ?
+    verso: |
+      Sa **température**, **systématiquement**, pour dépister une **hyperthermie** ou une **hypothermie**.
+
+  - id: 04FT14-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    themes: [environnement]
+    recto: |
+      Suspicion d'hypothermie sévère : quel thermomètre utiliser, et pourquoi ?
+    verso: |
+      Un thermomètre **hypothermique** : il mesure à partir de **25 °C ou moins**, ce qu'un thermomètre ordinaire ne permet pas.
+      <i>Température normale : 36,5 à 37,5 °C.</i>
+
+  - id: 04FT14-003
+    type: basique
+    niveau: essentiel
+    themes: [pediatrie]
+    recto: |
+      Thermomètre auriculaire : chez qui ne pas l'utiliser ?
+    verso: |
+      • **Nourrisson de moins de 3 mois** (conduit auditif trop étroit) ;
+      • victime d'un **traumatisme auriculaire bilatéral** (explosion…).
+
+  - id: 04FT14-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Thermomètre auriculaire : comment prendre la température ?
+    verso: |
+      • **Couvre-sonde** à usage unique ;
+      • **tirer le pavillon de l'oreille vers le haut et l'arrière** ;
+      • introduire doucement la sonde dans le conduit, **appuyer** sur le bouton ;
+      • retirer au **signal**, **noter** la température, couvre-sonde dans les **DASRI**.
+
+  - id: 04FT14-005
+    type: basique
+    niveau: approfondi
+    themes: [pediatrie]
+    recto: |
+      Mesure de la température : quelle technique recommandée selon l'âge ?
+    verso: |
+      • **Naissance à 2 ans** : **rectale** (axillaire en dépistage) ;
+      • **2 à 5 ans** : **rectale** (axillaire ou tympanique en dépistage) ;
+      • **au-delà de 5 ans** : **buccale** (axillaire, tympanique, frontale en dépistage).
+
+  - id: 04FT14-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Thermomètre auriculaire : quand peut-il donner des chiffres erronés ?
+    verso: |
+      Lors d'une **variation brusque de température ambiante** (passage de l'ambulance à l'extérieur froid).

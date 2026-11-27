@@ -1,0 +1,46 @@
+code: 04PR05
+titre: Surveillance de la victime
+page: 71
+date: 07-2026
+pse: 1
+themes: [bilan]
+commentaire: >
+  Passage surligné : « prendre en compte et surveiller la sensation de froid ou de
+  chaud » (maj). Rattachement : LOGI00 et LOGI14 (surveiller).
+cartes:
+  - id: 04PR05-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Surveillance : à quel rythme renouveler la mesure des paramètres ?
+    verso: |
+      • **Toutes les 5 minutes** en cas de **détresse vitale** ;
+      • sinon **toutes les 10 à 15 minutes**.
+
+  - id: 04PR05-002
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Surveillance de la victime : que permet-elle de suivre ?
+    verso: |
+      • L'**évolution de l'état** de la victime ;
+      • sa **sensation de froid ou de chaud** ;
+      • l'**efficacité des gestes** de secours.
+
+  - id: 04PR05-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Surveillance : quand commence-t-elle et quand se termine-t-elle ?
+    verso: |
+      Elle **débute dès le 2e regard**, est **constante**, et se termine à la **transmission de la victime** à l'équipe qui assure la continuité des soins.
+
+  - id: 04PR05-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Surveillance : l'état de la victime change. Que fais-je ?
+    verso: |
+      J'**adapte immédiatement les gestes de secours**, et je **transmets** au médecin régulateur, à l'équipe de renfort éventuelle et à l'équipe qui assure la continuité des soins.

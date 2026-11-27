@@ -1,0 +1,29 @@
+code: 04FT02
+titre: Retournement à un secouriste
+page: 75
+date: 12-2023
+pse: 1
+themes: [voies-aeriennes]
+commentaire: "Aucun passage surligné."
+cartes:
+  - id: 04FT02-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime sur le ventre : quand le retournement à un secouriste est-il indiqué ?
+    verso: |
+      Victime **sans suspicion de traumatisme**, ou quand le secouriste est **isolé**.
+      <i>Pour limiter le risque d'aggravation d'un traumatisme cervical, il est préférable de retourner à deux sauveteurs au moins.</i>
+
+  - id: 04FT02-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Retournement à un secouriste : comment le réaliser ?
+    verso: |
+      • Placer le **bras** de la victime, côté retournement, **au-dessus de sa tête** ;
+      • me placer en position stable du côté du retournement, à bonne distance ;
+      • saisir l'**épaule** et la **hanche** opposées et faire **rouler d'un seul bloc** jusque sur le côté ;
+      • glisser la main de l'épaule **sur la nuque** pour la maintenir ;
+      • **tirer sur la hanche** pour terminer le retournement, la main sur la nuque accompagnant le mouvement.
+      <i>Pourquoi le bras au-dessus de la tête : il facilite le retournement et maintient la tête dans l'axe.</i>

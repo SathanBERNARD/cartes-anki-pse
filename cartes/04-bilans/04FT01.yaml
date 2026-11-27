@@ -1,0 +1,67 @@
+code: 04FT01
+titre: Retournement à deux secouristes
+page: 73
+date: 12-2023
+pse: 1
+themes: [trauma, voies-aeriennes]
+commentaire: "Aucun passage surligné. Rattachement : 2e regard (victime sur le ventre)."
+cartes:
+  - id: 04FT01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Victime trouvée sur le ventre : quand le retournement à deux secouristes est-il systématique ?
+    verso: |
+      En **équipe**, quand la victime est **suspecte d'un traumatisme du rachis**.
+
+  - id: 04FT01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Retournement d'une victime sur le dos : pourquoi est-il nécessaire ?
+    verso: |
+      • **Libérer les voies aériennes** et **rechercher la respiration** ;
+      • réaliser les **gestes d'urgence** (ventilation, compressions thoraciques) ;
+      • **examiner** la victime.
+
+  - id: 04FT01-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Retournement : de quel côté le réaliser ?
+    verso: |
+      Du **côté opposé au visage** de la victime.
+
+  - id: 04FT01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Retournement à deux secouristes : quel est le rôle de chacun ?
+    verso: |
+      • **Secouriste 1**, à la tête : **saisit la tête à deux mains** sans la bouger, **commande** et **accompagne** la rotation pour la ramener **dans l'axe** ;
+      • **secouriste 2**, du côté du retournement : allonge le bras de la victime le long du corps, la saisit par l'**épaule** et la **hanche** opposées et la fait **rouler d'un seul bloc**, en deux temps (sur le côté, puis sur le dos).
+
+  - id: 04FT01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Retournement à deux secouristes : quelle prise de tête si la victime porte un casque ?
+    verso: |
+      Une prise **latéro-latérale** (sinon occipito-frontale).
+
+  - id: 04FT01-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Retournement : comment savoir qu'il est bien réalisé, et que faire à l'issue ?
+    verso: |
+      • L'**axe tête-cou-tronc** reste **le plus rectiligne possible** tout au long du retournement ;
+      • à l'issue, le **maintien de la tête est conservé**.
+
+  - id: 04FT01-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Retournement, un 3e secouriste est présent : que fait-il ?
+    verso: |
+      Il se place au niveau des **membres inférieurs** et les **maintient** en accompagnant le mouvement.
