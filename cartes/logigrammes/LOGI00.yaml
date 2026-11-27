@@ -9,6 +9,19 @@ commentaire: >
   branche « Hémorragie » du 2e regard est rédigée. À compléter avec le chapitre 04
   (regards du bilan).
 cartes:
+  - id: LOGI00-002
+    type: basique
+    niveau: essentiel
+    refs: [LOGI01, 02PR01]
+    themes: [securite]
+    tags: [prio::vitale]
+    recto: |
+      Pour toute intervention, **1er regard** : quelles questions me poser, et où mène chaque réponse ?
+    verso: |
+      • **Danger ?** oui → sous-processus **01 « Sécuriser l'intervention »** ;
+      • **nombreuses victimes ?** oui → sous-processus **02 « Repérage de nombreuses victimes »** ;
+      • non ou traité → **compléter les informations**.
+
   - id: LOGI00-001
     type: basique
     niveau: essentiel

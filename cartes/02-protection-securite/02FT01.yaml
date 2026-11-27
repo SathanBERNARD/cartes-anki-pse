@@ -1,0 +1,83 @@
+code: 02FT01
+titre: Dégagement d'urgence
+page: 38
+date: 09-2019
+pse: 1
+themes: [securite, relevage]
+commentaire: >
+  Passage surligné : « La prise de risque par le sauveteur est minimale » (maj).
+  Rattachement au déroulé : LOGI01-004.
+cartes:
+  - id: 02FT01-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Dégagement d'urgence : dans quels 2 cas le réaliser ?
+    verso: |
+      • Soustraire la victime à un danger **réel, vital, immédiat et non contrôlable** ;
+      • rendre possibles les **gestes d'urgence vitale** sur une victime dont le lieu ou la position ne le permet pas.
+
+  - id: 02FT01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Dégagement d'urgence : quel risque, et pourquoi le réaliser malgré tout ?
+    verso: |
+      Il peut **aggraver les lésions**, notamment de la **colonne vertébrale**, mais il permet de soustraire la victime à une **mort quasi certaine**.
+
+  - id: 02FT01-003
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Dégagement d'urgence : comment savoir qu'il est réussi ?
+    verso: |
+      • La victime est **en quelques secondes hors de danger**, en **zone sûre** ;
+      • la **prise de risque par le sauveteur est minimale**.
+
+  - id: 02FT01-004
+    type: basique
+    niveau: essentiel
+    recto: |
+      Dégagement d'urgence : quelles sont les techniques ?
+    verso: |
+      • Traction par les **chevilles**, les **poignets** ou les **vêtements** ;
+      • traction **sous les aisselles** ;
+      • **sortie d'un véhicule** ;
+      • enfant ou nourrisson : **porté dans les bras** ;
+      • traction par **« équipier relais »**.
+
+  - id: 02FT01-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Dégagement par traction sous les aisselles : comment le réaliser, et quand le choisir ?
+    verso: |
+      • **Asseoir** la victime en la saisissant par ses vêtements ;
+      • me placer **derrière elle** et saisir ses **poignets opposés** en passant mes avant-bras sous ses aisselles ;
+      • **surélever le haut du corps**, pieds au sol ;
+      • **tirer à reculons** jusqu'en lieu sûr.
+      <i>Elle permet de déplacer la victime dans des escaliers ou sur un sol accidenté, en protégeant sa tête.</i>
+
+  - id: 02FT01-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Dégagement d'urgence : comment sortir une victime d'un véhicule ?
+    verso: |
+      • **Détacher ou couper la ceinture** ; dégager ses pieds des pédales ;
+      • une main sous l'aisselle la plus proche, **maintenir son menton** ;
+      • l'autre main sous l'autre aisselle, saisir sa **ceinture ou son poignet opposé** ;
+      • **tirer hors du véhicule** en me redressant, en **maintenant sa tête** ;
+      • l'**allonger au sol** en zone sûre en accompagnant tête et nuque (un second secouriste peut aider).
+
+  - id: 02FT01-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Traction par « équipier relais » : dans quel cas, et comment ?
+    verso: |
+      Technique **exceptionnelle** pour une victime **sous un obstacle**, accessible par la tête ou les pieds, après **calage** de l'obstacle :
+      • un 1er secouriste **s'allonge au sol** et saisit la victime (chevilles, ou poignets, ceinture, aisselles) ;
+      • un ou deux autres **saisissent ses chevilles** et **tirent** à son ordre.

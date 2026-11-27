@@ -6,6 +6,12 @@ La préface des logigrammes l'indique : **les Références techniques nationales
 |---|---|---|---|---|
 | LOGI 03 (p. 6), encadré « Bouche » | 05PR02 (p. 119), tableau 13 | Si la victime ne supporte pas la position allongée ou en cas de détresse respiratoire : position **assise** | Position **demi-assise** | 05PR02-003 suit le référentiel (demi-assise) |
 
+## Contenus présents uniquement dans les logigrammes
+
+| Logigramme | Contenu | Statut |
+|---|---|---|
+| LOGI 01 (p. 4), case « Violence ou terrorisme », pastille **PSC** | S'échapper ; si impossible, s'enfermer, se barricader ; si impossible, résister | Aucun équivalent dans le référentiel PSE, et pastille PSC (pas PSE1/PSE2) : **pas de carte** |
+
 ## À vérifier
 
 | Logigramme | Fiche(s) | Logigramme | Référentiel | Statut |

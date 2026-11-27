@@ -1,0 +1,74 @@
+code: LOGI01
+titre: Sécuriser l'intervention
+page: 4
+date: 07-2026
+pse: 1
+themes: [securite]
+commentaire: >
+  Une carte par embranchement. Les cases des risques particuliers (pastille PSE2)
+  reprennent 02PR02 : une carte d'orientation (006). La liste des techniques de
+  dégagement reprend 02FT01-004 : pas de carte en double. La case « Violence ou
+  terrorisme » (pastille PSC) n'a pas d'équivalent dans le référentiel : pas de
+  carte (voir DIVERGENCES.md).
+cartes:
+  - id: LOGI01-001
+    type: basique
+    niveau: essentiel
+    refs: [02PR01]
+    recto: |
+      Sécuriser l'intervention (logigramme 01) : quelles sont mes deux premières actions ?
+    verso: |
+      • **Interroger** les témoins et les victimes ;
+      • **observer et repérer** les **dangers** et les **personnes exposées**.
+
+  - id: LOGI01-002
+    type: basique
+    niveau: essentiel
+    refs: [02PR01]
+    recto: |
+      Sécuriser l'intervention (logigramme 01), un danger est repéré : quelle première question me poser, et si oui ?
+    verso: |
+      **Danger contrôlable ?**
+      • oui → **protéger du danger**, puis **délimiter la zone**.
+
+  - id: LOGI01-003
+    type: basique
+    niveau: essentiel
+    refs: [02PR01, 02FT01]
+    tags: [prio::vitale]
+    recto: |
+      Sécuriser l'intervention (logigramme 01), le danger n'est pas contrôlable : quelle question me poser, et où mène chaque réponse ?
+    verso: |
+      **Danger réel, immédiat, vital ?**
+      • non → **délimiter la zone** ;
+      • oui → **dégagement possible ?**
+
+  - id: LOGI01-004
+    type: basique
+    niveau: essentiel
+    refs: [02FT01]
+    tags: [prio::vitale]
+    recto: |
+      Sécuriser l'intervention (logigramme 01), danger réel, immédiat et vital : « dégagement possible ? » Où mène chaque réponse ?
+    verso: |
+      • oui → **dégagement d'urgence**, puis délimiter la zone ;
+      • non → **délimiter la zone**.
+
+  - id: LOGI01-005
+    type: basique
+    niveau: essentiel
+    refs: [02PR01]
+    recto: |
+      Sécuriser l'intervention (logigramme 01), la zone est délimitée : que fais-je ensuite ?
+    verso: |
+      **Empêcher d'approcher**, puis **poursuivre l'intervention**.
+
+  - id: LOGI01-006
+    type: basique
+    niveau: approfondi
+    pse: 2
+    refs: [02PR02]
+    recto: |
+      Logigramme 01 : pour quels risques particuliers une conduite spécifique est-elle prévue ?
+    verso: |
+      **Accident électrique**, **monoxyde de carbone**, **accident de la route**, environnement toxique, **incendie**, **local enfumé**, **fuite de gaz**, substances dangereuses, **vêtements en feu**.

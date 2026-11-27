@@ -1,0 +1,158 @@
+code: 02PR02
+titre: Sécurité sur intervention particulière
+page: 40
+date: 07-2026
+pse: 2
+themes: [securite]
+commentaire: >
+  Passages surlignés : conduite face au monoxyde de carbone ; incendie :
+  consignes des sapeurs-pompiers et « se baisser le plus près possible du sol » (maj).
+  Rattachement au déroulé : 1er regard, sécuriser l'intervention (LOGI01-006).
+cartes:
+  - id: 02PR02-001
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime en contact avec un appareil électrique : que fais-je ?
+    verso: |
+      • **Faire écarter** les personnes et leur **interdire de toucher la victime** ;
+      • **couper le courant** (disjoncteur) ou **débrancher** l'appareil ;
+      • **ne pas m'approcher ni toucher la victime** avant d'être **certain que l'alimentation est coupée**.
+      <i>Le bois humide ou les vêtements ne protègent pas du courant électrique.</i>
+
+  - id: 02PR02-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Câble électrique basse ou haute tension au sol : que fais-je ?
+    verso: |
+      **Ne pas m'approcher** et **attendre les équipes spécialisées**.
+
+  - id: 02PR02-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Accident de la route, j'arrive en véhicule : que fais-je avant de descendre ?
+    verso: |
+      • **Feux de détresse** dès l'approche, et **ralentir** ;
+      • moyens de **protection collective** (gyrophares…) ;
+      • **me garer en amont** si mon véhicule a une signalisation ; sinon, ou si la sécurité est déjà assurée, **après** l'accident ;
+      • mettre un **gilet haute visibilité** avant de quitter le véhicule.
+
+  - id: 02PR02-004
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Accident de la route : que fais-je pour éviter un suraccident ?
+    verso: |
+      • **Baliser** de part et d'autre, à **150 à 200 m** ;
+      • **interdire toute approche** si un danger persiste ;
+      • **ne pas fumer**, ne pas laisser fumer ;
+      • **couper le contact** de chaque véhicule (clé ou carte à distance : l'éloigner à **plus de 5 m**) ;
+      • **serrer le frein à main** ou **caler** le véhicule.
+
+  - id: 02PR02-005
+    type: basique
+    niveau: approfondi
+    recto: |
+      Accident de la route : feu naissant dans un compartiment moteur, que fais-je ?
+    verso: |
+      Utiliser un **extincteur** ou de la **terre**.
+
+  - id: 02PR02-006
+    type: basique
+    niveau: essentiel
+    recto: |
+      Dans un endroit fermé, **plusieurs personnes** ont des signes communs de malaise avec **maux de tête** et **vomissements** : à quoi dois-je penser ?
+    verso: |
+      À une **intoxication par le monoxyde de carbone**.
+
+  - id: 02PR02-007
+    type: basique
+    niveau: essentiel
+    maj: true
+    tags: [prio::vitale]
+    recto: |
+      Suspicion de monoxyde de carbone dans un local : que fais-je ?
+    verso: |
+      • **Faire évacuer** les personnes présentes et les **rassembler** ;
+      • **alerter immédiatement les sapeurs-pompiers**, qui ont des détecteurs de ce gaz ;
+      • **attendre les secours en sécurité**.
+
+  - id: 02PR02-008
+    type: basique
+    niveau: essentiel
+    maj: true
+    recto: |
+      Incendie : que fais-je pour protéger les personnes et limiter l'extension ?
+    verso: |
+      • **Alerter immédiatement les sapeurs-pompiers** et **appliquer leurs consignes** (évacuation ou confinement) ;
+      • **fermer chaque porte** derrière moi ;
+      • **jamais d'ascenseur** ni de monte-charge ;
+      • **me baisser** le plus près possible du sol ;
+      • **ne pas m'engager** dans un local ou escalier enfumé, **ne pas pénétrer** dans un local en feu.
+
+  - id: 02PR02-009
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Victime dans un local enfumé et non ventilé : à quelles conditions puis-je la dégager en urgence ?
+    verso: |
+      • Elle est **visible depuis l'entrée** ;
+      • je juge mes **capacités suffisantes** ;
+      • la **configuration des lieux** est favorable ;
+      • **en retenant ma respiration**, uniquement.
+      Sinon : **informer immédiatement les sapeurs-pompiers**.
+
+  - id: 02PR02-010
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Fuite de gaz avérée ou suspectée dans un local : que fais-je ?
+    verso: |
+      • **Ne pas pénétrer** dans le local ;
+      • **rester à distance** et **empêcher l'accès** ;
+      • **ne pas provoquer d'étincelles** (interrupteurs, sonnette, lampe de poche, téléphone portable…).
+
+  - id: 02PR02-011
+    type: basique
+    niveau: essentiel
+    themes: [brulure]
+    tags: [prio::vitale]
+    recto: |
+      Victime dont les vêtements sont en feu : que fais-je ?
+    verso: |
+      • L'**allonger au sol** le plus rapidement possible ;
+      • **éteindre les flammes**, ou à défaut les **étouffer** (couverture ou manteau, retiré dès que les flammes sont éteintes).
+
+  - id: 02PR02-012
+    type: basique
+    niveau: essentiel
+    recto: |
+      Fuite de substance dangereuse (accident de transport de matières dangereuses) : que fais-je ?
+    verso: |
+      • **Rester à distance** et **en amont par rapport au vent** ;
+      • **écarter les témoins** ;
+      • **interdire de fumer** ;
+      • **alerter immédiatement les sapeurs-pompiers**, en signalant un éventuel **panneau de danger** sur le véhicule.
+
+  - id: 02PR02-013
+    type: basique
+    niveau: approfondi
+    recto: |
+      Odeur particulière ou fumées après un accident de transport ou un accident industriel : à quoi penser ?
+    verso: |
+      À une **libération de substances dangereuses** ou une **fuite de produit toxique**.
+
+  - id: 02PR02-014
+    type: basique
+    niveau: approfondi
+    recto: |
+      Incendie : pourquoi l'atmosphère est-elle dangereuse ?
+    verso: |
+      À cause de la **chaleur**, du **manque d'oxygène** et des **fumées toxiques** : risque de brûlures et d'intoxications graves.

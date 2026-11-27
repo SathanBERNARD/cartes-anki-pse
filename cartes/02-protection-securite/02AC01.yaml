@@ -1,0 +1,76 @@
+code: 02AC01
+titre: Équipement de protection individuelle
+page: 35
+date: 06-2018
+pse: 1
+themes: [securite, hygiene, materiel]
+commentaire: >
+  Aucun passage surligné. Rattachement au déroulé : 1er regard (sécuriser
+  l'intervention, LOGI 01) et précautions à chaque prise en charge.
+cartes:
+  - id: 02AC01-001
+    type: basique
+    niveau: essentiel
+    recto: |
+      Équipement de protection individuelle : que comprend-il, selon les missions ?
+    verso: |
+      • **Gants à usage unique** ;
+      • **bandes réfléchissantes** (vêtements ou chasuble) ;
+      • **gants de manutention** ;
+      • **blouson adapté** et, sur un accident de la circulation ou de chantier, un **casque** ;
+      • **lampe de poche ou frontale**.
+
+  - id: 02AC01-002
+    type: basique
+    niveau: essentiel
+    recto: |
+      Débris de verre ou objets perforants sur l'intervention : mes gants à usage unique me protègent-ils ?
+    verso: |
+      **Non** : ils protègent des **liquides biologiques**, nullement des plaies par objet perforant. Je mets des **gants épais de manutention** et je veille à ne blesser ni moi ni un tiers.
+
+  - id: 02AC01-003
+    type: basique
+    niveau: essentiel
+    recto: |
+      Objet tranchant ou piquant (aiguille, débris) sur l'intervention : où le déposer ?
+    verso: |
+      Dans les **boîtes de recueil des déchets d'activités de soins**.
+
+  - id: 02AC01-004
+    type: basique
+    niveau: essentiel
+    themes: [arret-cardiaque]
+    recto: |
+      Réanimation : faut-il faire du bouche-à-bouche si je dispose d'un insufflateur manuel ?
+    verso: |
+      **Non** : éviter la ventilation orale directe (bouche-à-bouche, bouche-à-nez) si l'on dispose d'un **moyen de ventilation** (insufflateur manuel).
+      <i>Même si le risque de transmission par la salive est très faible.</i>
+
+  - id: 02AC01-005
+    type: basique
+    niveau: essentiel
+    recto: |
+      Protection contre la contamination : quand appliquer les mesures de protection ?
+    verso: |
+      **Chaque fois qu'une victime est prise en charge.**
+      <i>Pourquoi : il est impossible de dire si une personne, même apparemment saine, est porteuse ou non d'une maladie infectieuse.</i>
+
+  - id: 02AC01-006
+    type: basique
+    niveau: approfondi
+    recto: |
+      Vaccination du secouriste : pourquoi ne suffit-elle pas, et pourquoi des rappels ?
+    verso: |
+      • Il **n'existe pas de vaccin pour chaque germe** : les méthodes de protection restent indispensables ;
+      • la résistance acquise **peut s'atténuer avec le temps** : d'où le **rappel** pour certains vaccins.
+
+  - id: 02AC01-007
+    type: basique
+    niveau: approfondi
+    recto: |
+      Équipement de protection individuelle : à quoi sert chaque élément ?
+    verso: |
+      • Gants à usage unique : prévenir la **transmission de germes par les mains** ;
+      • bandes réfléchissantes : **visibilité**, notamment la nuit ;
+      • gants de manutention : **plaies des mains** par objets tranchants ;
+      • lampe : **travailler en sécurité dans l'obscurité**.

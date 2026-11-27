@@ -33,7 +33,7 @@ ordre_debut: [LOGI00, 04PR01, 04PR02, 04PR03, 04PR04]
 # « apres » : le logigramme est présenté juste après cette fiche.
 logigrammes:
   "00": { titre: "Pour toute intervention", page: 3 }
-  "01": { titre: "Sécuriser l'intervention", page: 4 }
+  "01": { titre: "Sécuriser l'intervention", page: 4, apres: 02PR02 }
   "02": { titre: "Effectuer le repérage de nombreuses victimes", page: 5 }
   "03": { titre: "Arrêter l'hémorragie", page: 6, apres: 05FT05 }
   "04": { titre: "Libérer les voies aériennes", page: 7 }

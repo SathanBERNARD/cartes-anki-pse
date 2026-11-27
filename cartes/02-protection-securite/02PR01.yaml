@@ -1,0 +1,49 @@
+code: 02PR01
+titre: Sécurité sur intervention
+page: 37
+date: 06-2018
+pse: 1
+themes: [securite]
+commentaire: >
+  Aucun passage surligné. Rattachement au déroulé : 1er regard (LOGI00, LOGI01).
+cartes:
+  - id: 02PR01-001
+    type: basique
+    niveau: essentiel
+    themes: [bilan]
+    tags: [prio::vitale]
+    recto: |
+      1er regard : comment reconnaître les dangers ?
+    verso: |
+      • Faire une **approche prudente** de la zone pour évaluer les dangers pour les intervenants et les témoins ;
+      • **repérer les personnes exposées** et le **nombre de victimes**, éventuellement en interrogeant les témoins ;
+      • **regarder autour de la victime**, en restant **à distance**, pour repérer les dangers persistants.
+
+  - id: 02PR01-002
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      1er regard, des dangers sont identifiés : que fais-je ?
+    verso: |
+      • **Délimiter** clairement, largement et visiblement la zone et **empêcher toute intrusion** ;
+      • mettre en place les **moyens de protection collective** ;
+      • **supprimer immédiatement** les dangers, si possible de façon permanente, notamment pour éviter le **suraccident**.
+      Ces actions peuvent être **simultanées** selon les moyens humains.
+
+  - id: 02PR01-003
+    type: basique
+    niveau: essentiel
+    tags: [prio::vitale]
+    recto: |
+      Danger impossible à supprimer, ou danger réel et imminent pour la victime : que fais-je ?
+    verso: |
+      Un **dégagement d'urgence**.
+
+  - id: 02PR01-004
+    type: basique
+    niveau: approfondi
+    recto: |
+      Protection sur intervention : quels moyens puis-je mobiliser ?
+    verso: |
+      **Tous les moyens matériels** disponibles et, si besoin, le **concours de toute autre personne** qui peut aider.
