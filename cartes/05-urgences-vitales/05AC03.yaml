@@ -1,0 +1,66 @@
+code: 05AC03
+titre: Hémorragies extériorisées
+page: 118
+date: 06-2018
+pse: 1
+themes: [hemorragie]
+cartes:
+  - id: 05AC03-001
+    type: basique
+    niveau: simple
+    recto: |
+      Du sang sort par un orifice naturel (oreille, nez, bouche…) : de quel type d'hémorragie s'agit-il ?
+    verso: |
+      D'une **hémorragie extériorisée** : un épanchement de sang **à l'intérieur de l'organisme** qui s'extériorise par un **orifice naturel** : oreille, nez, bouche, voies urinaires, anus, vagin.
+
+  - id: 05AC03-002
+    type: basique
+    niveau: simple
+    themes: [trauma]
+    recto: |
+      Saignement par le **nez** ou par le **conduit de l'oreille** : de quoi peut-il être le signe ?
+    verso: |
+      D'une **fracture du crâne**.
+
+  - id: 05AC03-003
+    type: basique
+    niveau: avance
+    recto: |
+      Hémorragie extériorisée : quelles sont ses origines possibles ?
+    verso: |
+      **Traumatique** (traumatisme du crâne, du thorax…) ou **médicale**.
+
+  - id: 05AC03-004
+    type: basique
+    niveau: avance
+    recto: |
+      La victime **crache** ou **vomit** : à quelle hémorragie dois-je penser ?
+    verso: |
+      À une **hémorragie extériorisée par la bouche** : un saignement par la bouche est le plus souvent lié à des **crachats** ou des **vomissements**.
+
+  - id: 05AC03-005
+    type: basique
+    niveau: avance
+    recto: |
+      Hémorragie extériorisée : quelles pertes de sang inhabituelles peut-on observer par les voies urinaires, anale et vaginale ?
+    verso: |
+      • **Urinaires** : émission de **sang** ou d'**urine teintée de sang** ;
+      • **anale** : **sang dans les selles** ou **saignement isolé** ;
+      • **vaginale** : **règles anormalement abondantes** ou **saignement inattendu**.
+
+  - id: 05AC03-006
+    type: basique
+    niveau: avance
+    recto: |
+      Hémorragie extériorisée : pourquoi ne pas la négliger ?
+    verso: |
+      • Elle menace **immédiatement ou à très court terme la vie** de la victime, et certaines **ne peuvent pas être arrêtées** par les gestes de secours habituels.
+      • Quelle que soit son origine, elle peut être le **premier signe d'une maladie ou d'un traumatisme** à traiter sans retard.
+
+  - id: 05AC03-007
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie extériorisée : quel est le principe de mon action de secours ?
+    verso: |
+      **Limiter les conséquences** du saignement.

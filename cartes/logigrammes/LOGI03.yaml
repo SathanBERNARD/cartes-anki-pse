@@ -1,0 +1,98 @@
+code: LOGI03
+titre: Arrêter l'hémorragie
+page: 6
+date: 07-2026
+pse: 1
+themes: [hemorragie]
+commentaire: >
+  Toutes les branches portent la pastille PSE1 (ou aucune) : pas de carte PSE2
+  ni OPT. Les conduites à tenir par localisation (partie « Extériorisée »)
+  reprennent 05PR02 : une seule carte d'orientation ici, pour éviter les doublons.
+  Divergence « assise / demi-assise » : voir DIVERGENCES.md.
+cartes:
+  - id: LOGI03-001
+    refs: [05PR01]
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie (logigramme) : quelle est ma toute première action ?
+    verso: |
+      **Me protéger du sang.**
+
+  - id: LOGI03-002
+    refs: [05AC02, 05AC03]
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie (logigramme) : je me suis protégé du sang. Que dois-je identifier ?
+    verso: |
+      Le **type d'hémorragie** : **externe** ou **extériorisée**.
+
+  - id: LOGI03-003
+    refs: [05PR01, 05FT02]
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie externe, vêtements écartés : quelle question me poser, et où mène chaque réponse ?
+    verso: |
+      **Compression possible ?**
+      • oui → **compression manuelle** ;
+      • non → **zone garrottable ?**
+
+  - id: LOGI03-004
+    refs: [05PR01, 05FT03]
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie externe (logigramme) : ma compression manuelle est efficace et j'ai besoin de me libérer. Que fais-je ?
+    verso: |
+      **Pansement compressif.**
+
+  - id: LOGI03-005
+    refs: [05PR01, 05FT04, 05FT05]
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie externe (logigramme) : la compression manuelle ou le pansement compressif est inefficace. Quelle question me poser, et où mène chaque réponse ?
+    verso: |
+      **Zone garrottable ?**
+      • oui → **garrot** ;
+      • non → **gaze imbibée de substance hémostatique**, puis **pansement compressif**.
+
+  - id: LOGI03-006
+    refs: [05PR01]
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie externe (logigramme) : l'hémorragie est arrêtée (compression, pansement compressif, garrot ou gaze). Quelles sont les deux actions suivantes ?
+    verso: |
+      **Allonger**, puis **réchauffer**.
+
+  - id: LOGI03-007
+    refs: [05AC03, 05PR02]
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie extériorisée (logigramme) : quel est mon objectif, et sur quoi j'adapte ma conduite ?
+    verso: |
+      **Limiter les conséquences**, avec une conduite à tenir selon la **localisation** : bouche, oreille, nez (choc minime ou violent), vaginale, anale.
+
+  - id: LOGI03-008
+    refs: [05PR01, 05PR02]
+    type: basique
+    niveau: simple
+    themes: [detresse]
+    recto: |
+      Hémorragie (logigramme) : l'hémorragie est prise en charge (externe ou extériorisée). Que dois-je surveiller ?
+    verso: |
+      • L'**apparition de signes de détresse circulatoire** ;
+      • l'**efficacité** des gestes.
+      Puis **poursuivre l'intervention**.
+
+  - id: LOGI03-009
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie externe (logigramme) : pendant la surveillance, l'hémorragie reprend. Que fais-je ?
+    verso: |
+      Je **reprends la branche « Externe »** : écarter les vêtements, puis compression possible ?…

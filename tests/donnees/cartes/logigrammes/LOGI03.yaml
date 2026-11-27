@@ -1,0 +1,20 @@
+# Données de test : contenu factice.
+code: LOGI03
+titre: Arrêter l'hémorragie
+page: 6
+date: 07-2026
+pse: 1
+themes: [hemorragie]
+cartes:
+  - id: LOGI03-001
+    type: basique
+    niveau: simple
+    recto: Condition de test → ?
+    verso: Action de test.
+  - id: LOGI03-002
+    type: basique
+    niveau: avance
+    pse: 2
+    opt: true
+    recto: Branche PSE2 optionnelle de test → ?
+    verso: Action de test.

@@ -1,0 +1,89 @@
+code: 05FT05
+titre: Gaze imbibée de substance hémostatique
+page: 125
+date: 07-2026
+pse: 1
+themes: [hemorragie]
+cartes:
+  - id: 05FT05-001
+    type: basique
+    niveau: simple
+    recto: |
+      Gaze imbibée de substance hémostatique : pour quelles hémorragies ?
+    verso: |
+      Hémorragies externes à la **racine d'un membre** (**creux axillaire**, **pli de l'aine**), aux **fesses**, au **cou** et à la **tête**,
+      qui ne permettent **pas de garrot**, lorsque la **compression manuelle continue est inefficace ou impossible**.
+
+  - id: 05FT05-002
+    type: basique
+    niveau: avance
+    themes: [materiel]
+    recto: |
+      Gaze hémostatique : qu'est-ce que c'est, et comment arrête-t-elle le saignement ?
+    verso: |
+      Une **bande de tissu** imbibée d'une substance qui déclenche, **au contact du sang**, une **coagulation localisée**. Elle est pliée en rouleau ou en accordéon, dans un sachet stérile.
+      Par sa présence et en déclenchant l'**hémostase**, elle **obstrue la plaie** et arrête le saignement.
+
+  - id: 05FT05-003
+    type: basique
+    niveau: simple
+    maj: true
+    recto: |
+      Gaze hémostatique : comment la mettre en place ?
+    verso: |
+      • **Retirer** la gaze de son **emballage sous vide** après ouverture ;
+      • la faire **pénétrer à l'intérieur de la plaie**, **au contact direct de la source du saignement** ;
+      • **exercer une pression au minimum 3 min** et jusqu'à l'arrêt du saignement ;
+      • une fois le saignement arrêté : poser un **pansement compressif** pour maintenir la gaze et la pression.
+
+  - id: 05FT05-004
+    type: basique
+    niveau: avance
+    recto: |
+      Gaze hémostatique posée : que dois-je noter ?
+    verso: |
+      Le **nombre** de gazes utilisées, l'**heure** de la pose et leurs **localisations**.
+
+  - id: 05FT05-005
+    type: basique
+    niveau: simple
+    recto: |
+      Gaze hémostatique en place : puis-je la retirer de la plaie ?
+    verso: |
+      **JAMAIS.**
+
+  - id: 05FT05-006
+    type: basique
+    niveau: simple
+    maj: true
+    themes: [trauma]
+    recto: |
+      Gaze hémostatique : dans quels cas ne pas la poser ?
+    verso: |
+      • **Jamais au contact des organes et des viscères** ;
+      • **contre-indiquée en présence de corps étrangers**, car sa mise en place peut aggraver la lésion et le saignement.
+
+  - id: 05FT05-007
+    type: basique
+    niveau: avance
+    recto: |
+      Gaze hémostatique : le saignement persiste. Que fais-je ?
+    verso: |
+      Je **rajoute par-dessus une autre gaze** et je **comprime à nouveau** pendant **3 minutes au minimum**.
+
+  - id: 05FT05-008
+    type: basique
+    niveau: avance
+    themes: [nombreuses-victimes]
+    recto: |
+      Gaze hémostatique, nombreuses victimes : je ne peux pas comprimer moi-même. Que fais-je ?
+    verso: |
+      Je demande, si possible, à **un témoin** de réaliser la compression.
+
+  - id: 05FT05-009
+    type: basique
+    niveau: avance
+    recto: |
+      Gaze hémostatique : comment savoir qu'elle est efficace ?
+    verso: |
+      Le saignement **s'arrête et ne reprend pas**.

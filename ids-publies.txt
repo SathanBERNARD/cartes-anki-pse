@@ -1,0 +1,2 @@
+# id de cartes déjà publiés : ne jamais en retirer une ligne.
+# Mis à jour par « python build.py --enregistrer-ids » avant chaque release.

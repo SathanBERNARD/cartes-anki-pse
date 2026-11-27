@@ -1,0 +1,23 @@
+# Données de test : contenu factice, ne reflète pas le référentiel.
+code: 05FT04
+titre: Garrot
+page: 123
+date: 07-2026
+pse: 1
+themes: [hemorragie, materiel]
+retires: [05FT04-002]
+cartes:
+  - id: 05FT04-001
+    refs: [05PR01, LOGI03]
+    type: basique
+    niveau: simple
+    recto: Question de test ?
+    verso: |
+      Réponse de test
+      sur deux lignes, avec **gras**.
+  - id: 05FT04-003
+    type: trou
+    niveau: avance
+    page: 124
+    texte: Texte de test avec un {{c1::trou}}.
+    maj: true

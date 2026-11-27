@@ -1,0 +1,85 @@
+code: 05AC02
+titre: Hémorragies externes
+page: 116
+date: 07-2026
+pse: 1
+themes: [hemorragie]
+cartes:
+  - id: 05AC02-001
+    type: basique
+    niveau: simple
+    maj: true
+    recto: |
+      Hémorragie externe : qu'est-ce que c'est ?
+    verso: |
+      Une perte de sang qui provient d'une **plaie** ou d'un **orifice naturel** et qui **ne s'arrête pas spontanément**.
+      Un saignement dû à une écorchure, une éraflure ou une abrasion cutanée, qui s'arrête spontanément, n'est **pas** une hémorragie.
+
+  - id: 05AC02-002
+    type: basique
+    niveau: simple
+    maj: true
+    recto: |
+      Hémorragie : quel critère concret me permet de la reconnaître ?
+    verso: |
+      Elle **imbibe de sang un mouchoir** de tissu ou de papier **en quelques secondes**.
+
+  - id: 05AC02-003
+    type: basique
+    niveau: simple
+    themes: [bilan]
+    recto: |
+      Hémorragie externe : à quels regards du bilan est-elle constatée ou découverte ?
+    verso: |
+      • **2e regard** : le plus souvent, elle est évidente et constatée au début du bilan.
+      • **4e regard** : parfois, elle est découverte lors de la recherche de lésions traumatiques.
+
+  - id: 05AC02-004
+    type: basique
+    niveau: avance
+    maj: true
+    themes: [bilan]
+    recto: |
+      Hémorragie externe, je la recherche : qu'est-ce qui peut la masquer temporairement ?
+    verso: |
+      • La **position de la victime** ;
+      • un **vêtement** particulièrement absorbant (manteau, blouson, etc.).
+
+  - id: 05AC02-005
+    type: basique
+    niveau: avance
+    maj: true
+    recto: |
+      Hémorragie externe : dans quelles circonstances survient-elle ?
+    verso: |
+      Généralement après un **traumatisme** : coup, chute, plaie par un objet tranchant (couteau), projectile (balle).
+      Ou en raison d'une **maladie**, comme la **rupture de varice** chez la personne âgée.
+
+  - id: 05AC02-006
+    type: basique
+    niveau: avance
+    themes: [detresse]
+    recto: |
+      Hémorragie externe non arrêtée : comment évolue l'état de la victime ?
+    verso: |
+      La quantité de sang de l'organisme diminue.
+      • **1er temps** : la **fréquence cardiaque augmente** pour compenser et maintenir débit et pression.
+      • **2e temps**, si le saignement n'est pas arrêté : la **pression sanguine s'effondre**, le débit diminue, une **détresse circulatoire** apparaît. Elle peut provoquer un « désamorçage de la pompe » et un **arrêt du cœur**.
+
+  - id: 05AC02-007
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie externe : pourquoi est-ce une urgence vitale ?
+    verso: |
+      Elle menace **immédiatement ou à très court terme la vie** de la victime.
+
+  - id: 05AC02-008
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie externe : quels sont les 3 principes de mon action de secours ?
+    verso: |
+      • **Arrêter immédiatement** l'hémorragie, pour limiter la perte de sang ;
+      • **rechercher une détresse circulatoire** ;
+      • **limiter les conséquences**.

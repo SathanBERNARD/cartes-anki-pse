@@ -1,0 +1,12 @@
+# Données de test : contenu factice.
+code: 08AC07
+titre: Gelures
+page: 298
+date: 06-2018
+pse: complementaire
+cartes:
+  - id: 08AC07-001
+    type: basique
+    niveau: simple
+    recto: Question complémentaire de test ?
+    verso: Réponse de test.

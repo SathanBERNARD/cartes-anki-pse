@@ -1,0 +1,66 @@
+# Configuration du projet : paquets, thèmes autorisés, logigrammes.
+# Le catalogue des fiches (titre, page, date, niveau PSE) est dans
+# sources/catalogue.yaml, généré depuis le sommaire du référentiel.
+
+# Sources citées dans le champ Source des cartes
+referentiel: "RTN PSE 07-2026"
+logigrammes_source: "Logigrammes PSE 07-2026"
+
+paquet_racine: PSE
+paquet_logigrammes: "PSE::Logigrammes"
+
+# numéro -> nom du sous-paquet et dossier dans cartes/
+chapitres:
+  "01": { nom: "Attitude et comportement", dossier: 01-attitude-comportement }
+  "02": { nom: "Protection et sécurité", dossier: 02-protection-securite }
+  "03": { nom: "Hygiène et asepsie", dossier: 03-hygiene-asepsie }
+  "04": { nom: "Bilans", dossier: 04-bilans }
+  "05": { nom: "Urgences vitales", dossier: 05-urgences-vitales }
+  "06": { nom: "Malaises et affections spécifiques", dossier: 06-malaises-affections }
+  "07": { nom: "Traumatismes", dossier: 07-traumatismes }
+  "08": { nom: "Atteintes circonstancielles et environnementales", dossier: 08-atteintes-circonstancielles }
+  "09": { nom: "Souffrance psychique et comportements inhabituels", dossier: 09-souffrance-psychique }
+  "10": { nom: "Relevage et brancardage", dossier: 10-relevage-brancardage }
+  "11": { nom: "Situations particulières", dossier: 11-situations-particulieres }
+  "12": { nom: "Divers", dossier: 12-divers }
+  "13": { nom: "Formations", dossier: 13-formations }
+
+# Titres relevés dans l'en-tête de chaque page du PDF des logigrammes
+logigrammes:
+  "00": { titre: "Pour toute intervention", page: 3 }
+  "01": { titre: "Sécuriser l'intervention", page: 4 }
+  "02": { titre: "Effectuer le repérage de nombreuses victimes", page: 5 }
+  "03": { titre: "Arrêter l'hémorragie", page: 6 }
+  "04": { titre: "Libérer les voies aériennes", page: 7 }
+  "05": { titre: "Réanimer une victime", page: 8 }
+  "06": { titre: "Maintenir les voies aériennes libres", page: 9 }
+  "07": { titre: "Limiter l'aggravation d'une détresse vitale", page: 10 }
+  "08": { titre: "Mettre en position d'attente", page: 11 }
+  "09": { titre: "Prendre en charge une plaie", page: 12 }
+  "10": { titre: "Prendre en charge une brûlure", page: 13 }
+  "11": { titre: "Prendre en charge un traumatisme", page: 14 }
+  "12": { titre: "Prendre en charge un malaise", page: 15 }
+  "13": { titre: "Prendre en charge une atteinte circonstancielle", page: 16 }
+  "14": { titre: "Surveiller et transporter la victime sous surveillance", page: 17 }
+
+# Thèmes transversaux autorisés (tag theme::<nom>). En ajouter au besoin.
+themes:
+  - accouchement
+  - arret-cardiaque
+  - bilan
+  - brulure
+  - detresse
+  - environnement
+  - hemorragie
+  - hygiene
+  - malaise
+  - materiel
+  - nombreuses-victimes
+  - oxygene
+  - pediatrie
+  - plaie
+  - psychologie
+  - relevage
+  - securite
+  - trauma
+  - voies-aeriennes

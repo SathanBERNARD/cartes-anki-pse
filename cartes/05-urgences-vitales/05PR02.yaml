@@ -1,0 +1,113 @@
+code: 05PR02
+titre: Hémorragies extériorisées
+page: 119
+date: 07-2026
+pse: 1
+themes: [hemorragie]
+commentaire: Tableau 13 contrôlé sur le rendu image de la page 119.
+cartes:
+  - id: 05PR02-001
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie extériorisée : quelle est la conduite à tenir générale ?
+    verso: |
+      • **Adapter** la procédure à la **localisation** de l'hémorragie ;
+      • **poursuivre le bilan** et **surveiller attentivement la circulation**.
+
+  - id: 05PR02-002
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie extériorisée **par la bouche** : comment installer la victime ?
+    verso: |
+      L'**allonger sur le côté** :
+      • de préférence en position **strictement horizontale** ;
+      • en position **demi-assise** si elle ne supporte pas d'être allongée ou présente des signes de détresse respiratoire.
+
+  - id: 05PR02-003
+    type: basique
+    niveau: simple
+    themes: [trauma]
+    recto: |
+      Hémorragie extériorisée **par le conduit de l'oreille** : que fais-je ?
+    verso: |
+      J'applique la conduite à tenir devant un **traumatisme du crâne**.
+
+  - id: 05PR02-004
+    type: basique
+    niveau: simple
+    maj: true
+    recto: |
+      Saignement de nez consécutif à un **choc minime** (traumatisme local) : que fais-je faire à la victime ?
+    verso: |
+      • L'**asseoir, tête penchée en avant** (ne **jamais l'allonger**) ;
+      • lui demander de **se moucher vigoureusement** ;
+      • lui demander de **comprimer les deux narines** avec les doigts, **durant 10 minutes sans relâcher**.
+
+  - id: 05PR02-005
+    type: basique
+    niveau: simple
+    maj: true
+    recto: |
+      Saignement de nez consécutif à un choc minime : dans quels 3 cas dois-je demander un avis médical ?
+    verso: |
+      • Le saignement **ne s'arrête pas** ou **se reproduit** ;
+      • le saignement survient **après une chute ou un coup** ;
+      • la victime **prend des médicaments**, en particulier ceux qui augmentent les saignements.
+
+  - id: 05PR02-006
+    type: basique
+    niveau: simple
+    themes: [trauma]
+    recto: |
+      Saignement de nez consécutif à un **choc violent** (traumatisme de la tête et de la face) : que fais-je ?
+    verso: |
+      J'applique la conduite à tenir devant un **traumatisme de la face**.
+
+  - id: 05PR02-007
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie **vaginale** : comment installer la victime, et que lui proposer ?
+    verso: |
+      • L'**allonger**. Si elle présente une **grossesse visible** : **préférentiellement sur le côté gauche** ;
+      • lui proposer de mettre des **serviettes ou des pansements absorbants entre les cuisses**.
+
+  - id: 05PR02-008
+    type: basique
+    niveau: simple
+    themes: [bilan]
+    recto: |
+      Hémorragie vaginale : comment compléter le bilan ?
+    verso: |
+      • En identifiant la **couleur de l'écoulement** (rouge, marron, liquide clair ou trouble) ;
+      • en recherchant une éventuelle **grossesse** et des **antécédents de grossesse pathologique** (diabète, hypertension artérielle, etc.).
+
+  - id: 05PR02-009
+    type: basique
+    niveau: avance
+    recto: |
+      Hémorragie vaginale, victime enceinte : pourquoi l'allonger sur le côté gauche ?
+    verso: |
+      Pour éviter l'apparition d'une **détresse** par **compression de certains vaisseaux sanguins de l'abdomen**.
+
+  - id: 05PR02-010
+    type: basique
+    niveau: simple
+    recto: |
+      Hémorragie extériorisée par une **autre voie** (urinaire, anale) : que fais-je ?
+    verso: |
+      • **Allonger** la victime ;
+      • en cas de saignement **anal** : lui proposer de mettre des **serviettes ou des pansements absorbants entre les fesses**.
+
+  - id: 05PR02-011
+    type: basique
+    niveau: simple
+    maj: true
+    recto: |
+      Saignement de nez — mise en situation : une victime saigne du nez après un petit coup reçu sur le nez. Elle veut s'allonger. Que fais-je ?
+    verso: |
+      • **Ne pas l'allonger** : l'asseoir, tête penchée en avant ;
+      • lui faire **se moucher vigoureusement**, puis **comprimer les deux narines 10 minutes** sans relâcher ;
+      • demander un **avis médical**, car le saignement survient après un coup.

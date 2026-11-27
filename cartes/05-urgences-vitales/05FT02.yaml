@@ -1,0 +1,79 @@
+code: 05FT02
+titre: Compression manuelle
+page: 120
+date: 07-2026
+pse: 1
+themes: [hemorragie]
+cartes:
+  - id: 05FT02-001
+    type: basique
+    niveau: simple
+    recto: |
+      Compression manuelle : dans quel cas la réaliser ?
+    verso: |
+      Devant **toute hémorragie externe accessible**, quelle que soit sa localisation, **si elle ne présente pas de corps étranger**.
+
+  - id: 05FT02-002
+    type: basique
+    niveau: avance
+    recto: |
+      Compression manuelle : pourquoi est-ce le geste de base ?
+    verso: |
+      La plupart des hémorragies externes **s'arrêtent en appuyant** sur la plaie.
+      C'est une technique **facile et rapide**, **très efficace**, qui **suffit dans la plupart des cas**.
+
+  - id: 05FT02-003
+    type: basique
+    niveau: avance
+    themes: [materiel]
+    recto: |
+      Compression manuelle : quel matériel ?
+    verso: |
+      • **Gants à usage unique** ;
+      • **paquet de compresses**, **pansement « américain »** ou **tissu propre** (mouchoir, torchon, vêtement).
+
+  - id: 05FT02-004
+    type: basique
+    niveau: simple
+    maj: true
+    recto: |
+      Compression manuelle : comment la réaliser ?
+    verso: |
+      • **Appuyer fortement** sur l'endroit qui saigne, avec ce qui est efficace et se maintient aisément : la ou les **mains gantées**, voire si nécessaire **le genou** ;
+      • **interposer le plus tôt possible** entre la main et la plaie plusieurs **compresses**, un **pansement** ou un **tissu**, si possible propre, pour augmenter la compression ;
+      • **maintenir** la compression **jusqu'au relais par un pansement compressif**.
+
+  - id: 05FT02-005
+    type: basique
+    niveau: avance
+    maj: true
+    themes: [nombreuses-victimes]
+    recto: |
+      Compression manuelle : je ne peux pas maintenir moi-même la compression (par exemple, nombreuses victimes). Que fais-je ?
+    verso: |
+      Je peux demander à **la victime** ou à **un témoin** d'appuyer, s'il en est capable, **en m'assurant de sa protection**.
+
+  - id: 05FT02-006
+    type: basique
+    niveau: avance
+    themes: [hygiene]
+    recto: |
+      Compression manuelle : quel risque pour la victime et pour moi ?
+    verso: |
+      Une **contamination** de la victime par le sauveteur, ou inversement : **accident d'exposition à un risque infectieux**.
+
+  - id: 05FT02-007
+    type: basique
+    niveau: avance
+    recto: |
+      Compression manuelle : chez quelles victimes faut-il parfois la prolonger avant le pansement compressif ?
+    verso: |
+      Chez les personnes prenant des **médicaments servant à fluidifier le sang**.
+
+  - id: 05FT02-008
+    type: basique
+    niveau: simple
+    recto: |
+      Compression manuelle : comment savoir qu'elle est efficace ?
+    verso: |
+      Le **saignement est arrêté**.

@@ -1,0 +1,137 @@
+code: 05FT04
+titre: Garrot
+page: 123
+date: 07-2026
+pse: 1
+themes: [hemorragie]
+cartes:
+  - id: 05FT04-001
+    type: basique
+    niveau: simple
+    recto: |
+      Garrot : dans quel cas le poser, et où ?
+    verso: |
+      En cas d'**hémorragie d'un membre** lorsque la compression directe est **inefficace** ou **impossible**, ou lors de **situations particulières**.
+      Il ne peut être posé **qu'aux membres** supérieurs ou inférieurs.
+
+  - id: 05FT04-002
+    type: basique
+    niveau: avance
+    recto: |
+      Garrot : quelles sont les « situations particulières » qui l'indiquent ?
+    verso: |
+      **Catastrophes**, **théâtres d'opérations militaires** ou situations apparentées, **situation d'isolement**.
+
+  - id: 05FT04-003
+    type: basique
+    niveau: avance
+    maj: true
+    recto: |
+      Garrot : comment arrête-t-il l'hémorragie ?
+    verso: |
+      En **interrompant totalement la circulation** du sang du membre, **en aval** de l'endroit où il est posé.
+
+  - id: 05FT04-004
+    type: basique
+    niveau: simple
+    maj: true
+    themes: [materiel]
+    recto: |
+      Garrot : quel type de garrot utiliser, et lequel ne jamais utiliser ?
+    verso: |
+      • S'il est disponible, de préférence un **garrot de fabrication industrielle**, spécialement conçu, posé selon les **instructions du fabricant** ;
+      • jamais les **garrots élastiques** prévus pour les **prises de sang**.
+
+  - id: 05FT04-005
+    type: basique
+    niveau: avance
+    themes: [materiel]
+    recto: |
+      Garrot **improvisé** : quel matériel ?
+    verso: |
+      • Un **lien de toile**, solide, **non élastique**, de **3 à 5 cm** de large et d'**au moins 1,50 m** de longueur ;
+      • une **barre** de **10 à 20 cm** environ, en bois solide, PVC dur ou métal rigide, pour permettre le serrage.
+
+  - id: 05FT04-006
+    type: basique
+    niveau: simple
+    recto: |
+      Garrot : où le positionner ?
+    verso: |
+      • À quelques centimètres de la plaie, **idéalement 5 à 7 cm** ;
+      • **entre la plaie et la racine du membre** ;
+      • **jamais sur une articulation**.
+
+  - id: 05FT04-007
+    type: basique
+    niveau: avance
+    recto: |
+      Garrot improvisé **avec barre** : comment le réaliser et maintenir le serrage ?
+    verso: |
+      • **Deux tours** autour du membre avec le lien large, puis **un nœud** ;
+      • placer la **barre au-dessus du nœud** et faire **deux nœuds** par-dessus pour la maintenir ;
+      • **tourner la barre** pour serrer **jusqu'à l'arrêt du saignement** ;
+      • maintenir le serrage **par le sauveteur**, même si la douleur est intense, ou **par un autre moyen** (autre lien, etc.) s'il doit se libérer.
+
+  - id: 05FT04-008
+    type: basique
+    niveau: avance
+    page: 124
+    recto: |
+      Garrot improvisé **sans barre** : comment le réaliser ?
+    verso: |
+      • Faire **une boucle** avec le lien large plié en deux, et la **glisser sous le membre** ;
+      • **glisser une extrémité dans la boucle**, pour que le garrot entoure le membre ;
+      • **serrer le plus fortement possible** en tirant sur chaque extrémité ;
+      • faire un **double nœud** de maintien.
+
+  - id: 05FT04-009
+    type: basique
+    niveau: simple
+    maj: true
+    page: 124
+    recto: |
+      Garrot posé : que dois-je noter, et pourquoi ?
+    verso: |
+      **L'heure de pose**, **lisiblement** (sur le garrot, sur une fiche, etc.), pour la **communiquer aux personnes qui assurent le relais**.
+
+  - id: 05FT04-010
+    type: basique
+    niveau: simple
+    page: 124
+    recto: |
+      Garrot posé : peut-il être desserré ?
+    verso: |
+      **Uniquement sur ordre d'un médecin.**
+
+  - id: 05FT04-011
+    type: basique
+    niveau: avance
+    page: 124
+    recto: |
+      Garrot posé, victime totalement recouverte : que dois-je faire, et pourquoi ?
+    verso: |
+      **Vérifier régulièrement l'efficacité** du garrot, pour lui éviter une **hypothermie** préjudiciable en cas de saignement.
+
+  - id: 05FT04-012
+    refs: [05FT05]
+    type: basique
+    niveau: simple
+    page: 124
+    recto: |
+      Garrot posé : le saignement persiste. Que fais-je ?
+    verso: |
+      • **Resserrer le garrot** ;
+      • si cela ne suffit pas, **compléter** par un **second garrot** entre le premier et la racine du membre, et/ou, si disponible, une **gaze imbibée d'une substance hémostatique** avec pansement compressif.
+
+  - id: 05FT04-013
+    refs: ["05FT03 p. 122"]
+    type: basique
+    niveau: avance
+    maj: true
+    page: 124
+    recto: |
+      Garrot : dans quels cas ne peut-il pas être installé ? Que fais-je alors ?
+    verso: |
+      **Plaie du cou** ; **plaie, amputation ou arrachement trop près de la racine** du membre (**pli de l'aine**, **creux axillaire**).
+      → **Compression manuelle locale** ou **pansement compressif avec contre-appui opposé**.
