@@ -8,6 +8,10 @@ Pour chaque version, signaler en particulier :
 
 ## [Non publié]
 
+## [0.1.0] - 2026-11-30
+
+Première version de travail : tous les chapitres du référentiel (juillet 2026) et les 15 logigrammes sont en cartes. Les cartes n'ont pas encore été relues par les formateurs ; les points ouverts sont listés dans `Docs/questions-redaction.md` et `DIVERGENCES.md`.
+
 ### Ajouté (cartes)
 - Chapitre 01 Attitude et comportement : 11 fiches (89 cartes).
 - Chapitre 02 Protection et sécurité : 4 fiches, LOGI 01, 1er regard de LOGI 00.
